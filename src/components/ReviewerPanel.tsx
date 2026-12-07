@@ -83,6 +83,17 @@ export function TopBar(c: ReviewerControls) {
     <header className="sticky top-0 z-20 h-[60px] border-b border-rv-line bg-white/85 font-ui backdrop-blur">
       <div className="mx-auto flex h-full max-w-[1200px] items-center gap-6 px-6">
         <div className="flex items-center gap-3">
+          {/* Logo goes back to the intro, like a site's home link */}
+          <a
+            href="/"
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+              e.preventDefault();
+              c.onAbout();
+            }}
+            aria-label="Learn Hub: back to the intro"
+            className="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rv-blue"
+          >
           <span className="grid h-7 w-7 place-items-center bg-rv-ink text-white" aria-hidden>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
               <path d="M4 15v-3a8 8 0 0 1 16 0v3" />
@@ -90,6 +101,7 @@ export function TopBar(c: ReviewerControls) {
             </svg>
           </span>
           <span className="font-serif text-[21px] leading-none tracking-[-0.02em] text-rv-ink">Learn Hub</span>
+          </a>
           <span className="hidden border-l border-rv-line pl-3 font-mono text-[10.5px] uppercase tracking-[0.08em] text-rv-mute xl:inline">First task · Phase 1</span>
         </div>
 
