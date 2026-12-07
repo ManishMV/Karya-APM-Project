@@ -2,44 +2,44 @@
  "key": "intro_1",
  "lang": "en",
  "text": "Hello! Today you'll learn a new task.",
- "duration": 2.88,
+ "duration": 3.076,
  "words": [
   {
    "w": "Hello!",
    "start": 0,
-   "end": 0.48
+   "end": 0.549
   },
   {
    "w": "Today",
-   "start": 0.64,
-   "end": 1.44
+   "start": 0.549,
+   "end": 1.099
   },
   {
    "w": "you'll",
-   "start": 1.5,
-   "end": 1.76
+   "start": 1.099,
+   "end": 1.648
   },
   {
    "w": "learn",
-   "start": 1.8,
-   "end": 2
+   "start": 1.648,
+   "end": 2.197
   },
   {
    "w": "a",
-   "start": 2.04,
-   "end": 2.08
+   "start": 2.197,
+   "end": 2.307
   },
   {
    "w": "new",
-   "start": 2.12,
-   "end": 2.24
+   "start": 2.307,
+   "end": 2.637
   },
   {
    "w": "task.",
-   "start": 2.352,
-   "end": 2.88
+   "start": 2.637,
+   "end": 3.076
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

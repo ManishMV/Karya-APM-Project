@@ -1,95 +1,95 @@
 {
  "key": "tip_spelling",
  "lang": "en",
- "text": "A small tip: if a word is hard, play it slowly and write it sound by sound.",
- "duration": 6.24,
+ "text": "A small tip: listen to a hard word slowly, and write it the way you hear it.",
+ "duration": 5.861,
  "words": [
   {
    "w": "A",
-   "start": 0,
-   "end": 0.08
+   "start": 0.063,
+   "end": 0.143
   },
   {
    "w": "small",
-   "start": 0.133,
-   "end": 0.4
+   "start": 0.143,
+   "end": 0.592
   },
   {
    "w": "tip:",
-   "start": 0.5,
-   "end": 0.88
+   "start": 0.592,
+   "end": 0.955
   },
   {
-   "w": "if",
-   "start": 1.12,
-   "end": 1.6
+   "w": "listen",
+   "start": 1.161,
+   "end": 1.57
+  },
+  {
+   "w": "to",
+   "start": 1.57,
+   "end": 1.713
   },
   {
    "w": "a",
-   "start": 1.64,
-   "end": 1.68
+   "start": 1.714,
+   "end": 1.814
+  },
+  {
+   "w": "hard",
+   "start": 1.814,
+   "end": 2.223
   },
   {
    "w": "word",
-   "start": 1.744,
-   "end": 2
+   "start": 2.223,
+   "end": 2.513
   },
   {
-   "w": "is",
-   "start": 2.053,
-   "end": 2.16
-  },
-  {
-   "w": "hard,",
-   "start": 2.272,
-   "end": 2.96
-  },
-  {
-   "w": "play",
-   "start": 3.024,
-   "end": 3.28
-  },
-  {
-   "w": "it",
-   "start": 3.333,
-   "end": 3.44
-  },
-  {
-   "w": "slowly",
-   "start": 3.52,
-   "end": 4
+   "w": "slowly,",
+   "start": 2.514,
+   "end": 3.15
   },
   {
    "w": "and",
-   "start": 4.1,
-   "end": 4.4
+   "start": 3.431,
+   "end": 3.67
   },
   {
    "w": "write",
-   "start": 4.453,
-   "end": 4.72
+   "start": 3.67,
+   "end": 4.083
   },
   {
    "w": "it",
-   "start": 4.773,
-   "end": 4.88
+   "start": 4.084,
+   "end": 4.268
   },
   {
-   "w": "sound",
-   "start": 4.96,
-   "end": 5.36
+   "w": "the",
+   "start": 4.364,
+   "end": 4.487
   },
   {
-   "w": "by",
-   "start": 5.44,
-   "end": 5.6
+   "w": "way",
+   "start": 4.487,
+   "end": 4.789
   },
   {
-   "w": "sound.",
-   "start": 5.68,
-   "end": 6.24
+   "w": "you",
+   "start": 4.789,
+   "end": 4.986
+  },
+  {
+   "w": "hear",
+   "start": 4.986,
+   "end": 5.368
+  },
+  {
+   "w": "it.",
+   "start": 5.368,
+   "end": 5.611
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

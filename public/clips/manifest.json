@@ -42,33 +42,34 @@
     "words_en": [
       {
         "w": "It",
-        "start": 0,
-        "end": 0.16
+        "start": 0.062,
+        "end": 0.266
       },
       {
         "w": "might",
-        "start": 0.213,
-        "end": 0.48
+        "start": 0.27,
+        "end": 0.548
       },
       {
         "w": "rain",
-        "start": 0.56,
-        "end": 0.88
+        "start": 0.549,
+        "end": 0.83
       },
       {
         "w": "tomorrow",
-        "start": 0.942,
-        "end": 1.44
+        "start": 0.83,
+        "end": 1.252
       },
       {
         "w": "morning",
-        "start": 1.51,
-        "end": 2.16
+        "start": 1.252,
+        "end": 1.829
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮಳೆ ಬರಬಹುದು",
-    "_generated_text_en": "It might rain tomorrow morning"
+    "_generated_text_en": "It might rain tomorrow morning",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c02",
@@ -108,38 +109,39 @@
     "words_en": [
       {
         "w": "I",
-        "start": 0,
-        "end": 0.08
+        "start": 0.057,
+        "end": 0.249
       },
       {
         "w": "am",
-        "start": 0.133,
-        "end": 0.24
+        "start": 0.249,
+        "end": 0.426
       },
       {
         "w": "going",
-        "start": 0.28,
-        "end": 0.48
+        "start": 0.427,
+        "end": 0.771
       },
       {
         "w": "to",
-        "start": 0.533,
-        "end": 0.64
+        "start": 0.771,
+        "end": 0.87
       },
       {
         "w": "the",
-        "start": 0.66,
-        "end": 0.72
+        "start": 0.87,
+        "end": 0.986
       },
       {
         "w": "market",
-        "start": 0.8,
-        "end": 1.44
+        "start": 0.986,
+        "end": 1.556
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ನಾನು ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗುತ್ತೇನೆ",
-    "_generated_text_en": "I am going to the market"
+    "_generated_text_en": "I am going to the market",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c03",
@@ -174,28 +176,29 @@
     "words_en": [
       {
         "w": "The",
-        "start": 0,
-        "end": 0.08
+        "start": 0.057,
+        "end": 0.175
       },
       {
         "w": "milk",
-        "start": 0.144,
-        "end": 0.4
+        "start": 0.202,
+        "end": 0.714
       },
       {
         "w": "is",
-        "start": 0.453,
-        "end": 0.56
+        "start": 0.803,
+        "end": 0.996
       },
       {
         "w": "hot",
-        "start": 0.66,
-        "end": 1.12
+        "start": 0.997,
+        "end": 1.527
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ಹಾಲು ಬಿಸಿಯಾಗಿದೆ",
-    "_generated_text_en": "The milk is hot"
+    "_generated_text_en": "The milk is hot",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c04",
@@ -235,28 +238,29 @@
     "words_en": [
       {
         "w": "The",
-        "start": 0,
-        "end": 0.08
+        "start": 0.056,
+        "end": 0.166
       },
       {
         "w": "children",
-        "start": 0.151,
-        "end": 0.72
+        "start": 0.181,
+        "end": 0.686
       },
       {
         "w": "are",
-        "start": 0.78,
-        "end": 0.96
+        "start": 0.688,
+        "end": 0.896
       },
       {
         "w": "playing",
-        "start": 1.03,
-        "end": 1.6
+        "start": 0.897,
+        "end": 1.464
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ಮಕ್ಕಳು ಆಟ ಆಡುತ್ತಿದ್ದಾರೆ",
-    "_generated_text_en": "The children are playing"
+    "_generated_text_en": "The children are playing",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c05",
@@ -301,33 +305,34 @@
     "words_en": [
       {
         "w": "Mother",
-        "start": 0,
-        "end": 0.24
+        "start": 0.052,
+        "end": 0.546
       },
       {
         "w": "is",
-        "start": 0.32,
-        "end": 0.48
+        "start": 0.615,
+        "end": 0.771
       },
       {
         "w": "in",
-        "start": 0.507,
-        "end": 0.56
+        "start": 0.771,
+        "end": 0.916
       },
       {
         "w": "the",
-        "start": 0.58,
-        "end": 0.64
+        "start": 0.916,
+        "end": 1.008
       },
       {
         "w": "kitchen",
-        "start": 0.7,
-        "end": 1.28
+        "start": 1.008,
+        "end": 1.592
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ಅಮ್ಮ ಅಡುಗೆ ಮನೆಯಲ್ಲಿ ಇದ್ದಾರೆ",
-    "_generated_text_en": "Mother is in the kitchen"
+    "_generated_text_en": "Mother is in the kitchen",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c06",
@@ -372,38 +377,39 @@
     "words_en": [
       {
         "w": "The",
-        "start": 0,
-        "end": 0.08
+        "start": 0.089,
+        "end": 0.17
       },
       {
         "w": "bus",
-        "start": 0.16,
-        "end": 0.4
+        "start": 0.181,
+        "end": 0.51
       },
       {
         "w": "comes",
-        "start": 0.48,
-        "end": 0.88
+        "start": 0.512,
+        "end": 0.826
       },
       {
         "w": "at",
-        "start": 0.96,
-        "end": 1.12
+        "start": 0.826,
+        "end": 1.029
       },
       {
         "w": "ten",
-        "start": 1.16,
-        "end": 1.28
+        "start": 1.054,
+        "end": 1.256
       },
       {
         "w": "o'clock",
-        "start": 1.32,
-        "end": 1.84
+        "start": 1.256,
+        "end": 1.792
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ಬಸ್ ಹತ್ತು ಗಂಟೆಗೆ ಬರುತ್ತದೆ",
-    "_generated_text_en": "The bus comes at ten o'clock"
+    "_generated_text_en": "The bus comes at ten o'clock",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c07",
@@ -448,33 +454,34 @@
     "words_en": [
       {
         "w": "Vegetable",
-        "start": 0,
-        "end": 0.48
+        "start": 0.055,
+        "end": 0.636
       },
       {
         "w": "prices",
-        "start": 0.56,
-        "end": 1.04
+        "start": 0.636,
+        "end": 1.165
       },
       {
         "w": "have",
-        "start": 1.088,
-        "end": 1.28
+        "start": 1.166,
+        "end": 1.363
       },
       {
         "w": "gone",
-        "start": 1.328,
-        "end": 1.52
+        "start": 1.364,
+        "end": 1.698
       },
       {
         "w": "up",
-        "start": 1.6,
-        "end": 1.92
+        "start": 1.698,
+        "end": 1.99
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ತರಕಾರಿ ಬೆಲೆ ಜಾಸ್ತಿ ಆಗಿದೆ",
-    "_generated_text_en": "Vegetable prices have gone up"
+    "_generated_text_en": "Vegetable prices have gone up",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c08",
@@ -524,48 +531,49 @@
     "words_en": [
       {
         "w": "There",
-        "start": 0,
-        "end": 0.16
+        "start": 0.064,
+        "end": 0.234
       },
       {
         "w": "is",
-        "start": 0.213,
-        "end": 0.32
+        "start": 0.241,
+        "end": 0.393
       },
       {
         "w": "a",
-        "start": 0.36,
-        "end": 0.4
+        "start": 0.393,
+        "end": 0.457
       },
       {
         "w": "new",
-        "start": 0.48,
-        "end": 0.72
+        "start": 0.461,
+        "end": 0.803
       },
       {
         "w": "school",
-        "start": 0.789,
-        "end": 1.2
+        "start": 0.803,
+        "end": 1.237
       },
       {
         "w": "in",
-        "start": 1.253,
-        "end": 1.36
+        "start": 1.238,
+        "end": 1.345
       },
       {
         "w": "our",
-        "start": 1.42,
-        "end": 1.6
+        "start": 1.345,
+        "end": 1.471
       },
       {
         "w": "village",
-        "start": 1.66,
-        "end": 2.24
+        "start": 1.482,
+        "end": 2.09
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ನಮ್ಮ ಊರಿನಲ್ಲಿ ಹೊಸ ಶಾಲೆ ಇದೆ",
-    "_generated_text_en": "There is a new school in our village"
+    "_generated_text_en": "There is a new school in our village",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c09",
@@ -610,48 +618,49 @@
     "words_en": [
       {
         "w": "There",
-        "start": 0,
-        "end": 0.16
+        "start": 0.055,
+        "end": 0.247
       },
       {
         "w": "is",
-        "start": 0.213,
-        "end": 0.32
+        "start": 0.26,
+        "end": 0.415
       },
       {
         "w": "a",
-        "start": 0.36,
-        "end": 0.4
+        "start": 0.486,
+        "end": 0.491
       },
       {
         "w": "festival",
-        "start": 0.462,
-        "end": 0.96
+        "start": 0.491,
+        "end": 1.182
       },
       {
         "w": "in",
-        "start": 1.04,
-        "end": 1.2
+        "start": 1.182,
+        "end": 1.328
       },
       {
         "w": "the",
-        "start": 1.22,
-        "end": 1.28
+        "start": 1.328,
+        "end": 1.423
       },
       {
         "w": "village",
-        "start": 1.34,
-        "end": 1.76
+        "start": 1.423,
+        "end": 1.863
       },
       {
         "w": "today",
-        "start": 1.84,
-        "end": 2.4
+        "start": 1.864,
+        "end": 2.188
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ಇವತ್ತು ಊರಿನಲ್ಲಿ ಹಬ್ಬ ಇದೆ",
-    "_generated_text_en": "There is a festival in the village today"
+    "_generated_text_en": "There is a festival in the village today",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c10",
@@ -691,28 +700,29 @@
     "words_en": [
       {
         "w": "Please",
-        "start": 0,
-        "end": 0.32
+        "start": 0.05,
+        "end": 0.375
       },
       {
         "w": "close",
-        "start": 0.387,
-        "end": 0.72
+        "start": 0.385,
+        "end": 0.777
       },
       {
         "w": "the",
-        "start": 0.74,
-        "end": 0.8
+        "start": 0.782,
+        "end": 0.882
       },
       {
         "w": "door",
-        "start": 0.88,
-        "end": 1.36
+        "start": 0.882,
+        "end": 1.193
       }
     ],
     "placeholder": true,
     "_generated_text_kn": "ದಯವಿಟ್ಟು ಬಾಗಿಲು ಮುಚ್ಚಿ",
-    "_generated_text_en": "Please close the door"
+    "_generated_text_en": "Please close the door",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c11",
@@ -753,37 +763,38 @@
     "words_en": [
       {
         "w": "The",
-        "start": 0,
-        "end": 0.08
+        "start": 0.057,
+        "end": 0.157
       },
       {
         "w": "children",
-        "start": 0.142,
-        "end": 0.64
+        "start": 0.162,
+        "end": 0.633
       },
       {
         "w": "are",
-        "start": 0.7,
-        "end": 0.88
+        "start": 0.634,
+        "end": 0.725
       },
       {
         "w": "going",
-        "start": 0.933,
-        "end": 1.2
+        "start": 0.741,
+        "end": 1.047
       },
       {
         "w": "to",
-        "start": 1.253,
-        "end": 1.36
+        "start": 1.047,
+        "end": 1.156
       },
       {
         "w": "school",
-        "start": 1.451,
-        "end": 2.16
+        "start": 1.156,
+        "end": 1.746
       }
     ],
     "_generated_text_kn": "ಮಕ್ಕಳು ಶಾಲೆಗೆ ಹೋಗುತ್ತಿದ್ದಾರೆ",
-    "_generated_text_en": "The children are going to school"
+    "_generated_text_en": "The children are going to school",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c12",
@@ -834,47 +845,48 @@
     "words_en": [
       {
         "w": "The",
-        "start": 0,
-        "end": 0.16
+        "start": 0.056,
+        "end": 0.172
       },
       {
         "w": "shop",
-        "start": 0.224,
-        "end": 0.48
+        "start": 0.18,
+        "end": 0.554
       },
       {
         "w": "closes",
-        "start": 0.56,
-        "end": 1.04
+        "start": 0.555,
+        "end": 1.077
       },
       {
         "w": "at",
-        "start": 1.12,
-        "end": 1.28
+        "start": 1.157,
+        "end": 1.355
       },
       {
         "w": "six",
-        "start": 1.36,
-        "end": 1.6
+        "start": 1.356,
+        "end": 1.844
       },
       {
         "w": "in",
-        "start": 1.653,
-        "end": 1.76
+        "start": 1.916,
+        "end": 2.075
       },
       {
         "w": "the",
-        "start": 1.8,
-        "end": 1.92
+        "start": 2.075,
+        "end": 2.188
       },
       {
         "w": "evening",
-        "start": 1.98,
-        "end": 2.56
+        "start": 2.256,
+        "end": 2.728
       }
     ],
     "_generated_text_kn": "ಅಂಗಡಿ ಸಂಜೆ ಆರು ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ",
-    "_generated_text_en": "The shop closes at six in the evening"
+    "_generated_text_en": "The shop closes at six in the evening",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c13",
@@ -915,44 +927,45 @@
     "words_en": [
       {
         "w": "The",
-        "start": 0,
-        "end": 0.16
+        "start": 0.057,
+        "end": 0.185
       },
       {
         "w": "girl",
-        "start": 0.24,
-        "end": 0.56
+        "start": 0.185,
+        "end": 0.523
       },
       {
         "w": "is",
-        "start": 0.613,
-        "end": 0.72
+        "start": 0.523,
+        "end": 0.667
       },
       {
         "w": "singing",
-        "start": 0.76,
-        "end": 1.04
+        "start": 0.667,
+        "end": 1.046
       },
       {
         "w": "a",
-        "start": 1.08,
-        "end": 1.12
+        "start": 1.046,
+        "end": 1.123
       },
       {
         "w": "song",
-        "start": 1.216,
-        "end": 1.76
+        "start": 1.123,
+        "end": 1.632
       }
     ],
     "_generated_text_kn": "ಹುಡುಗಿ ಹಾಡು ಹಾಡುತ್ತಾಳೆ",
-    "_generated_text_en": "The girl is singing a song"
+    "_generated_text_en": "The girl is singing a song",
+    "_provider_en": "sarvam"
   },
   {
     "id": "c14",
     "purpose": "refresher",
     "difficulty": "easy",
     "text_kn": "ಅಜ್ಜಿ ಕಥೆ ಹೇಳುತ್ತಾರೆ",
-    "gloss_en": "Grandmother is telling a story to us",
+    "gloss_en": "Grandmother is telling a story",
     "distractor_line_kn": "ಅಜ್ಜ ಹಾಡು ಹೇಳುತ್ತಾರೆ",
     "distractor_words_kn": [
       "ಅಜ್ಜ",
@@ -986,41 +999,32 @@
     "words_en": [
       {
         "w": "Grandmother",
-        "start": 0,
-        "end": 0.56
+        "start": 0.046,
+        "end": 0.867
       },
       {
         "w": "is",
-        "start": 0.613,
-        "end": 0.72
+        "start": 0.892,
+        "end": 1.092
       },
       {
         "w": "telling",
-        "start": 0.75,
-        "end": 0.96
+        "start": 1.092,
+        "end": 1.501
       },
       {
         "w": "a",
-        "start": 1,
-        "end": 1.04
+        "start": 1.501,
+        "end": 1.54
       },
       {
         "w": "story",
-        "start": 1.107,
-        "end": 1.44
-      },
-      {
-        "w": "to",
-        "start": 1.493,
-        "end": 1.6
-      },
-      {
-        "w": "us",
-        "start": 1.707,
-        "end": 2
+        "start": 1.54,
+        "end": 2.092
       }
     ],
     "_generated_text_kn": "ಅಜ್ಜಿ ಕಥೆ ಹೇಳುತ್ತಾರೆ",
-    "_generated_text_en": "Grandmother is telling a story to us"
+    "_generated_text_en": "Grandmother is telling a story",
+    "_provider_en": "sarvam"
   }
 ]

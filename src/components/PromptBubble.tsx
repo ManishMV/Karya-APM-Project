@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 import { useApp, useSay, useSub } from '../AppContext';
-import { PROMPTS, type PromptKey } from '../content/prompts';
+import { PROMPTS, subtitleFor, type PromptKey } from '../content/prompts';
 import { Bubble, KaraokeLine } from './ui';
 
 /** The guide's current instruction, with karaoke highlighting while it's spoken. */
@@ -24,7 +24,7 @@ export function PromptBubble({ k, word, onReplay }: { k: PromptKey; word: number
   const sub = useSub();
   return (
     <div className="mt-3" aria-live="polite">
-      <Bubble sub={sub(PROMPTS[k].en)} onReplay={onReplay} replayLabel={t('hearAgain')}>
+      <Bubble sub={sub(subtitleFor(k))} onReplay={onReplay} replayLabel={t('hearAgain')}>
         <KaraokeLine text={PROMPTS[k][lang]} active={word} />
       </Bubble>
     </div>

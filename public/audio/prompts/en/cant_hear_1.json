@@ -2,84 +2,84 @@
  "key": "cant_hear_1",
  "lang": "en",
  "text": "Let's try again. Turn up your phone's volume, or use earphones. I'll play it slowly.",
- "duration": 6.16,
+ "duration": 6.477,
  "words": [
   {
    "w": "Let's",
    "start": 0,
-   "end": 0.24
+   "end": 0.411
   },
   {
    "w": "try",
-   "start": 0.32,
-   "end": 0.56
+   "start": 0.411,
+   "end": 0.72
   },
   {
    "w": "again.",
-   "start": 0.613,
-   "end": 0.96
+   "start": 0.72,
+   "end": 1.234
   },
   {
    "w": "Turn",
-   "start": 1.072,
-   "end": 1.52
+   "start": 1.234,
+   "end": 1.645
   },
   {
    "w": "up",
-   "start": 1.6,
-   "end": 1.76
+   "start": 1.645,
+   "end": 1.851
   },
   {
    "w": "your",
-   "start": 1.792,
-   "end": 1.92
+   "start": 1.851,
+   "end": 2.262
   },
   {
    "w": "phone's",
-   "start": 1.973,
-   "end": 2.32
+   "start": 2.262,
+   "end": 2.879
   },
   {
    "w": "volume,",
-   "start": 2.389,
-   "end": 2.96
+   "start": 2.879,
+   "end": 3.496
   },
   {
    "w": "or",
-   "start": 3.013,
-   "end": 3.12
+   "start": 3.496,
+   "end": 3.701
   },
   {
    "w": "use",
-   "start": 3.2,
-   "end": 3.44
+   "start": 3.701,
+   "end": 4.01
   },
   {
    "w": "earphones.",
-   "start": 3.52,
-   "end": 4.24
+   "start": 4.01,
+   "end": 4.935
   },
   {
    "w": "I'll",
-   "start": 4.48,
-   "end": 4.88
+   "start": 4.935,
+   "end": 5.243
   },
   {
    "w": "play",
-   "start": 4.928,
-   "end": 5.12
+   "start": 5.243,
+   "end": 5.655
   },
   {
    "w": "it",
-   "start": 5.173,
-   "end": 5.28
+   "start": 5.655,
+   "end": 5.86
   },
   {
    "w": "slowly.",
-   "start": 5.383,
-   "end": 6.16
+   "start": 5.86,
+   "end": 6.477
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

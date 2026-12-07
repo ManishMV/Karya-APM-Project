@@ -2,64 +2,64 @@
  "key": "intro_2",
  "lang": "en",
  "text": "You'll listen to a short recording and write what you hear.",
- "duration": 3.12,
+ "duration": 3.765,
  "words": [
   {
    "w": "You'll",
    "start": 0,
-   "end": 0.16
+   "end": 0.401
   },
   {
    "w": "listen",
-   "start": 0.206,
-   "end": 0.48
+   "start": 0.401,
+   "end": 0.881
   },
   {
    "w": "to",
-   "start": 0.533,
-   "end": 0.64
+   "start": 0.881,
+   "end": 1.041
   },
   {
    "w": "a",
-   "start": 0.72,
-   "end": 0.8
+   "start": 1.041,
+   "end": 1.121
   },
   {
    "w": "short",
-   "start": 0.84,
-   "end": 1.04
+   "start": 1.121,
+   "end": 1.522
   },
   {
    "w": "recording",
-   "start": 1.096,
-   "end": 1.6
+   "start": 1.522,
+   "end": 2.243
   },
   {
    "w": "and",
-   "start": 1.68,
-   "end": 1.92
+   "start": 2.243,
+   "end": 2.483
   },
   {
    "w": "write",
-   "start": 1.973,
-   "end": 2.24
+   "start": 2.483,
+   "end": 2.884
   },
   {
    "w": "what",
-   "start": 2.288,
-   "end": 2.48
+   "start": 2.884,
+   "end": 3.204
   },
   {
    "w": "you",
-   "start": 2.54,
-   "end": 2.72
+   "start": 3.204,
+   "end": 3.445
   },
   {
    "w": "hear.",
-   "start": 2.768,
-   "end": 3.12
+   "start": 3.445,
+   "end": 3.765
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

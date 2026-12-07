@@ -44,6 +44,12 @@ function loadEnv() {
 loadEnv();
 const env = process.env;
 const PROVIDER = (env.VOICE_PROVIDER || 'elevenlabs').toLowerCase();
+/** Kannada stays on ElevenLabs; English uses Sarvam (Indian English) when a Sarvam key is set. */
+const PROVIDER_BY_LANG = {
+  kn: (env.KN_VOICE_PROVIDER || PROVIDER).toLowerCase(),
+  en: (env.EN_VOICE_PROVIDER || (env.SARVAM_API_KEY ? 'sarvam' : PROVIDER)).toLowerCase(),
+};
+const providerFor = (lang) => PROVIDER_BY_LANG[lang] || PROVIDER;
 
 // ---------- providers (swappable) ----------
 /** @typedef {{ audio: Buffer, chars: string[]|null, starts: number[]|null, ends: number[]|null, duration: number|null }} TTSResult */
@@ -83,32 +89,56 @@ const providers = {
     };
   },
 
-  /** Fallback: Sarvam Bulbul (kn-IN). No timestamps, so timings are spread by word length. Untested until you add a key. */
-  async sarvam(text, lang) {
+  /**
+   * Sarvam Bulbul: natural Indian voices. Used for English.
+   * Sarvam gives no word timings, so we transcribe the result with Sarvam speech-to-text
+   * (word timestamps) for the karaoke highlight.
+   */
+  async sarvam(text, lang, { voiceId, speed = 0.95 } = {}) {
     const key = env.SARVAM_API_KEY;
     if (!key) die('Set SARVAM_API_KEY in .env');
+    const speaker = voiceId || env.SARVAM_SPEAKER || 'kavya';
+    // Persona voices (name_lang_style) only exist on bulbul:v4-flash.
+    const model = speaker.includes('_') ? 'bulbul:v4-flash' : env.SARVAM_MODEL || 'bulbul:v3';
     const res = await fetch('https://api.sarvam.ai/text-to-speech', {
       method: 'POST',
       headers: { 'api-subscription-key': key, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         text,
-        target_language_code: lang === 'kn' ? 'kn-IN' : 'en-IN',
-        speaker: env.SARVAM_SPEAKER || 'anushka',
-        model: 'bulbul:v2',
-        pace: 0.9,
-        speech_sample_rate: 22050,
+        language_code: lang === 'kn' ? 'kn-IN' : 'en-IN',
+        model,
+        speaker,
+        pace: speed,
+        temperature: 0.4,
+        speech_sample_rate: 24000,
         output_audio_codec: 'mp3',
       }),
     });
     if (!res.ok) die(`Sarvam ${res.status}: ${(await res.text()).slice(0, 400)}`);
     const json = await res.json();
-    const audio = Buffer.from(json.audios[0], 'base64');
-    if (audio.subarray(0, 4).toString() === 'RIFF') {
-      die('Sarvam returned WAV, not MP3. Convert with ffmpeg or adjust output_audio_codec.');
-    }
-    return { audio, chars: null, starts: null, ends: null, duration: null };
+    const audio = Buffer.from(json.audios.join(''), 'base64');
+    const words = await sarvamWordTimes(audio, lang);
+    return { audio, chars: null, starts: null, ends: null, words, duration: words?.length ? words.at(-1).end + 0.25 : null };
   },
 };
+
+/** Word start/end times for generated audio, via Sarvam speech-to-text. Null if unavailable. */
+async function sarvamWordTimes(audio, lang) {
+  try {
+    const fd = new FormData();
+    fd.append('file', new Blob([audio], { type: 'audio/mpeg' }), 'line.mp3');
+    fd.append('model', 'saaras:v4');
+    fd.append('language_code', lang === 'kn' ? 'kn-IN' : 'en-IN');
+    fd.append('timestamp_granularity', 'word');
+    const res = await fetch('https://api.sarvam.ai/speech-to-text', { method: 'POST', headers: { 'api-subscription-key': env.SARVAM_API_KEY }, body: fd });
+    if (!res.ok) return null;
+    const json = await res.json();
+    const list = json.words ?? [];
+    return list.map((w) => ({ w: w.text ?? w.word, start: w.start ?? w.start_time, end: w.end ?? w.end_time })).filter((w) => typeof w.start === 'number');
+  } catch {
+    return null;
+  }
+}
 
 // ---------- word timings ----------
 const PUNCT = /[.,?!।॥;:"'“”‘’()\-–—]/g;
@@ -116,6 +146,10 @@ const PUNCT = /[.,?!।॥;:"'“”‘’()\-–—]/g;
 /** Group character alignment into words split on whitespace. */
 function wordsFromAlignment(text, r) {
   const display = text.split(/\s+/).filter(Boolean);
+  if (r.words?.length) {
+    if (r.words.length === display.length) return display.map((w, i) => ({ w, start: round(r.words[i].start), end: round(r.words[i].end) }));
+    console.warn(`  ⚠ speech-to-text heard ${r.words.length} words, text has ${display.length}; spreading evenly`);
+  }
   if (r.chars && r.starts && r.ends) {
     const groups = [];
     let cur = null;
@@ -164,8 +198,9 @@ function ensureDir(p) {
   mkdirSync(dirname(p), { recursive: true });
 }
 async function tts(text, lang, opts) {
-  const fn = providers[PROVIDER];
-  if (!fn) die(`Unknown VOICE_PROVIDER "${PROVIDER}". Use one of: ${Object.keys(providers).join(', ')}`);
+  const name = providerFor(lang);
+  const fn = providers[name];
+  if (!fn) die(`Unknown voice provider "${name}". Use one of: ${Object.keys(providers).join(', ')}`);
   return fn(text, lang, opts);
 }
 
@@ -232,7 +267,7 @@ async function generatePrompts(langs) {
       const meta = mp3.replace(/\.mp3$/, '.json');
       if (!args.force && existsSync(mp3) && existsSync(meta)) {
         const old = JSON.parse(readFileSync(meta, 'utf8'));
-        if (old.text === text) {
+        if (old.text === text && (old.provider ?? PROVIDER) === providerFor(lang)) {
           console.log(`  · ${lang}/${key} up to date`);
           continue;
         }
@@ -244,7 +279,7 @@ async function generatePrompts(langs) {
       const words = wordsFromAlignment(text, r);
       writeFileSync(
         meta,
-        JSON.stringify({ key, lang, text, duration: round(r.duration ?? estimateDuration(r.audio)), words, provider: PROVIDER, placeholder: true }, null, 1),
+        JSON.stringify({ key, lang, text, duration: round(r.duration ?? estimateDuration(r.audio)), words, provider: providerFor(lang), placeholder: true }, null, 1),
       );
     }
   }
@@ -267,14 +302,16 @@ async function generateClips(langs) {
       const wordsKey = lang === 'kn' ? 'words' : 'words_en';
       const textKey = lang === 'kn' ? '_generated_text_kn' : '_generated_text_en';
       const mp3 = join(ROOT, 'public', file);
-      if (!args.force && !ids && existsSync(mp3) && clip[wordsKey]?.length && clip[textKey] === text) {
+      const providerKey = lang === 'kn' ? '_provider_kn' : '_provider_en';
+      if (!args.force && !ids && existsSync(mp3) && clip[wordsKey]?.length && clip[textKey] === text && (clip[providerKey] ?? PROVIDER) === providerFor(lang)) {
         console.log(`  · ${clip.id} (${lang}) up to date`);
         continue;
       }
       console.log(`  ▶ ${clip.id} (${lang})`);
       // A full stop gives the sentence a proper ending; without it the voice can stop before the last syllable finishes.
       const spoken = /[.?!।]$/.test(text) ? text : `${text}.`;
-      const wav = PROVIDER === 'elevenlabs';
+      // ElevenLabs can clip the ending, so its clips get padded WAV; Sarvam MP3s end cleanly.
+      const wav = providerFor(lang) === 'elevenlabs';
       let r = await tts(spoken, lang, wav ? { speed: 0.95, format: `pcm_${PCM_RATE}` } : { speed: 0.95 });
       // If the voice was cut mid-sound, ask again (up to 3 more times) and keep the cleanest ending.
       if (wav) {
@@ -301,6 +338,7 @@ async function generateClips(langs) {
       }
       clip[wordsKey] = wordsFromAlignment(text, r);
       clip[textKey] = text;
+      clip[providerKey] = providerFor(lang);
       writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n'); // save as we go
     }
   }
@@ -318,6 +356,18 @@ async function listVoices() {
 
 async function audition(ids) {
   const PROMPTS = await loadPrompts();
+  if (args.lang === 'en' && providerFor('en') === 'sarvam') {
+    const sample = `${PROMPTS.intro_1.en} ${PROMPTS.intro_2.en} ${PROMPTS.cant_hear_1.en}`;
+    for (const id of ids) {
+      const out = join(ROOT, `scripts/auditions/sarvam_${id}_en.mp3`);
+      ensureDir(out);
+      console.log(`  ▶ ${id}`);
+      const r = await tts(sample, 'en', { voiceId: id });
+      writeFileSync(out, r.audio);
+    }
+    console.log('\nListen in scripts/auditions/, then set SARVAM_SPEAKER in .env.');
+    return;
+  }
   const lines = [
     ['intro_2', 'kn', PROMPTS.intro_2.kn],
     ['clip', 'kn', 'ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮಳೆ ಬರಬಹುದು'],
@@ -337,7 +387,7 @@ async function audition(ids) {
 
 // ---------- main ----------
 const langs = args.lang ? [args.lang] : ['kn', 'en'];
-console.log(`Voice provider: ${PROVIDER}${PROVIDER === 'elevenlabs' ? ` (${env.ELEVENLABS_MODEL || 'eleven_v3'})` : ''}`);
+console.log(`Voice: Kannada → ${providerFor('kn')}, English → ${providerFor('en')}${providerFor('en') === 'sarvam' ? ` (${env.SARVAM_SPEAKER || 'kavya'})` : ''}`);
 
 if (args['list-voices']) await listVoices();
 else if (args.audition) await audition(String(args.audition).split(','));

@@ -2,89 +2,89 @@
  "key": "cant_hear_choice",
  "lang": "en",
  "text": "Still hard to hear? You can listen once more, or skip this one. Skipping is okay.",
- "duration": 6.24,
+ "duration": 5.84,
  "words": [
   {
    "w": "Still",
-   "start": 0,
-   "end": 0.24
+   "start": 0.046,
+   "end": 0.41
   },
   {
    "w": "hard",
-   "start": 0.288,
-   "end": 0.48
+   "start": 0.41,
+   "end": 0.768
   },
   {
    "w": "to",
-   "start": 0.507,
-   "end": 0.56
+   "start": 0.769,
+   "end": 0.907
   },
   {
    "w": "hear?",
-   "start": 0.64,
-   "end": 1.04
+   "start": 0.907,
+   "end": 1.314
   },
   {
    "w": "You",
-   "start": 1.22,
-   "end": 1.76
+   "start": 1.566,
+   "end": 1.695
   },
   {
    "w": "can",
-   "start": 1.8,
-   "end": 1.92
+   "start": 1.695,
+   "end": 1.904
   },
   {
    "w": "listen",
-   "start": 1.966,
-   "end": 2.24
+   "start": 1.904,
+   "end": 2.271
   },
   {
    "w": "once",
-   "start": 2.288,
-   "end": 2.48
+   "start": 2.271,
+   "end": 2.649
   },
   {
    "w": "more,",
-   "start": 2.56,
-   "end": 3.44
+   "start": 2.654,
+   "end": 3.035
   },
   {
    "w": "or",
-   "start": 3.493,
-   "end": 3.6
+   "start": 3.238,
+   "end": 3.377
   },
   {
    "w": "skip",
-   "start": 3.664,
-   "end": 3.92
+   "start": 3.377,
+   "end": 3.727
   },
   {
    "w": "this",
-   "start": 3.952,
-   "end": 4.08
+   "start": 3.728,
+   "end": 4.008
   },
   {
    "w": "one.",
-   "start": 4.16,
-   "end": 5.04
+   "start": 4.011,
+   "end": 4.315
   },
   {
    "w": "Skipping",
-   "start": 5.084,
-   "end": 5.44
+   "start": 4.509,
+   "end": 5.004
   },
   {
    "w": "is",
-   "start": 5.493,
-   "end": 5.6
+   "start": 5.004,
+   "end": 5.162
   },
   {
    "w": "okay.",
-   "start": 5.696,
-   "end": 6.24
+   "start": 5.162,
+   "end": 5.59
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

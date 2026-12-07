@@ -2,99 +2,99 @@
  "key": "tip_extra_word",
  "lang": "en",
  "text": "A small tip: write only what you hear. If you are not sure about a word, listen again.",
- "duration": 6.64,
+ "duration": 6.642,
  "words": [
   {
    "w": "A",
-   "start": 0,
-   "end": 0.08
+   "start": 0.061,
+   "end": 0.142
   },
   {
    "w": "small",
-   "start": 0.133,
-   "end": 0.4
+   "start": 0.142,
+   "end": 0.607
   },
   {
    "w": "tip:",
-   "start": 0.48,
-   "end": 1.44
+   "start": 0.607,
+   "end": 0.972
   },
   {
    "w": "write",
-   "start": 1.493,
-   "end": 1.76
+   "start": 1.278,
+   "end": 1.705
   },
   {
    "w": "only",
-   "start": 1.824,
-   "end": 2.08
+   "start": 1.865,
+   "end": 2.256
   },
   {
    "w": "what",
-   "start": 2.128,
-   "end": 2.32
+   "start": 2.256,
+   "end": 2.568
   },
   {
    "w": "you",
-   "start": 2.36,
-   "end": 2.48
+   "start": 2.57,
+   "end": 2.706
   },
   {
    "w": "hear.",
-   "start": 2.544,
-   "end": 2.88
+   "start": 2.706,
+   "end": 3.027
   },
   {
    "w": "If",
-   "start": 3.173,
-   "end": 3.76
+   "start": 3.324,
+   "end": 3.517
   },
   {
    "w": "you",
-   "start": 3.78,
-   "end": 3.84
+   "start": 3.524,
+   "end": 3.61
   },
   {
    "w": "are",
-   "start": 3.88,
-   "end": 4
+   "start": 3.61,
+   "end": 3.728
   },
   {
    "w": "not",
-   "start": 4.06,
-   "end": 4.24
+   "start": 3.741,
+   "end": 4.087
   },
   {
    "w": "sure",
-   "start": 4.304,
-   "end": 4.56
+   "start": 4.087,
+   "end": 4.454
   },
   {
    "w": "about",
-   "start": 4.6,
-   "end": 4.8
+   "start": 4.455,
+   "end": 4.816
   },
   {
    "w": "a",
-   "start": 4.88,
-   "end": 4.96
+   "start": 4.817,
+   "end": 4.904
   },
   {
    "w": "word,",
-   "start": 5.024,
-   "end": 5.76
+   "start": 4.904,
+   "end": 5.311
   },
   {
    "w": "listen",
-   "start": 5.817,
-   "end": 6.16
+   "start": 5.527,
+   "end": 5.957
   },
   {
    "w": "again.",
-   "start": 6.227,
-   "end": 6.64
+   "start": 5.958,
+   "end": 6.392
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

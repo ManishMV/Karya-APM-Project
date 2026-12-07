@@ -2,69 +2,69 @@
  "key": "controls_canthear",
  "lang": "en",
  "text": "If the sound is not clear, tap Can't hear. We'll help you.",
- "duration": 3.84,
+ "duration": 4.861,
  "words": [
   {
    "w": "If",
    "start": 0,
-   "end": 0.16
+   "end": 0.231
   },
   {
    "w": "the",
-   "start": 0.18,
-   "end": 0.24
+   "start": 0.231,
+   "end": 0.579
   },
   {
    "w": "sound",
-   "start": 0.293,
-   "end": 0.56
+   "start": 0.579,
+   "end": 1.157
   },
   {
    "w": "is",
-   "start": 0.613,
-   "end": 0.72
+   "start": 1.157,
+   "end": 1.389
   },
   {
    "w": "not",
-   "start": 0.76,
-   "end": 0.88
+   "start": 1.389,
+   "end": 1.736
   },
   {
    "w": "clear,",
-   "start": 0.947,
-   "end": 1.52
+   "start": 1.736,
+   "end": 2.315
   },
   {
    "w": "tap",
-   "start": 1.58,
-   "end": 1.76
+   "start": 2.315,
+   "end": 2.662
   },
   {
    "w": "Can't",
-   "start": 1.84,
-   "end": 2.24
+   "start": 2.662,
+   "end": 3.125
   },
   {
    "w": "hear.",
-   "start": 2.304,
-   "end": 2.64
+   "start": 3.125,
+   "end": 3.588
   },
   {
    "w": "We'll",
-   "start": 2.747,
-   "end": 3.04
+   "start": 3.588,
+   "end": 4.051
   },
   {
    "w": "help",
-   "start": 3.088,
-   "end": 3.28
+   "start": 4.051,
+   "end": 4.514
   },
   {
    "w": "you.",
-   "start": 3.34,
-   "end": 3.84
+   "start": 4.514,
+   "end": 4.861
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

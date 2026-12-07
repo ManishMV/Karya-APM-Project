@@ -2,89 +2,89 @@
  "key": "real_1",
  "lang": "en",
  "text": "Training done! Now the real work. No hints from here, and your clips will be checked.",
- "duration": 6.56,
+ "duration": 7.115,
  "words": [
   {
    "w": "Training",
-   "start": 0,
-   "end": 0.4
+   "start": 0.064,
+   "end": 0.551
   },
   {
    "w": "done!",
-   "start": 0.464,
-   "end": 0.8
+   "start": 0.551,
+   "end": 0.948
   },
   {
    "w": "Now",
-   "start": 0.96,
-   "end": 1.44
+   "start": 1.236,
+   "end": 1.543
   },
   {
    "w": "the",
-   "start": 1.48,
-   "end": 1.6
+   "start": 1.543,
+   "end": 1.688
   },
   {
    "w": "real",
-   "start": 1.664,
-   "end": 1.92
+   "start": 1.688,
+   "end": 2.169
   },
   {
    "w": "work.",
-   "start": 2.016,
-   "end": 2.56
+   "start": 2.169,
+   "end": 2.562
   },
   {
    "w": "No",
-   "start": 2.827,
-   "end": 3.36
+   "start": 2.966,
+   "end": 3.364
   },
   {
    "w": "hints",
-   "start": 3.427,
-   "end": 3.76
+   "start": 3.364,
+   "end": 3.768
   },
   {
    "w": "from",
-   "start": 3.792,
-   "end": 3.92
+   "start": 3.769,
+   "end": 4.051
   },
   {
    "w": "here,",
-   "start": 3.984,
-   "end": 4.56
+   "start": 4.052,
+   "end": 4.451
   },
   {
    "w": "and",
-   "start": 4.6,
-   "end": 4.72
+   "start": 4.672,
+   "end": 4.913
   },
   {
    "w": "your",
-   "start": 4.752,
-   "end": 4.88
+   "start": 4.914,
+   "end": 5.274
   },
   {
    "w": "clips",
-   "start": 4.947,
-   "end": 5.28
+   "start": 5.274,
+   "end": 5.767
   },
   {
    "w": "will",
-   "start": 5.312,
-   "end": 5.44
+   "start": 5.937,
+   "end": 6.182
   },
   {
    "w": "be",
-   "start": 5.493,
-   "end": 5.6
+   "start": 6.182,
+   "end": 6.355
   },
   {
    "w": "checked.",
-   "start": 5.65,
-   "end": 6.56
+   "start": 6.355,
+   "end": 6.865
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

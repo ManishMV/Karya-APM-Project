@@ -18,7 +18,7 @@ export const PROMPTS = {
     en: "You'll listen to a short recording and write what you hear.",
     kn: 'ನೀವು ಒಂದು ಚಿಕ್ಕ ಧ್ವನಿಯನ್ನು ಕೇಳಿ, ಕೇಳಿದ್ದನ್ನು ಬರೆಯಬೇಕು.',
   },
-  intro_3: { en: 'Every task you finish counts.', kn: 'ನೀವು ಮುಗಿಸುವ ಪ್ರತಿ ಕೆಲಸವೂ ಮುಖ್ಯ.' },
+  intro_3: { en: 'Every task you finish is important.', kn: 'ನೀವು ಮುಗಿಸುವ ಪ್ರತಿ ಕೆಲಸವೂ ಮುಖ್ಯ.' },
   intro_4: { en: "Don't worry about mistakes. We'll help you.", kn: 'ತಪ್ಪಾದರೆ ಚಿಂತೆ ಬೇಡ. ನಾವು ಸಹಾಯ ಮಾಡುತ್ತೇವೆ.' },
   learn_1: {
     en: "This is an example. You don't need to type anything. First listen, then watch how it is written.",
@@ -33,11 +33,11 @@ export const PROMPTS = {
     kn: 'ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆಯಬೇಡಿ. ಕನ್ನಡ ಅಕ್ಷರಗಳಲ್ಲೇ ಬರೆಯಿರಿ.',
   },
   mistake_2: {
-    en: "Don't leave out any word. Write every word you hear, even small ones.",
+    en: "Don't leave out any word. Write every word you hear.",
     kn: 'ಯಾವ ಪದವನ್ನೂ ಬಿಡಬೇಡಿ. ಕೇಳಿದ ಪ್ರತಿಯೊಂದು ಪದವನ್ನೂ ಬರೆಯಿರಿ.',
   },
   mistake_3: {
-    en: 'Check every letter. One wrong letter makes a different word.',
+    en: 'Check every letter and sign. Even one wrong letter changes the word.',
     kn: 'ಪ್ರತಿ ಅಕ್ಷರ ಮತ್ತು ಚಿಹ್ನೆಯನ್ನು ಗಮನಿಸಿ. ಒಂದು ಅಕ್ಷರ ತಪ್ಪಿದರೂ ಪದ ಬದಲಾಗುತ್ತದೆ.',
   },
   match_1: { en: 'Listen, then tap the line that matches.', kn: 'ಕೇಳಿ, ನಂತರ ಸರಿಯಾದ ಸಾಲನ್ನು ಒತ್ತಿ.' },
@@ -55,7 +55,7 @@ export const PROMPTS = {
   show_answer: { en: "That's okay. Here is the correct answer.", kn: 'ಪರವಾಗಿಲ್ಲ. ಸರಿಯಾದ ಉತ್ತರ ಇಲ್ಲಿದೆ.' },
   controls_replay: { en: 'To hear it again, tap Replay.', kn: 'ಮತ್ತೆ ಕೇಳಲು, "ಮತ್ತೆ ಕೇಳಿ" ಒತ್ತಿ.' },
   controls_slow: {
-    en: "If it's too fast, tap Slow. It plays at half speed.",
+    en: "If it's too fast, tap Slow. It will play slowly.",
     kn: 'ತುಂಬಾ ವೇಗವಾಗಿದ್ದರೆ, "ನಿಧಾನ" ಒತ್ತಿ. ಅದು ನಿಧಾನವಾಗಿ ಕೇಳಿಸುತ್ತದೆ.',
   },
   controls_canthear: {
@@ -108,7 +108,7 @@ export const PROMPTS = {
     kn: 'ಇನ್ನೂ ಸ್ವಲ್ಪ ಅಭ್ಯಾಸ ಮಾಡೋಣ. ಪ್ರತಿಯೊಬ್ಬರೂ ತಮ್ಮದೇ ವೇಗದಲ್ಲಿ ಕಲಿಯುತ್ತಾರೆ. ಸಹಾಯಕ್ಕಾಗಿ ನಿಮ್ಮ ಸಂಯೋಜಕರು ನಿಮಗೆ ಕರೆ ಮಾಡುತ್ತಾರೆ.',
   },
   certificate_1: {
-    en: 'Congratulations! Your certificate is unlocked. You can now work on transcription projects.',
+    en: 'Congratulations! Your certificate is ready. You can now do transcription tasks.',
     kn: 'ಅಭಿನಂದನೆಗಳು! ನಿಮ್ಮ ಪ್ರಮಾಣಪತ್ರ ಸಿದ್ಧವಾಗಿದೆ. ಈಗ ನೀವು ಕೇಳಿ ಬರೆಯುವ ಕೆಲಸಗಳನ್ನು ಮಾಡಬಹುದು.',
   },
   refresher_1: {
@@ -132,7 +132,7 @@ export const PROMPTS = {
     kn: 'ಒಂದು ಸಣ್ಣ ಸಲಹೆ: ಚಿಕ್ಕ ಪದಗಳು ಸುಲಭವಾಗಿ ತಪ್ಪಿಹೋಗುತ್ತವೆ. ಇನ್ನೊಮ್ಮೆ ಕೇಳಿ, ಪದಗಳನ್ನು ಎಣಿಸಿ.',
   },
   tip_spelling: {
-    en: 'A small tip: if a word is hard, play it slowly and write it sound by sound.',
+    en: 'A small tip: listen to a hard word slowly, and write it the way you hear it.',
     kn: 'ಒಂದು ಸಣ್ಣ ಸಲಹೆ: ಕಷ್ಟದ ಪದವನ್ನು ನಿಧಾನವಾಗಿ ಕೇಳಿ, ಕೇಳಿದಂತೆ ಬರೆಯಿರಿ.',
   },
   tip_extra_word: {
@@ -142,5 +142,19 @@ export const PROMPTS = {
 } as const;
 
 export type PromptKey = keyof typeof PROMPTS;
+
+/**
+ * English subtitles under Kannada audio, for lines where the English-mode line is deliberately different
+ * (the English lesson is about English mistakes). Everywhere else the subtitle is the English line itself.
+ */
+const KN_SUBTITLES: Partial<Record<PromptKey, string>> = {
+  mistake_1: "Don't write in English letters. Write in Kannada letters.",
+  tip_wrong_script: 'A small tip: write in Kannada letters. Switch your keyboard to Kannada if you need to.',
+};
+
+/** The English subtitle shown under a prompt in Kannada mode. */
+export function subtitleFor(k: PromptKey): string {
+  return KN_SUBTITLES[k] ?? PROMPTS[k].en;
+}
 
 export const INTRO_KEYS: PromptKey[] = ['intro_1', 'intro_2', 'intro_3', 'intro_4'];

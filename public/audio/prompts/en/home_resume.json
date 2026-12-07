@@ -2,64 +2,64 @@
  "key": "home_resume",
  "lang": "en",
  "text": "Welcome back! Tap Continue to pick up where you left off.",
- "duration": 3.84,
+ "duration": 4.454,
  "words": [
   {
    "w": "Welcome",
-   "start": 0,
-   "end": 0.32
+   "start": 0.058,
+   "end": 0.568
   },
   {
    "w": "back!",
-   "start": 0.4,
-   "end": 1.12
+   "start": 0.568,
+   "end": 0.95
   },
   {
    "w": "Tap",
-   "start": 1.22,
-   "end": 1.52
+   "start": 1.272,
+   "end": 1.543
   },
   {
    "w": "Continue",
-   "start": 1.582,
-   "end": 2.08
+   "start": 1.545,
+   "end": 2.176
   },
   {
    "w": "to",
-   "start": 2.133,
-   "end": 2.24
+   "start": 2.177,
+   "end": 2.314
   },
   {
    "w": "pick",
-   "start": 2.304,
-   "end": 2.56
+   "start": 2.314,
+   "end": 2.604
   },
   {
    "w": "up",
-   "start": 2.64,
-   "end": 2.8
+   "start": 2.604,
+   "end": 2.868
   },
   {
    "w": "where",
-   "start": 2.84,
-   "end": 3.04
+   "start": 2.909,
+   "end": 3.168
   },
   {
    "w": "you",
-   "start": 3.06,
-   "end": 3.12
+   "start": 3.168,
+   "end": 3.338
   },
   {
    "w": "left",
-   "start": 3.184,
-   "end": 3.44
+   "start": 3.338,
+   "end": 3.677
   },
   {
    "w": "off.",
-   "start": 3.5,
-   "end": 3.84
+   "start": 3.736,
+   "end": 4.204
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

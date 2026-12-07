@@ -2,39 +2,39 @@
  "key": "retry",
  "lang": "en",
  "text": "Listen once more and try again.",
- "duration": 2.16,
+ "duration": 2.203,
  "words": [
   {
    "w": "Listen",
-   "start": 0,
-   "end": 0.32
+   "start": 0.062,
+   "end": 0.384
   },
   {
    "w": "once",
    "start": 0.384,
-   "end": 0.64
+   "end": 0.723
   },
   {
    "w": "more",
-   "start": 0.704,
-   "end": 0.96
+   "start": 0.725,
+   "end": 0.991
   },
   {
    "w": "and",
-   "start": 1.06,
-   "end": 1.36
+   "start": 1.085,
+   "end": 1.254
   },
   {
    "w": "try",
-   "start": 1.44,
-   "end": 1.68
+   "start": 1.254,
+   "end": 1.564
   },
   {
    "w": "again.",
-   "start": 1.747,
-   "end": 2.16
+   "start": 1.564,
+   "end": 1.953
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

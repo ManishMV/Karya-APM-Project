@@ -2,64 +2,64 @@
  "key": "mistakes_intro",
  "lang": "en",
  "text": "Now let's look at some common mistakes. Don't write like this.",
- "duration": 4,
+ "duration": 4.465,
  "words": [
   {
    "w": "Now",
    "start": 0,
-   "end": 0.24
+   "end": 0.279
   },
   {
    "w": "let's",
-   "start": 0.3,
-   "end": 0.56
+   "start": 0.279,
+   "end": 0.651
   },
   {
    "w": "look",
-   "start": 0.592,
-   "end": 0.72
+   "start": 0.651,
+   "end": 1.023
   },
   {
    "w": "at",
-   "start": 0.773,
-   "end": 0.88
+   "start": 1.023,
+   "end": 1.209
   },
   {
    "w": "some",
-   "start": 0.912,
-   "end": 1.04
+   "start": 1.209,
+   "end": 1.581
   },
   {
    "w": "common",
-   "start": 1.097,
-   "end": 1.44
+   "start": 1.581,
+   "end": 2.139
   },
   {
    "w": "mistakes.",
-   "start": 1.502,
-   "end": 2.08
+   "start": 2.139,
+   "end": 2.884
   },
   {
    "w": "Don't",
-   "start": 2.28,
-   "end": 3.04
+   "start": 2.884,
+   "end": 3.256
   },
   {
    "w": "write",
-   "start": 3.08,
-   "end": 3.28
+   "start": 3.256,
+   "end": 3.721
   },
   {
    "w": "like",
-   "start": 3.312,
-   "end": 3.44
+   "start": 3.721,
+   "end": 4.093
   },
   {
    "w": "this.",
-   "start": 3.52,
-   "end": 4
+   "start": 4.093,
+   "end": 4.465
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

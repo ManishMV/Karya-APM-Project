@@ -9,7 +9,8 @@
     "preview": "vite preview --host",
     "test": "vitest run",
     "voice": "node scripts/generate-voice.mjs",
-    "check-key": "node scripts/check-no-key.mjs"
+    "check-key": "node scripts/check-no-key.mjs",
+    "check-audio": "node scripts/check-audio.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

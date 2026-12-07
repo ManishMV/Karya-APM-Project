@@ -2,54 +2,54 @@
  "key": "tiles_1",
  "lang": "en",
  "text": "Tap the words in the order you heard them.",
- "duration": 2.8,
+ "duration": 3.019,
  "words": [
   {
    "w": "Tap",
-   "start": 0,
-   "end": 0.32
+   "start": 0.072,
+   "end": 0.388
   },
   {
    "w": "the",
-   "start": 0.36,
-   "end": 0.48
+   "start": 0.39,
+   "end": 0.531
   },
   {
    "w": "words",
-   "start": 0.547,
-   "end": 0.88
+   "start": 0.531,
+   "end": 1.036
   },
   {
    "w": "in",
-   "start": 0.96,
-   "end": 1.12
+   "start": 1.112,
+   "end": 1.275
   },
   {
    "w": "the",
-   "start": 1.14,
-   "end": 1.2
+   "start": 1.275,
+   "end": 1.432
   },
   {
    "w": "order",
-   "start": 1.28,
-   "end": 1.68
+   "start": 1.524,
+   "end": 1.91
   },
   {
    "w": "you",
-   "start": 1.74,
-   "end": 1.92
+   "start": 1.91,
+   "end": 2.144
   },
   {
    "w": "heard",
-   "start": 1.987,
-   "end": 2.32
+   "start": 2.144,
+   "end": 2.51
   },
   {
    "w": "them.",
-   "start": 2.368,
-   "end": 2.8
+   "start": 2.512,
+   "end": 2.769
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

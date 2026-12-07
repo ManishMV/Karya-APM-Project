@@ -2,99 +2,99 @@
  "key": "tip_missing_word",
  "lang": "en",
  "text": "A small tip: small words are easy to miss. Play the clip once more and count the words.",
- "duration": 9.12,
+ "duration": 6.44,
  "words": [
   {
    "w": "A",
-   "start": 0,
-   "end": 0.08
+   "start": 0.059,
+   "end": 0.137
   },
   {
    "w": "small",
-   "start": 0.133,
-   "end": 0.4
+   "start": 0.137,
+   "end": 0.57
   },
   {
    "w": "tip:",
-   "start": 0.48,
-   "end": 0.8
+   "start": 0.57,
+   "end": 0.936
   },
   {
    "w": "small",
-   "start": 0.96,
-   "end": 1.76
+   "start": 1.176,
+   "end": 1.644
   },
   {
    "w": "words",
-   "start": 1.853,
-   "end": 2.32
+   "start": 1.644,
+   "end": 2.026
   },
   {
    "w": "are",
-   "start": 2.36,
-   "end": 2.48
+   "start": 2.091,
+   "end": 2.226
   },
   {
    "w": "easy",
-   "start": 2.544,
-   "end": 2.8
+   "start": 2.304,
+   "end": 2.675
   },
   {
    "w": "to",
-   "start": 2.853,
-   "end": 2.96
+   "start": 2.675,
+   "end": 2.845
   },
   {
    "w": "miss.",
-   "start": 3.04,
-   "end": 3.44
+   "start": 2.845,
+   "end": 3.304
   },
   {
    "w": "Play",
-   "start": 3.632,
-   "end": 4.4
+   "start": 3.492,
+   "end": 3.684
   },
   {
    "w": "the",
-   "start": 4.42,
-   "end": 4.48
+   "start": 3.685,
+   "end": 3.788
   },
   {
    "w": "clip",
-   "start": 4.544,
-   "end": 4.8
+   "start": 3.789,
+   "end": 4.094
   },
   {
    "w": "once",
-   "start": 4.848,
-   "end": 5.04
+   "start": 4.095,
+   "end": 4.511
   },
   {
    "w": "more",
-   "start": 5.104,
-   "end": 5.36
+   "start": 4.53,
+   "end": 4.831
   },
   {
    "w": "and",
-   "start": 5.42,
-   "end": 5.6
+   "start": 5.055,
+   "end": 5.225
   },
   {
    "w": "count",
-   "start": 5.68,
-   "end": 6.08
+   "start": 5.226,
+   "end": 5.563
   },
   {
    "w": "the",
-   "start": 6.1,
-   "end": 6.16
+   "start": 5.563,
+   "end": 5.65
   },
   {
    "w": "words.",
-   "start": 6.253,
-   "end": 9.12
+   "start": 5.661,
+   "end": 6.19
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

@@ -1,60 +1,70 @@
 {
  "key": "mistake_3",
  "lang": "en",
- "text": "Check every letter. One wrong letter makes a different word.",
- "duration": 4,
+ "text": "Check every letter and sign. Even one wrong letter changes the word.",
+ "duration": 5.159,
  "words": [
   {
    "w": "Check",
-   "start": 0,
-   "end": 0.24
+   "start": 0.054,
+   "end": 0.353
   },
   {
    "w": "every",
-   "start": 0.307,
-   "end": 0.64
-  },
-  {
-   "w": "letter.",
-   "start": 0.697,
-   "end": 1.12
-  },
-  {
-   "w": "One",
-   "start": 1.34,
-   "end": 2
-  },
-  {
-   "w": "wrong",
-   "start": 2.04,
-   "end": 2.24
+   "start": 0.438,
+   "end": 0.825
   },
   {
    "w": "letter",
-   "start": 2.297,
-   "end": 2.64
+   "start": 0.825,
+   "end": 1.224
   },
   {
-   "w": "makes",
-   "start": 2.693,
-   "end": 2.96
+   "w": "and",
+   "start": 1.224,
+   "end": 1.362
   },
   {
-   "w": "a",
-   "start": 3,
-   "end": 3.04
+   "w": "sign.",
+   "start": 1.362,
+   "end": 1.89
   },
   {
-   "w": "different",
-   "start": 3.08,
-   "end": 3.44
+   "w": "Even",
+   "start": 2.104,
+   "end": 2.426
+  },
+  {
+   "w": "one",
+   "start": 2.427,
+   "end": 2.927
+  },
+  {
+   "w": "wrong",
+   "start": 2.927,
+   "end": 3.228
+  },
+  {
+   "w": "letter",
+   "start": 3.228,
+   "end": 3.732
+  },
+  {
+   "w": "changes",
+   "start": 3.854,
+   "end": 4.392
+  },
+  {
+   "w": "the",
+   "start": 4.394,
+   "end": 4.523
   },
   {
    "w": "word.",
-   "start": 3.52,
-   "end": 4
+   "start": 4.523,
+   "end": 4.909
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

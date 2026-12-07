@@ -2,74 +2,74 @@
  "key": "second_trial_1",
  "lang": "en",
  "text": "Well done! You are ready for a second trial batch of five clips.",
- "duration": 3.76,
+ "duration": 4.974,
  "words": [
   {
    "w": "Well",
-   "start": 0,
-   "end": 0.16
+   "start": 0.061,
+   "end": 0.426
   },
   {
    "w": "done!",
-   "start": 0.24,
-   "end": 0.76
+   "start": 0.426,
+   "end": 0.848
   },
   {
    "w": "You",
-   "start": 0.81,
-   "end": 0.96
+   "start": 1.091,
+   "end": 1.389
   },
   {
    "w": "are",
-   "start": 1,
-   "end": 1.12
+   "start": 1.39,
+   "end": 1.57
   },
   {
    "w": "ready",
-   "start": 1.16,
-   "end": 1.36
+   "start": 1.57,
+   "end": 1.955
   },
   {
    "w": "for",
-   "start": 1.4,
-   "end": 1.52
+   "start": 1.956,
+   "end": 2.17
   },
   {
    "w": "a",
-   "start": 1.56,
-   "end": 1.6
+   "start": 2.17,
+   "end": 2.242
   },
   {
    "w": "second",
-   "start": 1.657,
-   "end": 2
+   "start": 2.242,
+   "end": 2.751
   },
   {
    "w": "trial",
-   "start": 2.067,
-   "end": 2.4
+   "start": 2.751,
+   "end": 3.107
   },
   {
    "w": "batch",
-   "start": 2.453,
-   "end": 2.72
+   "start": 3.108,
+   "end": 3.511
   },
   {
    "w": "of",
-   "start": 2.773,
-   "end": 2.88
+   "start": 3.583,
+   "end": 3.727
   },
   {
    "w": "five",
-   "start": 2.928,
-   "end": 3.12
+   "start": 3.728,
+   "end": 4.154
   },
   {
    "w": "clips.",
-   "start": 3.2,
-   "end": 3.76
+   "start": 4.155,
+   "end": 4.724
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

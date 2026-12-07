@@ -2,69 +2,69 @@
  "key": "home_checking",
  "lang": "en",
  "text": "Your work is being checked. You will get the results by tomorrow.",
- "duration": 4.64,
+ "duration": 3.902,
  "words": [
   {
    "w": "Your",
-   "start": 0,
-   "end": 0.24
+   "start": 0.056,
+   "end": 0.263
   },
   {
    "w": "work",
-   "start": 0.32,
-   "end": 0.64
+   "start": 0.263,
+   "end": 0.628
   },
   {
    "w": "is",
-   "start": 0.72,
-   "end": 0.88
+   "start": 0.649,
+   "end": 0.838
   },
   {
    "w": "being",
-   "start": 0.933,
-   "end": 1.2
+   "start": 0.841,
+   "end": 1.131
   },
   {
    "w": "checked.",
-   "start": 1.26,
-   "end": 1.76
+   "start": 1.131,
+   "end": 1.65
   },
   {
    "w": "You",
-   "start": 1.94,
-   "end": 2.48
+   "start": 1.876,
+   "end": 2.008
   },
   {
    "w": "will",
-   "start": 2.512,
-   "end": 2.64
+   "start": 2.008,
+   "end": 2.144
   },
   {
    "w": "get",
-   "start": 2.72,
-   "end": 2.96
+   "start": 2.144,
+   "end": 2.327
   },
   {
    "w": "the",
-   "start": 2.98,
-   "end": 3.04
+   "start": 2.329,
+   "end": 2.431
   },
   {
    "w": "results",
-   "start": 3.12,
-   "end": 3.68
+   "start": 2.431,
+   "end": 2.956
   },
   {
    "w": "by",
-   "start": 3.76,
-   "end": 3.92
+   "start": 2.957,
+   "end": 3.136
   },
   {
    "w": "tomorrow.",
-   "start": 3.982,
-   "end": 4.64
+   "start": 3.136,
+   "end": 3.652
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

@@ -2,54 +2,54 @@
  "key": "home_1",
  "lang": "en",
  "text": "You have a new task. Tap Start to begin.",
- "duration": 3.36,
+ "duration": 3.739,
  "words": [
   {
    "w": "You",
-   "start": 0,
-   "end": 0.08
+   "start": 0.058,
+   "end": 0.189
   },
   {
    "w": "have",
-   "start": 0.128,
-   "end": 0.32
+   "start": 0.189,
+   "end": 0.423
   },
   {
    "w": "a",
-   "start": 0.38,
-   "end": 0.44
+   "start": 0.494,
+   "end": 0.499
   },
   {
    "w": "new",
-   "start": 0.47,
-   "end": 0.56
+   "start": 0.499,
+   "end": 0.82
   },
   {
    "w": "task.",
-   "start": 0.672,
-   "end": 1.2
+   "start": 0.82,
+   "end": 1.387
   },
   {
    "w": "Tap",
-   "start": 1.4,
-   "end": 2
+   "start": 1.631,
+   "end": 2.049
   },
   {
    "w": "Start",
-   "start": 2.093,
-   "end": 2.56
+   "start": 2.05,
+   "end": 2.685
   },
   {
    "w": "to",
-   "start": 2.64,
-   "end": 2.8
+   "start": 2.952,
+   "end": 3.032
   },
   {
    "w": "begin.",
-   "start": 2.867,
-   "end": 3.36
+   "start": 3.032,
+   "end": 3.489
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

@@ -2,54 +2,54 @@
  "key": "home_2",
  "lang": "en",
  "text": "Your work was checked. Tap to see your results.",
- "duration": 3.04,
+ "duration": 3.661,
  "words": [
   {
    "w": "Your",
-   "start": 0,
-   "end": 0.16
+   "start": 0.063,
+   "end": 0.346
   },
   {
    "w": "work",
-   "start": 0.224,
-   "end": 0.48
+   "start": 0.346,
+   "end": 0.77
   },
   {
    "w": "was",
-   "start": 0.52,
-   "end": 0.64
+   "start": 0.771,
+   "end": 1.034
   },
   {
    "w": "checked.",
-   "start": 0.7,
-   "end": 1.2
+   "start": 1.035,
+   "end": 1.552
   },
   {
    "w": "Tap",
-   "start": 1.36,
-   "end": 1.84
+   "start": 1.754,
+   "end": 2.066
   },
   {
    "w": "to",
-   "start": 1.893,
-   "end": 2
+   "start": 2.068,
+   "end": 2.197
   },
   {
    "w": "see",
-   "start": 2.04,
-   "end": 2.16
+   "start": 2.202,
+   "end": 2.519
   },
   {
    "w": "your",
-   "start": 2.192,
-   "end": 2.32
+   "start": 2.519,
+   "end": 2.688
   },
   {
    "w": "results.",
-   "start": 2.4,
-   "end": 3.04
+   "start": 2.688,
+   "end": 3.411
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

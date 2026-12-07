@@ -1,6 +1,6 @@
 import { useCallback, useRef, useState } from 'react';
 import { useApp, useOnMount, useSay, useSpeaking, useStopOnUnmount, useSub, wait } from '../AppContext';
-import { INTRO_KEYS, PROMPTS } from '../content/prompts';
+import { INTRO_KEYS, PROMPTS, subtitleFor } from '../content/prompts';
 import { Avatar } from '../components/Avatar';
 import { Replay } from '../components/Icons';
 import { BigButton, Bubble, KaraokeLine, LearnHeader, Screen, TextButton } from '../components/ui';
@@ -67,7 +67,7 @@ export default function Step1Intro() {
         <Avatar size={156} speaking={speaking} onClick={() => void playFrom(line, true)} label={t('hearAgain')} />
 
         <div className="w-full" aria-live="polite">
-          <Bubble tail="top-center" big sub={sub(PROMPTS[key].en)} onReplay={() => void playFrom(line, true)} replayLabel={t('hearAgain')}>
+          <Bubble tail="top-center" big sub={sub(subtitleFor(key))} onReplay={() => void playFrom(line, true)} replayLabel={t('hearAgain')}>
             <KaraokeLine text={PROMPTS[key][lang]} active={word} />
           </Bubble>
         </div>

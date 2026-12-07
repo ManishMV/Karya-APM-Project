@@ -2,104 +2,104 @@
  "key": "tip_vowel_sign",
  "lang": "en",
  "text": "A small tip: look at the sign at the end of each word. One missing sign changes the word.",
- "duration": 7.12,
+ "duration": 6.976,
  "words": [
   {
    "w": "A",
-   "start": 0,
-   "end": 0.08
+   "start": 0.124,
+   "end": 0.129
   },
   {
    "w": "small",
-   "start": 0.133,
-   "end": 0.4
+   "start": 0.129,
+   "end": 0.596
   },
   {
    "w": "tip:",
-   "start": 0.48,
-   "end": 0.8
+   "start": 0.596,
+   "end": 1.026
   },
   {
    "w": "look",
-   "start": 0.976,
-   "end": 1.68
+   "start": 1.324,
+   "end": 1.618
   },
   {
    "w": "at",
-   "start": 1.733,
-   "end": 1.84
+   "start": 1.618,
+   "end": 1.753
   },
   {
    "w": "the",
-   "start": 1.86,
-   "end": 1.92
+   "start": 1.754,
+   "end": 1.854
   },
   {
    "w": "sign",
-   "start": 1.984,
-   "end": 2.24
+   "start": 1.861,
+   "end": 2.345
   },
   {
    "w": "at",
-   "start": 2.293,
-   "end": 2.4
+   "start": 2.409,
+   "end": 2.548
   },
   {
    "w": "the",
-   "start": 2.42,
-   "end": 2.48
+   "start": 2.552,
+   "end": 2.703
   },
   {
    "w": "end",
-   "start": 2.56,
-   "end": 2.8
+   "start": 2.862,
+   "end": 3.129
   },
   {
    "w": "of",
-   "start": 2.827,
-   "end": 2.88
+   "start": 3.129,
+   "end": 3.314
   },
   {
    "w": "each",
-   "start": 2.944,
-   "end": 3.2
+   "start": 3.403,
+   "end": 3.691
   },
   {
    "w": "word.",
-   "start": 3.28,
-   "end": 3.68
+   "start": 3.693,
+   "end": 4.029
   },
   {
    "w": "One",
-   "start": 3.98,
-   "end": 4.88
+   "start": 4.202,
+   "end": 4.612
   },
   {
    "w": "missing",
-   "start": 4.93,
-   "end": 5.28
+   "start": 4.612,
+   "end": 5.022
   },
   {
    "w": "sign",
-   "start": 5.376,
-   "end": 5.76
+   "start": 5.022,
+   "end": 5.505
   },
   {
    "w": "changes",
-   "start": 5.85,
-   "end": 6.48
+   "start": 5.714,
+   "end": 6.25
   },
   {
    "w": "the",
-   "start": 6.5,
-   "end": 6.56
+   "start": 6.252,
+   "end": 6.371
   },
   {
    "w": "word.",
-   "start": 6.656,
-   "end": 7.12
+   "start": 6.371,
+   "end": 6.726
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

@@ -2,64 +2,64 @@
  "key": "mistake_1",
  "lang": "en",
  "text": "Don't use short forms like t-m-r-w. Write every word in full.",
- "duration": 6,
+ "duration": 6.163,
  "words": [
   {
    "w": "Don't",
    "start": 0,
-   "end": 0.24
+   "end": 0.548
   },
   {
    "w": "use",
-   "start": 0.32,
-   "end": 0.56
+   "start": 0.548,
+   "end": 0.959
   },
   {
    "w": "short",
-   "start": 0.627,
-   "end": 0.96
+   "start": 0.959,
+   "end": 1.643
   },
   {
    "w": "forms",
-   "start": 1.04,
-   "end": 1.44
+   "start": 1.643,
+   "end": 2.328
   },
   {
    "w": "like",
-   "start": 1.52,
-   "end": 1.84
+   "start": 2.328,
+   "end": 2.876
   },
   {
    "w": "t-m-r-w.",
-   "start": 2,
-   "end": 4.16
+   "start": 2.876,
+   "end": 3.424
   },
   {
    "w": "Write",
-   "start": 4.213,
-   "end": 4.48
+   "start": 3.424,
+   "end": 4.109
   },
   {
    "w": "every",
-   "start": 4.533,
-   "end": 4.8
+   "start": 4.109,
+   "end": 4.793
   },
   {
    "w": "word",
-   "start": 4.88,
-   "end": 5.2
+   "start": 4.793,
+   "end": 5.341
   },
   {
    "w": "in",
-   "start": 5.28,
-   "end": 5.44
+   "start": 5.341,
+   "end": 5.615
   },
   {
    "w": "full.",
-   "start": 5.536,
-   "end": 6
+   "start": 5.615,
+   "end": 6.163
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

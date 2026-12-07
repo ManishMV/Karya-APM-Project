@@ -2,74 +2,74 @@
  "key": "type_1",
  "lang": "en",
  "text": "Now write it yourself. You can listen as many times as you want.",
- "duration": 4.48,
+ "duration": 4.482,
  "words": [
   {
    "w": "Now",
-   "start": 0,
-   "end": 0.32
+   "start": 0.062,
+   "end": 0.271
   },
   {
    "w": "write",
-   "start": 0.387,
-   "end": 0.72
+   "start": 0.271,
+   "end": 0.673
   },
   {
    "w": "it",
-   "start": 0.773,
-   "end": 0.88
+   "start": 0.674,
+   "end": 0.811
   },
   {
    "w": "yourself.",
-   "start": 0.942,
-   "end": 1.52
+   "start": 0.811,
+   "end": 1.652
   },
   {
    "w": "You",
-   "start": 1.68,
-   "end": 2.16
+   "start": 1.858,
+   "end": 1.964
   },
   {
    "w": "can",
-   "start": 2.2,
-   "end": 2.32
+   "start": 1.964,
+   "end": 2.148
   },
   {
    "w": "listen",
-   "start": 2.377,
-   "end": 2.72
+   "start": 2.148,
+   "end": 2.556
   },
   {
    "w": "as",
-   "start": 2.773,
-   "end": 2.88
+   "start": 2.557,
+   "end": 2.737
   },
   {
    "w": "many",
-   "start": 2.944,
-   "end": 3.2
+   "start": 2.743,
+   "end": 3.045
   },
   {
    "w": "times",
-   "start": 3.267,
-   "end": 3.6
+   "start": 3.045,
+   "end": 3.415
   },
   {
    "w": "as",
-   "start": 3.68,
-   "end": 3.84
+   "start": 3.415,
+   "end": 3.596
   },
   {
    "w": "you",
-   "start": 3.86,
-   "end": 3.92
+   "start": 3.604,
+   "end": 3.751
   },
   {
    "w": "want.",
-   "start": 4,
-   "end": 4.48
+   "start": 3.751,
+   "end": 4.232
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }

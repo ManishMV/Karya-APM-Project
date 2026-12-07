@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { useApp, useSay, useSpeaking, useStopOnUnmount, useSub } from '../AppContext';
-import { PROMPTS, type PromptKey } from '../content/prompts';
+import { PROMPTS, subtitleFor, type PromptKey } from '../content/prompts';
 import { audio } from '../lib/audio';
 import { TRAINING_STEPS, homeCard, type HomeCard } from '../lib/progress';
 import { Bell, Check, Clipboard, Clock, Headphones, Menu, Speaker } from '../components/Icons';
@@ -239,7 +239,7 @@ export function Home({ nextDay = false }: { nextDay?: boolean }) {
         {showLine && (
           <div className="w-full rounded-xl bg-mint-banner px-4 py-2.5 text-center text-[16px] font-medium text-teal-dark shadow-sm motion-safe:animate-rise" aria-live="polite">
             <KaraokeLine text={PROMPTS[line][lang]} active={word} />
-            <Sub>{sub(PROMPTS[line].en)}</Sub>
+            <Sub>{sub(subtitleFor(line))}</Sub>
           </div>
         )}
         {/* Pulsing speaker invites the first tap */}

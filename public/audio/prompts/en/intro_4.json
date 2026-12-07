@@ -2,44 +2,44 @@
  "key": "intro_4",
  "lang": "en",
  "text": "Don't worry about mistakes. We'll help you.",
- "duration": 2.48,
+ "duration": 3.364,
  "words": [
   {
    "w": "Don't",
    "start": 0,
-   "end": 0.16
+   "end": 0.408
   },
   {
    "w": "worry",
-   "start": 0.213,
-   "end": 0.48
+   "start": 0.408,
+   "end": 0.917
   },
   {
    "w": "about",
-   "start": 0.533,
-   "end": 0.8
+   "start": 0.917,
+   "end": 1.427
   },
   {
    "w": "mistakes.",
-   "start": 0.871,
-   "end": 1.68
+   "start": 1.427,
+   "end": 2.243
   },
   {
    "w": "We'll",
-   "start": 1.707,
-   "end": 1.84
+   "start": 2.243,
+   "end": 2.65
   },
   {
    "w": "help",
-   "start": 1.904,
-   "end": 2.16
+   "start": 2.65,
+   "end": 3.058
   },
   {
    "w": "you.",
-   "start": 2.2,
-   "end": 2.48
+   "start": 3.058,
+   "end": 3.364
   }
  ],
- "provider": "elevenlabs",
+ "provider": "sarvam",
  "placeholder": true
 }
