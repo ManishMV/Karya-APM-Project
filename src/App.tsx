@@ -24,12 +24,10 @@ import Step7Real from './steps/Step7Real';
 import Step8NextDay from './steps/Step8NextDay';
 import Step9Review from './steps/Step9Review';
 
-const WALK = '#walkthrough';
-const ABOUT = '#about';
-/** Which view the URL asks for. A bare URL shows the intro only to first-time visitors. */
+const WALK = '/walkthrough';
+/** The intro lives at the main URL, the walkthrough at /walkthrough. Returning visitors skip the intro on a fresh load. */
 function introFromUrl(): boolean {
-  if (location.hash === WALK) return false;
-  if (location.hash === ABOUT) return true;
+  if (location.pathname === WALK) return false;
   return introPending();
 }
 
@@ -114,10 +112,10 @@ export default function App() {
 
   // Intro and walkthrough each get a URL, so the browser's back/forward buttons move between them.
   useEffect(() => {
-    if (!introFromUrl() && location.hash !== WALK) history.replaceState(null, '', WALK);
+    if (!introFromUrl() && location.pathname !== WALK) history.replaceState(null, '', WALK);
     const onPop = () => {
       audio.stop();
-      setIntro(location.hash !== WALK);
+      setIntro(location.pathname !== WALK);
       window.scrollTo(0, 0);
     };
     window.addEventListener('popstate', onPop);
@@ -247,7 +245,7 @@ export default function App() {
   const placeholder = !!clips?.all.some((c) => c.placeholder);
   const openIntro = () => {
     audio.stop();
-    history.pushState({ fromWalkthrough: true }, '', ABOUT);
+    history.pushState({ fromWalkthrough: true }, '', '/');
     setIntro(true);
     window.scrollTo(0, 0);
   };
