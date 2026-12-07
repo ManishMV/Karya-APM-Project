@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { ReviewerAction } from '../AppContext';
 import type { Lang } from '../content/prompts';
-import { MODES, REVIEWER_NOTES, REVIEWER_STEP_COUNT, modeOf } from '../content/reviewerNotes';
+import { MODES, REVIEWER_NOTES, REVIEWER_STEP_COUNT } from '../content/reviewerNotes';
 import { downloadSession, subscribe, type LogEvent } from '../lib/events';
 import { OUTCOMES, type Outcome } from '../content/reviewSample';
 import type { HomeCard } from '../lib/progress';
@@ -108,29 +108,6 @@ export function TopBar(c: ReviewerControls) {
 
 function stepLabel(step: number) {
   return step === 0 ? 'Home · before the flow' : `Step ${step} of ${REVIEWER_STEP_COUNT}`;
-}
-
-/** Practice / Real / Review: what each mode means, with the current one highlighted. */
-function ModeStrip({ step }: { step: number }) {
-  const current = modeOf(step);
-  return (
-    <div>
-      <Label>Practice vs real</Label>
-      <ol className="mt-2 grid gap-px border border-rv-line bg-rv-line">
-        {MODES.map((m) => {
-          const on = m.key === current;
-          return (
-            <li key={m.key} className={`flex gap-3 p-3 ${on ? 'bg-[#EEF3FD]' : 'bg-white'}`}>
-              <span className={`mt-0.5 w-[74px] shrink-0 font-mono text-[10.5px] uppercase tracking-[0.08em] ${on ? 'text-rv-blue' : 'text-rv-mute'}`}>
-                {m.short} · {m.steps.length > 1 ? `${m.steps[0]}–${m.steps[m.steps.length - 1]}` : m.steps[0]}
-              </span>
-              <span className={`text-[13px] leading-snug ${on ? 'text-rv-ink' : 'text-rv-mute'}`}>{m.text}</span>
-            </li>
-          );
-        })}
-      </ol>
-    </div>
-  );
 }
 
 function fmtData(e: LogEvent) {
@@ -310,8 +287,6 @@ export function ReviewerPanel(props: PanelProps) {
         </p>
       )}
 
-      <ModeStrip step={step} />
-
       {actions.length > 0 && (
         <div>
           <Label>Reviewer helpers</Label>
@@ -332,26 +307,28 @@ export function ReviewerPanel(props: PanelProps) {
         </div>
       )}
 
-      <div>
-        <div className="mb-2 flex items-end justify-between">
-          <div>
+      {/* The instrumentation behind "How I'd measure it". Folded by default to keep the notes short. */}
+      <details className="group border border-rv-line bg-white">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 hover:bg-rv-bg focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-rv-blue [&::-webkit-details-marker]:hidden">
+          <span>
             <Label>What gets logged</Label>
-            <p className="mt-1 text-[12.5px] text-rv-mute">{n.logs.join(' · ')}</p>
-          </div>
+            <span className="mt-1 block text-[12.5px] text-rv-mute">{n.logs.join(' · ')}</span>
+          </span>
+          <span className="shrink-0 text-rv-mute transition-transform group-open:rotate-180" aria-hidden>
+            ▾
+          </span>
+        </summary>
+        <div className="border-t border-rv-line p-3">
+          <EventLog />
+          <button
+            type="button"
+            onClick={downloadSession}
+            className="mt-3 flex h-[38px] w-full items-center justify-center gap-2 border border-rv-line bg-white text-[14px] font-medium text-rv-ink transition-colors hover:bg-rv-bg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rv-blue"
+          >
+            Download session JSON <span aria-hidden>↓</span>
+          </button>
         </div>
-        <EventLog />
-        <button
-          type="button"
-          onClick={downloadSession}
-          className={`mt-3 flex h-[38px] w-full items-center justify-center gap-2 text-[14px] font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rv-blue ${
-            step === 9 ? 'bg-rv-blue text-white hover:bg-rv-blueDark' : 'border border-rv-line bg-white text-rv-ink hover:bg-rv-bg'
-          }`}
-        >
-          Download session JSON <span aria-hidden>↓</span>
-        </button>
-      </div>
-
-      <p className="border-t border-rv-line pt-4 font-mono text-[10.5px] uppercase tracking-[0.08em] text-rv-mute">Concept prototype by Manish M V · Not affiliated with or endorsed by Karya</p>
+      </details>
     </div>
   );
 }
