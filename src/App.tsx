@@ -12,7 +12,7 @@ import { buildReview } from './lib/review';
 import { RecapBar } from './components/RecapBar';
 import { PhoneFrame, usePhoneScale } from './components/PhoneFrame';
 import { MobileReviewer, ReviewerPanel, TopBar } from './components/ReviewerPanel';
-import { Intro, introPending, markIntroSeen } from './components/Intro';
+import { Intro } from './components/Intro';
 import Step0Home from './steps/Step0Home';
 import Step1Intro from './steps/Step1Intro';
 import Step2Watch from './steps/Step2Watch';
@@ -25,11 +25,8 @@ import Step8NextDay from './steps/Step8NextDay';
 import Step9Review from './steps/Step9Review';
 
 const WALK = '/walkthrough';
-/** The intro lives at the main URL, the walkthrough at /walkthrough. Returning visitors skip the intro on a fresh load. */
-function introFromUrl(): boolean {
-  if (location.pathname === WALK) return false;
-  return introPending();
-}
+/** The intro lives at the main URL, the walkthrough at /walkthrough. */
+const introFromUrl = () => location.pathname !== WALK;
 
 const STEPS: ComponentType[] = [Step0Home, Step1Intro, Step2Watch, Step3Mistakes, Step4Match, Step5Tiles, Step6Typing, Step7Real, Step8NextDay, Step9Review];
 const LAST = STEPS.length - 1;
@@ -112,7 +109,6 @@ export default function App() {
 
   // Intro and walkthrough each get a URL, so the browser's back/forward buttons move between them.
   useEffect(() => {
-    if (!introFromUrl() && location.pathname !== WALK) history.replaceState(null, '', WALK);
     const onPop = () => {
       audio.stop();
       setIntro(location.pathname !== WALK);
@@ -266,7 +262,6 @@ export default function App() {
     return (
       <Intro
         onStart={() => {
-          markIntroSeen();
           goTo(0);
           // Opened from the walkthrough: step back to it, so history doesn't pile up.
           if (history.state?.fromWalkthrough) history.back();

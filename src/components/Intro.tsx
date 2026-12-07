@@ -1,24 +1,5 @@
 import { useState } from "react";
 
-const SEEN_KEY = "learnhub.introSeen.v1";
-
-/** True until the intro has been closed once on this browser. */
-export function introPending(): boolean {
-  try {
-    return localStorage.getItem(SEEN_KEY) !== "1";
-  } catch {
-    return true;
-  }
-}
-
-export function markIntroSeen() {
-  try {
-    localStorage.setItem(SEEN_KEY, "1");
-  } catch {
-    /* private mode: it simply shows again next time */
-  }
-}
-
 const SECTIONS = [
   {
     heading: "Problem statement",
