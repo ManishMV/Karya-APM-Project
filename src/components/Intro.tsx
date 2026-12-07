@@ -38,12 +38,6 @@ const SECTIONS = [
   },
 ] as { heading: string; body?: string; lines?: [string, string][] }[];
 
-const PILLS = [
-  "Practice · steps 1–6",
-  "Real clips · step 7",
-  "Results next day · steps 8–9",
-];
-
 const TOOLS = [
   { name: "Claude Code", logo: "/logos/claude-code.svg" },
   { name: "ElevenLabs", logo: "/logos/elevenlabs.svg" },
@@ -151,24 +145,8 @@ export function Intro({ onStart }: { onStart: () => void }) {
             ))}
           </div>
 
-          <div className="lg:mt-12 lg:border-t lg:border-rv-line lg:pt-10">
-            <section className="mt-8 lg:mt-0">
-              <h2 className="text-[17px] font-semibold sm:text-[18px]">
-                What&apos;s inside
-              </h2>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {PILLS.map((p) => (
-                  <li
-                    key={p}
-                    className="rounded-full bg-brand-light px-3.5 py-1.5 text-[14px] font-medium text-teal"
-                  >
-                    {p}
-                  </li>
-                ))}
-              </ul>
-            </section>
-
-            <div className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:mt-8">
+          <div className="lg:mt-12">
+            <div className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:mt-0">
               <button
                 type="button"
                 onClick={onStart}
