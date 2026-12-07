@@ -24,6 +24,15 @@ import Step7Real from './steps/Step7Real';
 import Step8NextDay from './steps/Step8NextDay';
 import Step9Review from './steps/Step9Review';
 
+const WALK = '#walkthrough';
+const ABOUT = '#about';
+/** Which view the URL asks for. A bare URL shows the intro only to first-time visitors. */
+function introFromUrl(): boolean {
+  if (location.hash === WALK) return false;
+  if (location.hash === ABOUT) return true;
+  return introPending();
+}
+
 const STEPS: ComponentType[] = [Step0Home, Step1Intro, Step2Watch, Step3Mistakes, Step4Match, Step5Tiles, Step6Typing, Step7Real, Step8NextDay, Step9Review];
 const LAST = STEPS.length - 1;
 
@@ -90,7 +99,7 @@ export default function App() {
   // Step she resumed into from the home card, for the one-line "welcome back" recap.
   const [recap, setRecap] = useState<number | null>(null);
   const isDesktop = useIsDesktop();
-  const [intro, setIntro] = useState(introPending);
+  const [intro, setIntro] = useState(introFromUrl);
   const scale = usePhoneScale(TOP_BAR + PAD_Y);
 
   useEffect(() => {
@@ -101,6 +110,18 @@ export default function App() {
       off();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Intro and walkthrough each get a URL, so the browser's back/forward buttons move between them.
+  useEffect(() => {
+    if (!introFromUrl() && location.hash !== WALK) history.replaceState(null, '', WALK);
+    const onPop = () => {
+      audio.stop();
+      setIntro(location.hash !== WALK);
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
   }, []);
 
   useEffect(() => {
@@ -226,6 +247,7 @@ export default function App() {
   const placeholder = !!clips?.all.some((c) => c.placeholder);
   const openIntro = () => {
     audio.stop();
+    history.pushState({ fromWalkthrough: true }, '', ABOUT);
     setIntro(true);
     window.scrollTo(0, 0);
   };
@@ -247,8 +269,11 @@ export default function App() {
       <Intro
         onStart={() => {
           markIntroSeen();
-          setIntro(false);
           goTo(0);
+          // Opened from the walkthrough: step back to it, so history doesn't pile up.
+          if (history.state?.fromWalkthrough) history.back();
+          else history.pushState(null, '', WALK);
+          setIntro(false);
         }}
       />
     );
