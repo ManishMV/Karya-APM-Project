@@ -120,7 +120,7 @@ export default function Step4Match() {
                 isRight ? 'border-brand bg-brand-light' : isWrong ? 'border-[#E0A15A] motion-safe:animate-shake' : 'border-[#C9D6D3]'
               }`}
             >
-              <span className="optical-center flex-1">
+              <span className="flex-1">
                 {line}
                 <Sub>{isRight ? sub(glosses[i] ?? '') : null}</Sub>
               </span>

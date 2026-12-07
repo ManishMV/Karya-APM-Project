@@ -11,21 +11,13 @@ body {
   margin: 0;
   background: #e9efee;
   color: #1b1f1e;
-  font-family: 'Noto Sans Kannada', 'Noto Sans', system-ui, sans-serif;
+  /* Noto Sans first: its line metrics centre text in buttons and pills. Kannada letters fall through to Noto Sans Kannada. */
+  font-family: 'Noto Sans', 'Noto Sans Kannada', system-ui, sans-serif;
   -webkit-tap-highlight-color: transparent;
   text-rendering: optimizeLegibility;
 }
 button {
   touch-action: manipulation;
-}
-
-/*
- * Noto Sans Kannada keeps a deep descent for below-base marks, so a line of text sits
- * about 0.16em above the middle of its box. Shift it down to look centred in pills and cards.
- */
-.optical-center {
-  position: relative;
-  top: 0.16em;
 }
 
 /* Faint line-icon wallpaper (original drawing): headphones, mic, page, rupee, tick, pencil */

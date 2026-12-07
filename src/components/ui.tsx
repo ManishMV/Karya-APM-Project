@@ -12,7 +12,7 @@ export function KaraokeLine({ text, active, className = '' }: { text: string; ac
       {words.map((w, i) => (
         <span key={i}>
           <span
-            className={`rounded-md px-0.5 transition-colors duration-150 ${
+            className={`-mx-0.5 whitespace-nowrap rounded-md px-0.5 transition-colors duration-150 ${
               i === active ? 'bg-brand-light text-brand-dark' : i < active ? 'text-ink' : active >= 0 ? 'text-ink/70' : 'text-ink'
             }`}
           >
@@ -159,16 +159,16 @@ export function LearnHeader({
       <div className="flex min-h-[44px] items-center justify-between gap-3">
         <div className="min-w-0 flex-1">
           <div className="flex min-w-0 items-center gap-2">
-            <h1 className="truncate text-[17px] font-semibold">{title}</h1>
+            <h1 className="shrink-0 text-[17px] font-semibold">{title}</h1>
             {tag && label && (
               <span
                 data-mode-tag={tag}
-                className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[12px] font-semibold leading-5 ${
+                className={`inline-flex min-w-0 items-center gap-1.5 rounded-full px-2 py-0.5 text-[12px] font-semibold leading-5 ${
                   tag === 'practice' ? 'bg-mint-banner text-teal-dark' : 'bg-[#F2B233] text-teal-dark'
                 }`}
               >
-                <span className={`h-1.5 w-1.5 rounded-full ${tag === 'practice' ? 'bg-brand' : 'bg-teal-dark'}`} aria-hidden />
-                <span className="optical-center">{label}</span>
+                <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${tag === 'practice' ? 'bg-brand' : 'bg-teal-dark'}`} aria-hidden />
+                <span className="truncate">{label}</span>
               </span>
             )}
           </div>
@@ -192,7 +192,7 @@ export function Screen({ header, children, footer, pattern = false }: { header?:
   return (
     <div className={`flex h-full flex-col bg-mint-bg ${pattern ? 'bg-pattern' : ''}`}>
       {header}
-      <main className="flex-1 overflow-y-auto overscroll-contain px-4 pb-4">{children}</main>
+      <main className="flex-1 overflow-y-auto overscroll-contain px-4 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">{children}</main>
       {footer && <footer className="space-y-1 px-4 pb-4 pt-2">{footer}</footer>}
     </div>
   );

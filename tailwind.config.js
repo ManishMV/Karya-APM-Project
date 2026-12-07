@@ -14,7 +14,7 @@ export default {
         rv: { bg: '#F7F7F8', ink: '#091120', mute: '#5B6170', line: '#E4E5E9', blue: '#175CD4', blueDark: '#1249AA' },
       },
       fontFamily: {
-        sans: ['"Noto Sans Kannada"', '"Noto Sans"', 'system-ui', 'sans-serif'],
+        sans: ['"Noto Sans"', '"Noto Sans Kannada"', 'system-ui', 'sans-serif'],
         ui: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         serif: ['Newsreader', '"Iowan Old Style"', 'Georgia', 'serif'],
         mono: ['"Geist Mono"', 'ui-monospace', 'monospace'],
