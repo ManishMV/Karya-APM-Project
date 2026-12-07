@@ -110,13 +110,13 @@ export function Intro({ onStart }: { onStart: () => void }) {
       </header>
 
       <main className="px-0 py-0 sm:px-6 sm:py-14">
-        <article className="mx-auto w-full max-w-[1040px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-16 lg:py-14 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
-          <h1 className="max-w-[760px] font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px] lg:text-[48px]">
+        <article className="mx-auto w-full max-w-[1200px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-16 lg:py-14 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
+          <h1 className="max-w-[860px] font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px] lg:text-[48px]">
             Helping a new worker get through transcription training
           </h1>
 
           {/* Side by side on wide screens, so lines stay a comfortable length */}
-          <div className="lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-12">
+          <div className="lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-16">
             {SECTIONS.map((s) => (
               <section key={s.heading} className="mt-8 lg:mt-0">
                 <h2 className="text-[17px] font-semibold sm:text-[18px]">
