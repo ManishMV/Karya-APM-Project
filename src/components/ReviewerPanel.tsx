@@ -200,7 +200,7 @@ function StateAndOutcome({ step, outcome, setOutcome, herAnswers, card }: PanelP
           </div>
           <p className="mt-2 text-[12px] text-rv-mute">
             {real
-              ? 'Results come from what was typed in the 5 real clips (accepted = exact match). Pick a sample to see the other paths.'
+              ? 'These results come from what you typed in the 5 real clips (a clip is accepted only if it is an exact match). Pick a sample to see the other paths.'
               : 'No batch typed yet, so this shows sample data. Type the 5 real clips in Step 7 to get results from your own answers.'}
           </p>
         </div>
@@ -270,7 +270,7 @@ export function ReviewerPanel(props: PanelProps) {
         ))}
         <div className="bg-white p-4">
           <dt>
-            <Label>Why it's designed this way</Label>
+            <Label>Why I built it this way</Label>
           </dt>
           <dd className="mt-1.5 font-serif text-[17px] leading-[1.45] text-rv-ink">{n.why}</dd>
         </div>
