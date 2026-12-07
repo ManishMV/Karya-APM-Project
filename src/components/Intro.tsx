@@ -30,9 +30,13 @@ const SECTIONS = [
   },
   {
     heading: "How I'd measure it",
-    body: "I'd judge it by how many of those first 5 real clips get accepted. Finishing training doesn't mean much if her first real work gets rejected.",
+    lines: [
+      ["Main metric", "how many of her first 5 real clips get accepted."],
+      ["Also tracking", "training completion, where workers drop off, and time to first real clip."],
+      ["Guardrails", "accuracy in week 2, workers active after 7 days, and review time under 24 hours."],
+    ],
   },
-];
+] as { heading: string; body?: string; lines?: [string, string][] }[];
 
 const PILLS = [
   "Practice · steps 1–6",
@@ -118,9 +122,20 @@ export function Intro({ onStart }: { onStart: () => void }) {
                 <h2 className="text-[17px] font-semibold sm:text-[18px]">
                   {s.heading}
                 </h2>
-                <p className="mt-2 text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px]">
-                  {s.body}
-                </p>
+                {s.body && (
+                  <p className="mt-2 text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px]">
+                    {s.body}
+                  </p>
+                )}
+                {s.lines && (
+                  <ul className="mt-2 space-y-2.5">
+                    {s.lines.map(([label, text]) => (
+                      <li key={label} className="text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px]">
+                        <span className="font-medium text-rv-ink">{label}:</span> {text}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </section>
             ))}
           </div>
