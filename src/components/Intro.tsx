@@ -114,14 +114,27 @@ export function Intro({ onStart }: { onStart: () => void }) {
         </div>
       </header>
 
-      <main className="px-0 py-0 sm:px-6 sm:py-14">
+      <main className="px-0 py-0 sm:px-6 sm:py-10">
         <article className="mx-auto w-full max-w-[1440px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-16 lg:py-14 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
           <h1 className="max-w-[860px] font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px] lg:text-[48px]">
             Helping a new worker get through transcription training
           </h1>
 
+          <div className="mt-6 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:mt-8">
+            <button
+              type="button"
+              onClick={onStart}
+              className="inline-flex min-h-[56px] items-center rounded-[10px] bg-brand px-7 text-[17px] font-semibold text-white transition-[transform,background] hover:bg-brand-dark active:scale-[.99] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-teal"
+            >
+              Start the walkthrough →
+            </button>
+            <span className="text-[13.5px] text-rv-mute">
+              About 3 min · sound on
+            </span>
+          </div>
+
           {/* Side by side on wide screens, so lines stay a comfortable length */}
-          <div className="lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-16">
+          <div className="mt-10 border-t border-rv-line pt-2 lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-16 lg:pt-10">
             {SECTIONS.map((s) => (
               <section key={s.heading} className="mt-8 lg:mt-0">
                 <h2 className="text-[17px] font-semibold sm:text-[18px]">
@@ -143,21 +156,6 @@ export function Intro({ onStart }: { onStart: () => void }) {
                 )}
               </section>
             ))}
-          </div>
-
-          <div className="lg:mt-12">
-            <div className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:mt-0">
-              <button
-                type="button"
-                onClick={onStart}
-                className="inline-flex min-h-[56px] items-center rounded-[10px] bg-brand px-7 text-[17px] font-semibold text-white transition-[transform,background] hover:bg-brand-dark active:scale-[.99] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-teal"
-              >
-                Start the walkthrough →
-              </button>
-              <span className="text-[13.5px] text-rv-mute">
-                About 3 min · sound on
-              </span>
-            </div>
           </div>
 
           <div className="mt-10 border-t border-rv-line pt-6 lg:flex lg:items-end lg:justify-between lg:gap-10">
