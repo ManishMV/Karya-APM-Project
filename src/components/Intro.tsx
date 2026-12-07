@@ -31,7 +31,7 @@ const SECTIONS = [
   {
     heading: "How I'd measure it",
     lines: [
-      ["Main metric", "how many of her first 5 real clips get accepted. Finishing training doesn't mean much if her first real work gets rejected."],
+      ["Primary metric", "how many of her first 5 real clips get accepted. Finishing training doesn't mean much if her first real work gets rejected."],
       ["Also tracking", "how many workers finish training, where they drop off, and how long it takes to reach the first real clip."],
       ["Guardrails", "faster training shouldn't cost quality. Accuracy should hold up in week 2, workers should still be active after 7 days, and clips should be reviewed within 24 hours."],
     ],
