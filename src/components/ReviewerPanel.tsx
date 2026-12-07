@@ -170,6 +170,7 @@ export interface PanelProps {
   /** Review built from her answers (fromAnswers false if she hasn't typed a batch). */
   herAnswers: Review | null;
   card: HomeCard;
+  lang: Lang;
 }
 
 /** Saved progress (what her home card shows) and, on the results steps, which review outcome to show. */
@@ -221,8 +222,49 @@ function StateAndOutcome({ step, outcome, setOutcome, herAnswers, card }: PanelP
   );
 }
 
+/** Step 6 only: a gap I found after building the flow, and how I'd close it. Kept apart from the usual notes. */
+function TypingGap({ bare = false }: { bare?: boolean }) {
+  const skipped: [string, string][] = [
+    ['Typing by speaking', 'Speaking the line skips the job. The audio is the work.'],
+    ['Fixing a machine-written draft', "Faster. But people accept what's on screen, and mistakes slip through."],
+    ['Building our own keyboard', "Works on any phone, but it's one more thing to learn. Only worth it if many phones have no keyboard for their language."],
+    ['Tapping words instead of typing', 'Gives away the answer in practice. Real work has no answer to give.'],
+    ['Starting with listen-only tasks', "Non-typers could start by checking transcripts, Yes or No. Good idea, but it depends on Karya's task mix, which I can't see."],
+  ];
+  return (
+    <section className={bare ? 'p-4' : 'border border-[#E8C98A] bg-[#FFF7E6] p-4'}>
+      {!bare && <Label>A gap I missed at first</Label>}
+      <h3 className={`${bare ? '' : 'mt-1.5 '}font-serif text-[19px] leading-snug text-rv-ink`}>Not everyone can type in their own language.</h3>
+      <p className="mt-2 text-rv-ink/85">
+        I assumed she could type in her own language. Many can't. Their phone comes with an English keyboard by default, so they text in English letters, like "amma". So I added two things:
+      </p>
+      <ul className="mt-2 list-disc space-y-1.5 pl-5 text-rv-ink/85">
+        <li>
+          <span className="font-medium text-rv-ink">A keyboard check.</span> Before the first clip, she types one word. If she can't, the app switches her to English letters. Nothing to fail.
+        </li>
+        <li>
+          <span className="font-medium text-rv-ink">English letters in, her script out.</span> She types "amma", it shows ಅಮ್ಮ in Kannada. Word suggestions fix loose spelling. The answer is still in her language, so the work doesn't change.
+        </li>
+      </ul>
+      <p className="mt-2 text-[13px] text-rv-mute">See it: switch App language to ಕನ್ನಡ. The prototype shows it in Kannada. The same idea works for Odia, Hindi and other languages.</p>
+
+      <p className="mt-4 font-mono text-[10.5px] font-medium uppercase tracking-[0.08em] text-rv-mute">What I left out, and why</p>
+      <ul className="mt-2 space-y-2.5 text-[13.5px] text-rv-ink/85">
+        {skipped.map(([k, v]) => (
+          <li key={k}>
+            <span className="block font-semibold text-rv-ink">{k}</span>
+            {v}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function ReviewerPanel(props: PanelProps) {
   const { step, goTo, actions, placeholder, missingAudio } = props;
+  // Step 6 in a native language: the typing-gap note replaces the usual notes. In English it sits below them, folded.
+  const gapFirst = step === 6 && props.lang !== 'en';
   const n = REVIEWER_NOTES[step];
   return (
     <div className="space-y-6 font-ui text-[14px] leading-relaxed text-rv-ink">
@@ -266,8 +308,11 @@ export function ReviewerPanel(props: PanelProps) {
         </nav>
       </div>
 
+      {gapFirst && <TypingGap />}
+
       <StateAndOutcome {...props} />
 
+      {!gapFirst && (
       <dl className="grid gap-px border border-rv-line bg-rv-line">
         {[
           ['What she sees', n.sees],
@@ -287,6 +332,22 @@ export function ReviewerPanel(props: PanelProps) {
           <dd className="mt-1.5 font-serif text-[17px] leading-[1.45] text-rv-ink">{n.why}</dd>
         </div>
       </dl>
+      )}
+
+      {step === 6 && !gapFirst && (
+        <details className="group border border-[#E8C98A] bg-[#FFF7E6]">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 [&::-webkit-details-marker]:hidden">
+            <span>
+              <Label>A gap I missed at first</Label>
+              <span className="mt-1 block font-serif text-[16px] leading-snug text-rv-ink">For workers whose first language isn't English</span>
+            </span>
+            <span className="shrink-0 text-rv-mute transition-transform group-open:rotate-180" aria-hidden>▾</span>
+          </summary>
+          <div className="border-t border-[#E8C98A]">
+            <TypingGap bare />
+          </div>
+        </details>
+      )}
 
       {step === 7 && (
         <p className="border-l-2 border-rv-blue pl-3 text-[13px] text-rv-mute">

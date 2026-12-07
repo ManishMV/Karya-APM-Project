@@ -256,6 +256,7 @@ export default function App() {
     setOutcome,
     herAnswers: clips ? buildReview(progress.answers, clips.realBatch, lang, null) : null,
     card: homeCard(progress),
+    lang,
   };
 
   if (intro) {

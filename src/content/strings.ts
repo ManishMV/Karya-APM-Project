@@ -147,6 +147,18 @@ const en = {
   back: 'Back',
   download: 'Download',
   view: 'View',
+  // Keyboard check and typing in English letters (Kannada only)
+  kbTitle: 'First, a quick keyboard check',
+  kbAsk: 'Type this word:',
+  kbPlaceholder: 'Type here…',
+  kbOk: 'Your Kannada keyboard works.',
+  kbLatin: "You typed in English letters. That's okay. We'll change it to Kannada for you.",
+  kbCant: "I can't type Kannada",
+  kbHelp: 'No problem. Type in English letters, like amma, and it will show in Kannada.',
+  modeNative: 'Kannada keyboard',
+  modeLatin: 'abc → Kannada',
+  writeHereLatin: 'Type in English letters…',
+  pickWord: 'Tap the right word, or press space',
 } as const;
 
 export type StringKey = keyof typeof en;
@@ -293,6 +305,17 @@ const kn: Strings = {
   back: 'ಹಿಂದೆ',
   download: 'ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ',
   view: 'ನೋಡಿ',
+  kbTitle: 'ಮೊದಲು ಕೀಬೋರ್ಡ್ ನೋಡೋಣ',
+  kbAsk: 'ಈ ಪದವನ್ನು ಬರೆಯಿರಿ:',
+  kbPlaceholder: 'ಇಲ್ಲಿ ಬರೆಯಿರಿ…',
+  kbOk: 'ನಿಮ್ಮ ಕನ್ನಡ ಕೀಬೋರ್ಡ್ ಸರಿಯಾಗಿದೆ.',
+  kbLatin: 'ನೀವು ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆದಿದ್ದೀರಿ. ಪರವಾಗಿಲ್ಲ. ನಾವು ಅದನ್ನು ಕನ್ನಡಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತೇವೆ.',
+  kbCant: 'ನನಗೆ ಕನ್ನಡದಲ್ಲಿ ಬರೆಯಲು ಬರುವುದಿಲ್ಲ',
+  kbHelp: 'ಪರವಾಗಿಲ್ಲ. ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆಯಿರಿ, ಉದಾ: amma. ಅದು ಕನ್ನಡದಲ್ಲಿ ಕಾಣುತ್ತದೆ.',
+  modeNative: 'ಕನ್ನಡ ಕೀಬೋರ್ಡ್',
+  modeLatin: 'abc → ಕನ್ನಡ',
+  writeHereLatin: 'ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆಯಿರಿ…',
+  pickWord: 'ಸರಿಯಾದ ಪದ ಒತ್ತಿ, ಅಥವಾ ಸ್ಪೇಸ್ ಒತ್ತಿ',
 };
 
 export const STRINGS: Record<Lang, Strings> = { en, kn };

@@ -1,9 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp, useOnMount, usePlayClip, useSpeaking, useStopOnUnmount, useSub, wait } from '../AppContext';
 import type { PromptKey } from '../content/prompts';
 import type { Clip } from '../lib/clips';
 import { log } from '../lib/events';
 import { score, type ScoreResult, type WordToken } from '../lib/score';
+import { buildLexicon, commitAll, commitFinished, loadTypeMode, pendingWord, saveTypeMode, suggest, type TypeMode } from '../lib/translit';
+import { COMMON_KN } from '../content/kannadaWords';
 import { AudioControls, VolumeTip, useSlow } from './AudioControls';
 import { Check } from './Icons';
 import { PromptBubble, usePrompt } from './PromptBubble';
@@ -51,7 +53,7 @@ export function TypingTask({
   chip?: React.ReactNode;
   onDone: (o: TypingOutcome) => void;
 }) {
-  const { t, lang, setActions } = useApp();
+  const { t, lang, setActions, clips } = useApp();
   const playClip = usePlayClip();
   const prompt = usePrompt(intro ?? 'type_1');
   const speaking = useSpeaking();
@@ -69,6 +71,35 @@ export function TypingTask({
   const [showPrompt, setShowPrompt] = useState(intro !== null);
   const busy = useRef(false);
   const lastCer = useRef<number | null>(null);
+  const box = useRef<HTMLTextAreaElement>(null);
+
+  // Kannada only: she can type with a Kannada keyboard, or in English letters that turn into Kannada.
+  const [typeMode, setTypeMode] = useState<TypeMode>(loadTypeMode);
+  const latin = lang === 'kn' && typeMode === 'latin';
+  const lex = useMemo(
+    () => buildLexicon([...COMMON_KN, ...clips.all.flatMap((c) => [...c.text.split(/\s+/), ...c.distractorWords])]),
+    [clips],
+  );
+  const pending = latin ? pendingWord(text) : '';
+  const options = pending ? suggest(pending, lex) : [];
+  const switchMode = (m: TypeMode) => {
+    setTypeMode(m);
+    saveTypeMode(m);
+    log('type_mode_changed', { mode: m, via: 'typing_screen' });
+    box.current?.focus();
+  };
+  const pickWord = (w: string) => {
+    log('suggestion_picked', { clip: clip.id, typed: pending, word: w });
+    onType(text.slice(0, text.length - pending.length) + w + ' ');
+    box.current?.focus();
+  };
+  /** Before Check / Submit: the last word she was typing turns into Kannada too. */
+  const finalText = () => {
+    if (!latin) return text;
+    const v = commitAll(text, lex);
+    if (v !== text) setText(v);
+    return v;
+  };
   useStopOnUnmount();
 
   const play = (rate = slow ? 0.5 : 1, reason?: string) => {
@@ -147,7 +178,8 @@ export function TypingTask({
   const check = async () => {
     if (busy.current || !text.trim()) return;
     busy.current = true;
-    const r = score(text, clip.text);
+    const answer = finalText();
+    const r = score(answer, clip.text);
     lastCer.current = r.cer;
     const n = tries + 1;
     setTries(n);
@@ -178,13 +210,15 @@ export function TypingTask({
   const submit = () => {
     if (busy.current || !text.trim()) return;
     busy.current = true;
-    const r = score(text, clip.text);
+    const answer = finalText();
+    const r = score(answer, clip.text);
     log('real_clip_submitted', { clip: clip.id, cer: +r.cer.toFixed(3), band: r.band, slow_used: slow, cant_hear: cantHear });
     setFinished('submitted');
-    onDone({ kind: 'done', cer: r.cer, text });
+    onDone({ kind: 'done', cer: r.cer, text: answer });
   };
 
-  const onType = (v: string) => {
+  const onType = (raw: string) => {
+    const v = latin ? commitFinished(raw, lex) : raw;
     if (!text && v) onFirstInput?.();
     setText(v);
     if (result && !finished) setResult(null); // marks go away once she edits
@@ -250,25 +284,64 @@ export function TypingTask({
         <p className="mt-5 rounded-xl bg-brand-light px-4 py-4 text-center text-[17px] font-medium text-brand-dark">{t('skipped')}</p>
       ) : (
         <>
-          <label className="mt-4 block">
+          {lang === 'kn' && finished !== 'great' && finished !== 'shown' && finished !== 'submitted' && (
+            <div className="mt-4 flex rounded-xl border-2 border-[#D5E0DD] bg-white p-1" role="radiogroup" aria-label={t('modeNative')}>
+              {(['native', 'latin'] as const).map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  role="radio"
+                  aria-checked={typeMode === m}
+                  onClick={() => switchMode(m)}
+                  className={`min-h-[40px] flex-1 rounded-lg px-2 text-[14px] font-semibold transition ${
+                    typeMode === m ? 'bg-teal text-white' : 'text-ink-soft hover:bg-mint-bg'
+                  }`}
+                >
+                  {m === 'native' ? t('modeNative') : t('modeLatin')}
+                </button>
+              ))}
+            </div>
+          )}
+          <label className={lang === 'kn' ? 'mt-2 block' : 'mt-4 block'}>
             <span className="sr-only">{t('writeHere')}</span>
             <textarea
+              ref={box}
               value={text}
               onChange={(e) => onType(e.target.value)}
-              lang={lang}
+              lang={latin ? 'en' : lang}
               inputMode="text"
               autoComplete="off"
               autoCorrect="off"
               autoCapitalize="off"
               spellCheck={false}
               readOnly={finished === 'great' || finished === 'shown' || finished === 'submitted'}
-              placeholder={t('writeHere')}
+              placeholder={latin ? t('writeHereLatin') : t('writeHere')}
               rows={3}
               className={`block w-full resize-none rounded-xl border-2 bg-white px-4 py-3 text-[22px] leading-relaxed text-ink outline-none placeholder:text-[17px] placeholder:text-[#9AA5A3] focus:border-brand ${
                 band === 'great' ? 'border-brand' : band ? 'border-[#E0A15A]' : 'border-[#C9D6D3]'
               }`}
             />
           </label>
+
+          {options.length > 0 && (
+            <div className="mt-2" data-suggestions>
+              <div className="flex flex-wrap gap-2">
+                {options.map((w, i) => (
+                  <button
+                    key={w}
+                    type="button"
+                    onClick={() => pickWord(w)}
+                    className={`min-h-[44px] rounded-xl border-2 px-3 text-[19px] transition active:scale-[.97] ${
+                      i === 0 ? 'border-brand bg-brand-light text-brand-dark' : 'border-[#D5E0DD] bg-white text-ink'
+                    }`}
+                  >
+                    {w}
+                  </button>
+                ))}
+              </div>
+              <p className="mt-1 text-[13px] text-ink-soft">{t('pickWord')}</p>
+            </div>
+          )}
 
           {practice && result && !revealed && (
             <div

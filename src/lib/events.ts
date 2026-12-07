@@ -5,6 +5,9 @@
 
 export type EventType =
   | 'session_started'
+  | 'keyboard_check'
+  | 'type_mode_changed'
+  | 'suggestion_picked'
   | 'language_selected'
   | 'step_started'
   | 'step_completed'

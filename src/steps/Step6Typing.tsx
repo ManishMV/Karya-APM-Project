@@ -1,11 +1,27 @@
 import { useState } from 'react';
 import { useApp } from '../AppContext';
 import { TypingTask } from '../components/TypingTask';
+import { KeyboardCheck } from '../components/KeyboardCheck';
+import { saveTypeMode } from '../lib/translit';
 
 export default function Step6Typing() {
-  const { t, clips, next } = useApp();
+  const { t, clips, next, lang } = useApp();
   const [idx, setIdx] = useState(0);
+  // Kannada: check the keyboard once before the first typing clip.
+  const [kbDone, setKbDone] = useState(lang !== 'kn');
   const clip = clips.typing[idx];
+
+  if (!kbDone) {
+    return (
+      <KeyboardCheck
+        step={6}
+        onDone={(m) => {
+          saveTypeMode(m);
+          setKbDone(true);
+        }}
+      />
+    );
+  }
 
   return (
     <TypingTask
