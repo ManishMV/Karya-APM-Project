@@ -1,0 +1,100 @@
+<!doctype html>
+<!--
+  Link-preview image (Open Graph). Rendered to public/og.png by scripts/og/render-og.mjs.
+  1200×630, the size WhatsApp, LinkedIn, Slack and X all crop well.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Geist+Mono:wght@500&family=Newsreader:opsz,wght@6..72,500&display=block" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: 'Noto Sans', 'Noto Sans Kannada', sans-serif;
+    color: #091120;
+    background:
+      radial-gradient(circle at 80% 55%, rgba(79, 192, 141, .28), transparent 42%),
+      linear-gradient(#E4E5E9 1px, transparent 1px) 0 0 / 40px 40px,
+      linear-gradient(90deg, #E4E5E9 1px, transparent 1px) 0 0 / 40px 40px,
+      #F7F7F8;
+    position: relative;
+  }
+  .copy { position: absolute; left: 72px; top: 70px; width: 600px; }
+  .brand { display: flex; align-items: center; gap: 14px; font-size: 26px; font-family: 'Newsreader', serif; }
+  .logo { width: 44px; height: 44px; border-radius: 10px; background: #091120; display: grid; place-items: center; }
+  .eyebrow { margin-top: 56px; font: 500 17px 'Geist Mono', monospace; letter-spacing: .14em; color: #175CD4; text-transform: uppercase; }
+  h1 { margin-top: 16px; font: 500 58px/1.08 'Newsreader', serif; letter-spacing: -.01em; }
+  h1 em { font-style: normal; color: #00875A; }
+  .sub { margin-top: 22px; font-size: 22px; line-height: 1.45; color: #5B6170; max-width: 540px; }
+  .chips { position: absolute; left: 72px; bottom: 64px; display: flex; gap: 12px; }
+  .chip { height: 44px; padding: 0 18px; border-radius: 999px; background: #fff; border: 1px solid #E4E5E9; display: flex; align-items: center; gap: 9px; font-size: 18px; font-weight: 600; color: #0A3A3B; }
+  .chip i { width: 9px; height: 9px; border-radius: 50%; background: #00875A; }
+
+  /* Phone, cropped by the bottom edge */
+  .phone { position: absolute; right: 86px; top: 58px; width: 380px; height: 640px; border-radius: 52px; background: #111; padding: 12px; box-shadow: 0 30px 80px rgba(9, 17, 32, .25); }
+  .screen { width: 100%; height: 100%; border-radius: 42px; overflow: hidden; background: #F3FDFB; }
+  .status { height: 34px; background: #062A2B; color: #fff; font-size: 13px; font-weight: 600; display: flex; align-items: center; padding: 0 26px; }
+  .hdr { background: #0A3A3B; color: #fff; padding: 12px 18px 16px; display: flex; align-items: center; gap: 12px; }
+  .hdr h2 { font: 600 19px 'Noto Sans Kannada', sans-serif; }
+  .tag { height: 24px; padding: 0 10px; border-radius: 999px; background: #93F2BC; color: #062A2B; font: 600 12.5px 'Noto Sans Kannada', sans-serif; display: flex; align-items: center; gap: 6px; }
+  .tag i { width: 6px; height: 6px; border-radius: 50%; background: #00875A; }
+  .bar { display: flex; gap: 4px; margin-top: 10px; }
+  .bar span { height: 6px; flex: 1; border-radius: 9px; background: rgba(255,255,255,.2); }
+  .bar span.on { background: #4FC08D; }
+  .avatar { margin-left: auto; width: 50px; height: 50px; border-radius: 50%; background: #93F2BC; border: 3px solid #4FC08D; display: grid; place-items: center; }
+  .body { padding: 16px 16px; }
+  .bubble { background: #fff; border-radius: 14px; padding: 13px 15px; box-shadow: 0 2px 8px rgba(10,58,59,.08); display: flex; gap: 10px; align-items: flex-start; }
+  .bubble p { font: 500 17px/1.45 'Noto Sans Kannada', sans-serif; }
+  .bubble small { display: block; margin-top: 3px; font: 400 12.5px 'Noto Sans', sans-serif; color: #8A9391; }
+  .hl { background: #E3F6EC; color: #006E49; border-radius: 5px; padding: 0 2px; margin: 0 -2px; }
+  .controls { display: flex; gap: 8px; margin-top: 14px; }
+  .ctl { flex: 1; height: 62px; border-radius: 12px; border: 1.5px solid #C9D6D3; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font: 600 12px 'Noto Sans Kannada', sans-serif; color: #0A3A3B; }
+  .ctl.on { background: #0A3A3B; color: #fff; border-color: #0A3A3B; }
+  .card { margin-top: 12px; min-height: 70px; border-radius: 16px; border: 2px solid #C9D6D3; background: #fff; display: flex; align-items: center; gap: 10px; padding: 10px 14px; font: 500 18.5px 'Noto Sans Kannada', sans-serif; }
+  .card.right { border-color: #00875A; background: #E3F6EC; }
+  .card .t { flex: 1; }
+  .card small { display: block; font: 400 12.5px 'Noto Sans', sans-serif; color: #5C6563; margin-top: 1px; }
+  .tick { width: 38px; height: 38px; border-radius: 50%; background: #00875A; display: grid; place-items: center; flex-shrink: 0; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="brand">
+      <span class="logo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 15v-3a7 7 0 0 1 14 0v3" stroke="#93F2BC" stroke-width="2.2"/><rect x="3.5" y="13.5" width="4" height="6" rx="1.3" fill="#93F2BC"/><rect x="16.5" y="13.5" width="4" height="6" rx="1.3" fill="#93F2BC"/></svg></span>
+      Learn Hub
+    </div>
+    <div class="eyebrow">Concept prototype</div>
+    <h1>A first task that <em>teaches by voice</em></h1>
+    <p class="sub">A guided transcription task for new workers. Listen, pick, type and get feedback, in Kannada first.</p>
+  </div>
+  <div class="chips">
+    <span class="chip"><i></i>ಕನ್ನಡ + English</span>
+    <span class="chip"><i></i>9 short steps</span>
+    <span class="chip"><i></i>Try it in your browser</span>
+  </div>
+
+  <div class="phone"><div class="screen">
+    <div class="status">9:41</div>
+    <div class="hdr">
+      <div style="flex:1">
+        <div style="display:flex;align-items:center;gap:8px"><h2>ಕಲಿಕೆ</h2><span class="tag"><i></i>ಅಭ್ಯಾಸ · ಸಹಾಯದೊಂದಿಗೆ</span></div>
+        <div class="bar"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div>
+      </div>
+      <span class="avatar"><svg width="24" height="24" viewBox="0 0 24 24" fill="#0A3A3B"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="#0A3A3B" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+    </div>
+    <div class="body">
+      <div class="bubble">
+        <p><span class="hl">ಕೇಳಿ,</span> ನಂತರ ಸರಿಯಾದ ಸಾಲನ್ನು ಒತ್ತಿ.<small>Listen, then tap the line that matches.</small></p>
+      </div>
+      <div class="controls">
+        <div class="ctl on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>ಮತ್ತೆ ಕೇಳಿ</div>
+        <div class="ctl"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 15c0-4 3-7 7-7s7 3 7 7H4z"/><path d="M18 12h2.5a1.5 1.5 0 0 1 0 3H18"/><path d="M7 15v2M15 15v2"/></svg>ನಿಧಾನ</div>
+        <div class="ctl"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 8.5a6 6 0 0 1 12 0c0 6-6 6-6 11"/><path d="M4 4l16 16"/></svg>ಕೇಳಿಸುತ್ತಿಲ್ಲ</div>
+      </div>
+      <div class="card right"><span class="t">ನಾನು ಶಾಲೆಗೆ ಹೋಗುತ್ತೇನೆ<small>I am going to the school</small></span><span class="tick"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></div>
+      <div class="card"><span class="t">ನಾನು ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗುತ್ತೇನೆ</span></div>
+    </div>
+  </div></div>
+</body>
+</html>
