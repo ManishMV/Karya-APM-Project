@@ -1,27 +1,38 @@
-import { useState } from 'react';
-import { useApp, useSub } from '../AppContext';
-import { STRINGS } from '../content/strings';
+import { useEffect, useRef, useState } from 'react';
+import { useApp, useOnMount, useSpeaking, useStopOnUnmount } from '../AppContext';
 import { log } from '../lib/events';
 import { hasKannada, hasLatin, toKannada, type TypeMode } from '../lib/translit';
 import { Check } from './Icons';
-import { BigButton, Bubble, LearnHeader, Screen, Sub, TextButton } from './ui';
+import { PromptBubble, usePrompt } from './PromptBubble';
+import { BigButton, LearnHeader, Screen, TextButton } from './ui';
 
 const WORD = 'ಅಮ್ಮ';
 
 /**
  * Before her first typing clip (Kannada only): can she type Kannada letters?
  * Kannada letters → keep her keyboard. English letters, or "I can't type Kannada" → type in English letters,
- * shown in Kannada. She never fails this; it only picks the easier way in.
+ * shown in Kannada. She never fails this; it only picks the easier way in. The guide says each step out loud.
  */
 export function KeyboardCheck({ step, onDone }: { step: number; onDone: (mode: TypeMode) => void }) {
   const { t } = useApp();
-  const sub = useSub();
-  const en = STRINGS.en;
+  const prompt = usePrompt('kb_check');
+  const speaking = useSpeaking();
   const [text, setText] = useState('');
   const [cant, setCant] = useState(false);
+  useStopOnUnmount();
 
   const result: 'kannada' | 'latin' | 'cant' | null = hasKannada(text) ? 'kannada' : hasLatin(text) ? 'latin' : cant ? 'cant' : null;
   const mode: TypeMode = result === 'kannada' ? 'native' : 'latin';
+
+  useOnMount(() => void prompt.play('kb_check'));
+
+  // Speak once when the way in is decided: "your keyboard works", or "English letters are fine".
+  const spoken = useRef<'native' | 'latin' | null>(null);
+  useEffect(() => {
+    if (!result || spoken.current === mode) return;
+    spoken.current = mode;
+    void prompt.play(mode === 'native' ? 'kb_ok' : 'kb_latin');
+  }, [result, mode, prompt]);
 
   const finish = () => {
     log('keyboard_check', { result, typed: text, mode });
@@ -30,27 +41,28 @@ export function KeyboardCheck({ step, onDone }: { step: number; onDone: (mode: T
 
   return (
     <Screen
-      header={<LearnHeader title={t('learning')} step={step} avatar={false} />}
+      header={
+        <LearnHeader
+          title={t('learning')}
+          step={step}
+          speaking={speaking}
+          onAvatar={() => void prompt.play(prompt.key, true)}
+          avatarLabel={t('hearAgain')}
+        />
+      }
       footer={
         <BigButton hint={!!result} onClick={finish} disabled={!result}>
           {t('continue')}
         </BigButton>
       }
     >
-      <div className="mt-3">
-        <Bubble sub={sub(en.kbTitle)}>
-          <span className="text-[19px] font-semibold">{t('kbTitle')}</span>
-        </Bubble>
-      </div>
+      <div className="pt-1" />
+      <PromptBubble k={prompt.key} word={prompt.word} onReplay={() => void prompt.play(prompt.key, true)} />
 
-      <p className="mt-5 text-[17px] font-medium text-ink">
-        {t('kbAsk')}
-        <Sub>{sub(en.kbAsk)}</Sub>
-      </p>
-      <p className="mt-1 text-[40px] font-semibold leading-tight text-ink">{WORD}</p>
+      <p className="mt-5 text-[44px] font-semibold leading-tight text-ink">{WORD}</p>
 
       <label className="mt-3 block">
-        <span className="sr-only">{t('kbAsk')}</span>
+        <span className="sr-only">{t('kbPlaceholder')}</span>
         <input
           value={text}
           onChange={(e) => setText(e.target.value)}
@@ -64,27 +76,14 @@ export function KeyboardCheck({ step, onDone }: { step: number; onDone: (mode: T
       </label>
 
       {result === 'kannada' && (
-        <p className="mt-3 flex items-center gap-2 rounded-xl bg-brand-light px-4 py-3 text-[17px] font-semibold text-brand-dark motion-safe:animate-rise" role="status">
-          <Check size={20} /> <span>{t('kbOk')}<Sub>{sub(en.kbOk)}</Sub></span>
+        <p className="mt-3 flex items-center gap-2 rounded-xl bg-brand-light px-4 py-3 text-[24px] font-semibold text-brand-dark motion-safe:animate-rise" role="status">
+          <Check size={22} /> {text.trim()}
         </p>
       )}
 
       {result === 'latin' && (
-        <div className="mt-3 rounded-xl bg-brand-light px-4 py-3 motion-safe:animate-rise" role="status">
-          <p className="text-[16px] font-medium text-brand-dark">
-            {t('kbLatin')}
-            <Sub>{sub(en.kbLatin)}</Sub>
-          </p>
-          <p className="mt-2 text-[15px] text-ink-soft">
-            <span className="font-mono">{text}</span> → <span className="text-[26px] font-semibold text-ink">{toKannada(text.trim())}</span>
-          </p>
-        </div>
-      )}
-
-      {result === 'cant' && (
-        <p className="mt-3 rounded-xl bg-[#FFF4E2] px-4 py-3 text-[16px] font-medium text-[#8A5A12] motion-safe:animate-rise" role="status">
-          {t('kbHelp')}
-          <Sub>{sub(en.kbHelp)}</Sub>
+        <p className="mt-3 rounded-xl bg-brand-light px-4 py-3 text-[15px] text-ink-soft motion-safe:animate-rise" role="status">
+          <span className="font-mono">{text.trim()}</span> → <span className="text-[26px] font-semibold text-ink">{toKannada(text.trim())}</span>
         </p>
       )}
 

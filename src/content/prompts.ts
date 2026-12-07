@@ -40,6 +40,16 @@ export const PROMPTS = {
     en: 'Check every letter and sign. Even one wrong letter changes the word.',
     kn: 'ಪ್ರತಿ ಅಕ್ಷರ ಮತ್ತು ಚಿಹ್ನೆಯನ್ನು ಗಮನಿಸಿ. ಒಂದು ಅಕ್ಷರ ತಪ್ಪಿದರೂ ಪದ ಬದಲಾಗುತ್ತದೆ.',
   },
+  // Keyboard check before the first typing clip (Kannada only)
+  kb_check: {
+    en: "Before you start typing, let's check your keyboard. Type 'amma' below. Kannada letters or English letters, either is fine.",
+    kn: "ಬರೆಯುವ ಮೊದಲು, ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ನೋಡೋಣ. ಕೆಳಗೆ 'ಅಮ್ಮ' ಎಂದು ಬರೆಯಿರಿ. ಕನ್ನಡ ಅಕ್ಷರದಲ್ಲಾದರೂ ಸರಿ, ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರದಲ್ಲಾದರೂ ಸರಿ.",
+  },
+  kb_ok: { en: 'Your Kannada keyboard works. Tap Continue.', kn: 'ನಿಮ್ಮ ಕನ್ನಡ ಕೀಬೋರ್ಡ್ ಸರಿಯಾಗಿದೆ. ಮುಂದುವರಿಸಿ ಒತ್ತಿ.' },
+  kb_latin: {
+    en: "That's okay. You can type in English letters. We'll change it to Kannada for you.",
+    kn: 'ಪರವಾಗಿಲ್ಲ. ನೀವು ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆಯಬಹುದು. ನಾವು ಅದನ್ನು ಕನ್ನಡಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತೇವೆ.',
+  },
   match_1: { en: 'Listen, then tap the line that matches.', kn: 'ಕೇಳಿ, ನಂತರ ಸರಿಯಾದ ಸಾಲನ್ನು ಒತ್ತಿ.' },
   tiles_1: { en: 'Tap the words in the order you heard them.', kn: 'ಕೇಳಿದ ಕ್ರಮದಲ್ಲಿ ಪದಗಳನ್ನು ಒತ್ತಿ.' },
   type_1: {

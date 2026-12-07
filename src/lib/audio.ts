@@ -46,6 +46,7 @@ class AudioEngine {
     if (!this.el) {
       this.el = new Audio();
       this.el.preload = 'auto';
+      if (devMuted()) this.el.muted = true;
       (this.el as HTMLAudioElement & { preservesPitch?: boolean }).preservesPitch = true;
     }
     return this.el;
@@ -195,7 +196,7 @@ class AudioEngine {
       src.buffer = buf;
       src.loop = true;
       const gain = ctx.createGain();
-      gain.gain.value = 0.35;
+      gain.gain.value = devMuted() ? 0 : 0.35;
       src.connect(gain).connect(ctx.destination);
       src.start();
       this.noiseNode = src;
@@ -211,6 +212,19 @@ class AudioEngine {
       /* already stopped */
     }
     this.noiseNode = null;
+  }
+}
+
+/**
+ * Dev only: silence everything while testing in a browser that has `learnhub.devMute` = "1" in localStorage.
+ * Survives page reloads, unlike patching play() from outside. Never active in the built site.
+ */
+export function devMuted(): boolean {
+  if (!import.meta.env.DEV) return false;
+  try {
+    return localStorage.getItem('learnhub.devMute') === '1';
+  } catch {
+    return false;
   }
 }
 
