@@ -31,9 +31,9 @@ const SECTIONS = [
   {
     heading: "How I'd measure it",
     lines: [
-      ["Main metric", "how many of her first 5 real clips get accepted."],
-      ["Also tracking", "training completion, where workers drop off, and time to first real clip."],
-      ["Guardrails", "accuracy in week 2, workers active after 7 days, and review time under 24 hours."],
+      ["Main metric", "how many of her first 5 real clips get accepted. Finishing training doesn't mean much if her first real work gets rejected."],
+      ["Also tracking", "how many workers finish training, where they drop off, and how long it takes to reach the first real clip."],
+      ["Guardrails", "faster training shouldn't cost quality. Accuracy should hold up in week 2, workers should still be active after 7 days, and clips should be reviewed within 24 hours."],
     ],
   },
 ] as { heading: string; body?: string; lines?: [string, string][] }[];
@@ -66,7 +66,7 @@ function Tool({ name, logo }: { name: string; logo: string }) {
       </span>
       <span
         role="tooltip"
-        className="pointer-events-none absolute left-1/2 top-full mt-3 -translate-x-1/2 -translate-y-1 whitespace-nowrap rounded-md bg-rv-ink px-2 py-1 text-[12px] font-medium text-white opacity-0 transition duration-150 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100"
+        className="pointer-events-none absolute left-1/2 top-full mt-3 -translate-x-1/2 -translate-y-1 whitespace-nowrap lg:bottom-full lg:top-auto lg:mb-3 lg:mt-0 lg:translate-y-1 rounded-md bg-rv-ink px-2 py-1 text-[12px] font-medium text-white opacity-0 transition duration-150 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100"
       >
         {name}
       </span>
@@ -114,13 +114,15 @@ export function Intro({ onStart }: { onStart: () => void }) {
         </div>
       </header>
 
-      <main className="px-0 py-0 sm:px-6 sm:py-10">
-        <article className="mx-auto w-full max-w-[1440px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-16 lg:py-14 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
-          <h1 className="max-w-[860px] font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px] lg:text-[48px]">
+      <main className="px-0 py-0 sm:px-6 sm:py-10 lg:flex lg:min-h-[calc(100dvh-60px)] lg:items-center lg:py-[clamp(8px,1.5vh,24px)]">
+        <article className="mx-auto w-full max-w-[1440px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-14 lg:py-[clamp(24px,5vh,48px)] sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
+          {/* Desktop: title and button share the first row, so the whole intro fits one screen */}
+          <div className="lg:flex lg:items-center lg:justify-between lg:gap-12">
+          <h1 className="max-w-[860px] font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px] lg:max-w-[700px] lg:text-[38px]">
             Helping a new worker get through transcription training
           </h1>
 
-          <div className="mt-6 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:mt-8">
+          <div className="mt-6 flex shrink-0 flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:mt-0 lg:flex-col lg:items-end lg:gap-2">
             <button
               type="button"
               onClick={onStart}
@@ -132,23 +134,24 @@ export function Intro({ onStart }: { onStart: () => void }) {
               About 3 min · sound on
             </span>
           </div>
+          </div>
 
           {/* Side by side on wide screens, so lines stay a comfortable length */}
-          <div className="mt-10 border-t border-rv-line pt-2 lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-16 lg:pt-10">
+          <div className="mt-10 border-t border-rv-line pt-2 lg:mt-[clamp(16px,3.5vh,32px)] lg:grid lg:grid-cols-[1fr_1fr_1.5fr] lg:gap-12 lg:pt-[clamp(16px,3.5vh,32px)]">
             {SECTIONS.map((s) => (
               <section key={s.heading} className="mt-8 lg:mt-0">
                 <h2 className="text-[17px] font-semibold sm:text-[18px]">
                   {s.heading}
                 </h2>
                 {s.body && (
-                  <p className="mt-2 text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px]">
+                  <p className="mt-2 text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px] lg:text-[15px] lg:leading-[1.6]">
                     {s.body}
                   </p>
                 )}
                 {s.lines && (
-                  <ul className="mt-2 space-y-2.5">
+                  <ul className="mt-2 space-y-2.5 lg:space-y-2">
                     {s.lines.map(([label, text]) => (
-                      <li key={label} className="text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px]">
+                      <li key={label} className="text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px] lg:text-[15px] lg:leading-[1.6]">
                         <span className="font-medium text-rv-ink">{label}:</span> {text}
                       </li>
                     ))}
@@ -158,12 +161,12 @@ export function Intro({ onStart }: { onStart: () => void }) {
             ))}
           </div>
 
-          <div className="mt-10 border-t border-rv-line pt-6 lg:flex lg:items-end lg:justify-between lg:gap-10">
-            <section>
+          <div className="mt-10 border-t border-rv-line pt-6 lg:mt-[clamp(16px,3vh,28px)] lg:flex lg:items-center lg:justify-between lg:gap-10 lg:pt-[clamp(14px,2.5vh,24px)]">
+            <section className="lg:flex lg:items-center lg:gap-5">
               <h2 className="font-mono text-[11px] uppercase tracking-[0.08em] text-rv-mute">
                 Built with
               </h2>
-              <ul className="mt-4 flex items-center pl-1">
+              <ul className="mt-4 flex items-center pl-1 lg:mt-0">
                 {TOOLS.map((t) => (
                   <Tool key={t.name} {...t} />
                 ))}
