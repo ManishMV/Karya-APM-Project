@@ -168,7 +168,8 @@ export function LearnHeader({
                 }`}
               >
                 <span className={`h-1.5 w-1.5 rounded-full ${tag === 'practice' ? 'bg-brand' : 'bg-teal-dark'}`} aria-hidden />
-                {label}
+                {/* The fallback font sits text ~2px high in its line box; nudge it to the optical centre. */}
+                <span className="translate-y-[2px]">{label}</span>
               </span>
             )}
           </div>
