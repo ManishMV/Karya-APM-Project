@@ -1,0 +1,45 @@
+{
+ "key": "show_answer",
+ "lang": "en",
+ "text": "That's okay. Here is the correct answer.",
+ "duration": 2.56,
+ "words": [
+  {
+   "w": "That's",
+   "start": 0,
+   "end": 0.36
+  },
+  {
+   "w": "okay.",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "w": "Here",
+   "start": 0.8,
+   "end": 1.44
+  },
+  {
+   "w": "is",
+   "start": 1.493,
+   "end": 1.6
+  },
+  {
+   "w": "the",
+   "start": 1.62,
+   "end": 1.68
+  },
+  {
+   "w": "correct",
+   "start": 1.72,
+   "end": 2
+  },
+  {
+   "w": "answer.",
+   "start": 2.069,
+   "end": 2.56
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

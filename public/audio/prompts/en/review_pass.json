@@ -1,0 +1,45 @@
+{
+ "key": "review_pass",
+ "lang": "en",
+ "text": "Great news! Your trial clips were accepted.",
+ "duration": 3.36,
+ "words": [
+  {
+   "w": "Great",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "w": "news!",
+   "start": 0.58,
+   "end": 1.2
+  },
+  {
+   "w": "Your",
+   "start": 1.264,
+   "end": 1.52
+  },
+  {
+   "w": "trial",
+   "start": 1.587,
+   "end": 1.92
+  },
+  {
+   "w": "clips",
+   "start": 1.973,
+   "end": 2.24
+  },
+  {
+   "w": "were",
+   "start": 2.272,
+   "end": 2.4
+  },
+  {
+   "w": "accepted.",
+   "start": 2.498,
+   "end": 3.36
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

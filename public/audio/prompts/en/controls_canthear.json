@@ -1,0 +1,70 @@
+{
+ "key": "controls_canthear",
+ "lang": "en",
+ "text": "If the sound is not clear, tap Can't hear. We'll help you.",
+ "duration": 3.84,
+ "words": [
+  {
+   "w": "If",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "the",
+   "start": 0.18,
+   "end": 0.24
+  },
+  {
+   "w": "sound",
+   "start": 0.293,
+   "end": 0.56
+  },
+  {
+   "w": "is",
+   "start": 0.613,
+   "end": 0.72
+  },
+  {
+   "w": "not",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "w": "clear,",
+   "start": 0.947,
+   "end": 1.52
+  },
+  {
+   "w": "tap",
+   "start": 1.58,
+   "end": 1.76
+  },
+  {
+   "w": "Can't",
+   "start": 1.84,
+   "end": 2.24
+  },
+  {
+   "w": "hear.",
+   "start": 2.304,
+   "end": 2.64
+  },
+  {
+   "w": "We'll",
+   "start": 2.747,
+   "end": 3.04
+  },
+  {
+   "w": "help",
+   "start": 3.088,
+   "end": 3.28
+  },
+  {
+   "w": "you.",
+   "start": 3.34,
+   "end": 3.84
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

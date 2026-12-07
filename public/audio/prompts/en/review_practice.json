@@ -1,0 +1,100 @@
+{
+ "key": "review_practice",
+ "lang": "en",
+ "text": "Let's practise a bit more. Everyone learns at their own pace. Your coordinator will call you to help.",
+ "duration": 6.8,
+ "words": [
+  {
+   "w": "Let's",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "practise",
+   "start": 0.284,
+   "end": 0.64
+  },
+  {
+   "w": "a",
+   "start": 0.68,
+   "end": 0.72
+  },
+  {
+   "w": "bit",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "w": "more.",
+   "start": 0.96,
+   "end": 1.36
+  },
+  {
+   "w": "Everyone",
+   "start": 1.484,
+   "end": 2.48
+  },
+  {
+   "w": "learns",
+   "start": 2.537,
+   "end": 2.88
+  },
+  {
+   "w": "at",
+   "start": 2.907,
+   "end": 2.96
+  },
+  {
+   "w": "their",
+   "start": 3,
+   "end": 3.2
+  },
+  {
+   "w": "own",
+   "start": 3.24,
+   "end": 3.36
+  },
+  {
+   "w": "pace.",
+   "start": 3.456,
+   "end": 4.32
+  },
+  {
+   "w": "Your",
+   "start": 4.352,
+   "end": 4.48
+  },
+  {
+   "w": "coordinator",
+   "start": 4.553,
+   "end": 5.36
+  },
+  {
+   "w": "will",
+   "start": 5.408,
+   "end": 5.6
+  },
+  {
+   "w": "call",
+   "start": 5.664,
+   "end": 5.92
+  },
+  {
+   "w": "you",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "w": "to",
+   "start": 6.133,
+   "end": 6.24
+  },
+  {
+   "w": "help.",
+   "start": 6.32,
+   "end": 6.8
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

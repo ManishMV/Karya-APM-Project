@@ -1,0 +1,45 @@
+{
+ "key": "intro_4",
+ "lang": "en",
+ "text": "Don't worry about mistakes. We'll help you.",
+ "duration": 2.48,
+ "words": [
+  {
+   "w": "Don't",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "worry",
+   "start": 0.213,
+   "end": 0.48
+  },
+  {
+   "w": "about",
+   "start": 0.533,
+   "end": 0.8
+  },
+  {
+   "w": "mistakes.",
+   "start": 0.871,
+   "end": 1.68
+  },
+  {
+   "w": "We'll",
+   "start": 1.707,
+   "end": 1.84
+  },
+  {
+   "w": "help",
+   "start": 1.904,
+   "end": 2.16
+  },
+  {
+   "w": "you.",
+   "start": 2.2,
+   "end": 2.48
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

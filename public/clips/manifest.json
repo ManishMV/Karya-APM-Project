@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "c01",
+    "file": "/clips/c01.mp3",
+    "text_kn": "ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮಳೆ ಬರಬಹುದು",
+    "gloss_en": "It might rain tomorrow morning",
+    "purpose": "demo",
+    "difficulty": "easy",
+    "distractor_line_kn": "ನಾಳೆ ಸಂಜೆ ಬಿಸಿಲು ಬರಬಹುದು",
+    "distractor_words_kn": [
+      "ಸಂಜೆ",
+      "ಬಿಸಿಲು"
+    ],
+    "words": [
+      {
+        "w": "ನಾಳೆ",
+        "start": 0,
+        "end": 0.28
+      },
+      {
+        "w": "ಬೆಳಿಗ್ಗೆ",
+        "start": 0.32,
+        "end": 0.68
+      },
+      {
+        "w": "ಮಳೆ",
+        "start": 0.72,
+        "end": 0.92
+      },
+      {
+        "w": "ಬರಬಹುದು",
+        "start": 0.96,
+        "end": 1.68
+      }
+    ],
+    "file_en": "/clips/c01.en.mp3",
+    "distractor_line_en": "It might be sunny tomorrow evening",
+    "distractor_words_en": [
+      "evening",
+      "sunny"
+    ],
+    "words_en": [
+      {
+        "w": "It",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "might",
+        "start": 0.213,
+        "end": 0.48
+      },
+      {
+        "w": "rain",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "w": "tomorrow",
+        "start": 0.942,
+        "end": 1.44
+      },
+      {
+        "w": "morning",
+        "start": 1.51,
+        "end": 2.16
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮಳೆ ಬರಬಹುದು",
+    "_generated_text_en": "It might rain tomorrow morning"
+  },
+  {
+    "id": "c02",
+    "file": "/clips/c02.mp3",
+    "text_kn": "ನಾನು ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗುತ್ತೇನೆ",
+    "gloss_en": "I am going to the market",
+    "purpose": "match",
+    "difficulty": "easy",
+    "distractor_line_kn": "ನಾನು ಶಾಲೆಗೆ ಹೋಗುತ್ತೇನೆ",
+    "distractor_words_kn": [
+      "ಶಾಲೆಗೆ",
+      "ಬರುತ್ತೇನೆ"
+    ],
+    "words": [
+      {
+        "w": "ನಾನು",
+        "start": 0,
+        "end": 0.52
+      },
+      {
+        "w": "ಮಾರುಕಟ್ಟೆಗೆ",
+        "start": 0.64,
+        "end": 1.26
+      },
+      {
+        "w": "ಹೋಗುತ್ತೇನೆ",
+        "start": 1.28,
+        "end": 1.84
+      }
+    ],
+    "file_en": "/clips/c02.en.mp3",
+    "distractor_line_en": "I am going to the school",
+    "distractor_words_en": [
+      "school",
+      "coming"
+    ],
+    "words_en": [
+      {
+        "w": "I",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "am",
+        "start": 0.133,
+        "end": 0.24
+      },
+      {
+        "w": "going",
+        "start": 0.28,
+        "end": 0.48
+      },
+      {
+        "w": "to",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "w": "the",
+        "start": 0.66,
+        "end": 0.72
+      },
+      {
+        "w": "market",
+        "start": 0.8,
+        "end": 1.44
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ನಾನು ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗುತ್ತೇನೆ",
+    "_generated_text_en": "I am going to the market"
+  },
+  {
+    "id": "c03",
+    "file": "/clips/c03.mp3",
+    "text_kn": "ಹಾಲು ಬಿಸಿಯಾಗಿದೆ",
+    "gloss_en": "The milk is hot",
+    "purpose": "match",
+    "difficulty": "easy",
+    "distractor_line_kn": "ಹಾಲು ತಣ್ಣಗಿದೆ",
+    "distractor_words_kn": [
+      "ತಣ್ಣಗಿದೆ",
+      "ನೀರು"
+    ],
+    "words": [
+      {
+        "w": "ಹಾಲು",
+        "start": 0,
+        "end": 0.36
+      },
+      {
+        "w": "ಬಿಸಿಯಾಗಿದೆ",
+        "start": 0.4,
+        "end": 1.2
+      }
+    ],
+    "file_en": "/clips/c03.en.mp3",
+    "distractor_line_en": "The milk is cold",
+    "distractor_words_en": [
+      "cold",
+      "water"
+    ],
+    "words_en": [
+      {
+        "w": "The",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "milk",
+        "start": 0.144,
+        "end": 0.4
+      },
+      {
+        "w": "is",
+        "start": 0.453,
+        "end": 0.56
+      },
+      {
+        "w": "hot",
+        "start": 0.66,
+        "end": 1.12
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ಹಾಲು ಬಿಸಿಯಾಗಿದೆ",
+    "_generated_text_en": "The milk is hot"
+  },
+  {
+    "id": "c04",
+    "file": "/clips/c04.mp3",
+    "text_kn": "ಮಕ್ಕಳು ಆಟ ಆಡುತ್ತಿದ್ದಾರೆ",
+    "gloss_en": "The children are playing",
+    "purpose": "match",
+    "difficulty": "easy",
+    "distractor_line_kn": "ಮಕ್ಕಳು ಊಟ ಮಾಡುತ್ತಿದ್ದಾರೆ",
+    "distractor_words_kn": [
+      "ಊಟ",
+      "ಮಾಡುತ್ತಿದ್ದಾರೆ"
+    ],
+    "words": [
+      {
+        "w": "ಮಕ್ಕಳು",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "ಆಟ",
+        "start": 0.72,
+        "end": 0.84
+      },
+      {
+        "w": "ಆಡುತ್ತಿದ್ದಾರೆ",
+        "start": 0.88,
+        "end": 1.6
+      }
+    ],
+    "file_en": "/clips/c04.en.mp3",
+    "distractor_line_en": "The children are eating",
+    "distractor_words_en": [
+      "eating",
+      "sleeping"
+    ],
+    "words_en": [
+      {
+        "w": "The",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "children",
+        "start": 0.151,
+        "end": 0.72
+      },
+      {
+        "w": "are",
+        "start": 0.78,
+        "end": 0.96
+      },
+      {
+        "w": "playing",
+        "start": 1.03,
+        "end": 1.6
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ಮಕ್ಕಳು ಆಟ ಆಡುತ್ತಿದ್ದಾರೆ",
+    "_generated_text_en": "The children are playing"
+  },
+  {
+    "id": "c05",
+    "file": "/clips/c05.mp3",
+    "text_kn": "ಅಮ್ಮ ಅಡುಗೆ ಮನೆಯಲ್ಲಿ ಇದ್ದಾರೆ",
+    "gloss_en": "Mother is in the kitchen",
+    "purpose": "tiles",
+    "difficulty": "easy",
+    "distractor_line_kn": "ಅಪ್ಪ ತೋಟದಲ್ಲಿ ಇದ್ದಾರೆ",
+    "distractor_words_kn": [
+      "ಅಪ್ಪ",
+      "ತೋಟದಲ್ಲಿ"
+    ],
+    "words": [
+      {
+        "w": "ಅಮ್ಮ",
+        "start": 0,
+        "end": 0.52
+      },
+      {
+        "w": "ಅಡುಗೆ",
+        "start": 0.64,
+        "end": 0.92
+      },
+      {
+        "w": "ಮನೆಯಲ್ಲಿ",
+        "start": 0.96,
+        "end": 1.267
+      },
+      {
+        "w": "ಇದ್ದಾರೆ",
+        "start": 1.28,
+        "end": 1.68
+      }
+    ],
+    "file_en": "/clips/c05.en.mp3",
+    "distractor_line_en": "Father is in the garden",
+    "distractor_words_en": [
+      "Father",
+      "garden"
+    ],
+    "words_en": [
+      {
+        "w": "Mother",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "w": "is",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "w": "in",
+        "start": 0.507,
+        "end": 0.56
+      },
+      {
+        "w": "the",
+        "start": 0.58,
+        "end": 0.64
+      },
+      {
+        "w": "kitchen",
+        "start": 0.7,
+        "end": 1.28
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ಅಮ್ಮ ಅಡುಗೆ ಮನೆಯಲ್ಲಿ ಇದ್ದಾರೆ",
+    "_generated_text_en": "Mother is in the kitchen"
+  },
+  {
+    "id": "c06",
+    "file": "/clips/c06.mp3",
+    "text_kn": "ಬಸ್ ಹತ್ತು ಗಂಟೆಗೆ ಬರುತ್ತದೆ",
+    "gloss_en": "The bus comes at ten o'clock",
+    "purpose": "typing",
+    "difficulty": "medium",
+    "distractor_line_kn": "ಬಸ್ ಎಂಟು ಗಂಟೆಗೆ ಹೋಗುತ್ತದೆ",
+    "distractor_words_kn": [
+      "ಎಂಟು",
+      "ಹೋಗುತ್ತದೆ"
+    ],
+    "words": [
+      {
+        "w": "ಬಸ್",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "ಹತ್ತು",
+        "start": 0.56,
+        "end": 0.76
+      },
+      {
+        "w": "ಗಂಟೆಗೆ",
+        "start": 0.8,
+        "end": 1.08
+      },
+      {
+        "w": "ಬರುತ್ತದೆ",
+        "start": 1.12,
+        "end": 1.52
+      }
+    ],
+    "file_en": "/clips/c06.en.mp3",
+    "distractor_line_en": "The bus leaves at eight o'clock",
+    "distractor_words_en": [
+      "eight",
+      "leaves"
+    ],
+    "words_en": [
+      {
+        "w": "The",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "bus",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "w": "comes",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "w": "at",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "w": "ten",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "w": "o'clock",
+        "start": 1.32,
+        "end": 1.84
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ಬಸ್ ಹತ್ತು ಗಂಟೆಗೆ ಬರುತ್ತದೆ",
+    "_generated_text_en": "The bus comes at ten o'clock"
+  },
+  {
+    "id": "c07",
+    "file": "/clips/c07.mp3",
+    "text_kn": "ತರಕಾರಿ ಬೆಲೆ ಜಾಸ್ತಿ ಆಗಿದೆ",
+    "gloss_en": "Vegetable prices have gone up",
+    "purpose": "typing",
+    "difficulty": "unclear",
+    "distractor_line_kn": "ಹಣ್ಣಿನ ಬೆಲೆ ಕಡಿಮೆ ಆಗಿದೆ",
+    "distractor_words_kn": [
+      "ಹಣ್ಣಿನ",
+      "ಕಡಿಮೆ"
+    ],
+    "words": [
+      {
+        "w": "ತರಕಾರಿ",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "ಬೆಲೆ",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "w": "ಜಾಸ್ತಿ",
+        "start": 0.96,
+        "end": 1.24
+      },
+      {
+        "w": "ಆಗಿದೆ",
+        "start": 1.28,
+        "end": 1.76
+      }
+    ],
+    "file_en": "/clips/c07.en.mp3",
+    "distractor_line_en": "Fruit prices have gone down",
+    "distractor_words_en": [
+      "Fruit",
+      "down"
+    ],
+    "words_en": [
+      {
+        "w": "Vegetable",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "w": "prices",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "w": "have",
+        "start": 1.088,
+        "end": 1.28
+      },
+      {
+        "w": "gone",
+        "start": 1.328,
+        "end": 1.52
+      },
+      {
+        "w": "up",
+        "start": 1.6,
+        "end": 1.92
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ತರಕಾರಿ ಬೆಲೆ ಜಾಸ್ತಿ ಆಗಿದೆ",
+    "_generated_text_en": "Vegetable prices have gone up"
+  },
+  {
+    "id": "c08",
+    "file": "/clips/c08.wav",
+    "text_kn": "ನಮ್ಮ ಊರಿನಲ್ಲಿ ಹೊಸ ಶಾಲೆ ಇದೆ",
+    "gloss_en": "There is a new school in our village",
+    "purpose": "real",
+    "difficulty": "medium",
+    "distractor_line_kn": "ನಮ್ಮ ಊರಿನಲ್ಲಿ ಹಳೆ ದೇವಸ್ಥಾನ ಇದೆ",
+    "distractor_words_kn": [
+      "ಹಳೆ",
+      "ದೇವಸ್ಥಾನ"
+    ],
+    "words": [
+      {
+        "w": "ನಮ್ಮ",
+        "start": 0,
+        "end": 0.28
+      },
+      {
+        "w": "ಊರಿನಲ್ಲಿ",
+        "start": 0.32,
+        "end": 0.84
+      },
+      {
+        "w": "ಹೊಸ",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "w": "ಶಾಲೆ",
+        "start": 1.28,
+        "end": 1.56
+      },
+      {
+        "w": "ಇದೆ",
+        "start": 1.6,
+        "end": 1.84
+      }
+    ],
+    "file_en": "/clips/c08.en.mp3",
+    "distractor_line_en": "There is an old temple in our village",
+    "distractor_words_en": [
+      "old",
+      "temple"
+    ],
+    "words_en": [
+      {
+        "w": "There",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "is",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "a",
+        "start": 0.36,
+        "end": 0.4
+      },
+      {
+        "w": "new",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "w": "school",
+        "start": 0.789,
+        "end": 1.2
+      },
+      {
+        "w": "in",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "our",
+        "start": 1.42,
+        "end": 1.6
+      },
+      {
+        "w": "village",
+        "start": 1.66,
+        "end": 2.24
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ನಮ್ಮ ಊರಿನಲ್ಲಿ ಹೊಸ ಶಾಲೆ ಇದೆ",
+    "_generated_text_en": "There is a new school in our village"
+  },
+  {
+    "id": "c09",
+    "file": "/clips/c09.wav",
+    "text_kn": "ಇವತ್ತು ಊರಿನಲ್ಲಿ ಹಬ್ಬ ಇದೆ",
+    "gloss_en": "There is a festival in the village today",
+    "purpose": "real",
+    "difficulty": "easy",
+    "distractor_line_kn": "ನಾಳೆ ಊರಿನಲ್ಲಿ ಸಂತೆ ಇದೆ",
+    "distractor_words_kn": [
+      "ನಾಳೆ",
+      "ಸಂತೆ"
+    ],
+    "words": [
+      {
+        "w": "ಇವತ್ತು",
+        "start": 0,
+        "end": 0.6
+      },
+      {
+        "w": "ಊರಿನಲ್ಲಿ",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "w": "ಹಬ್ಬ",
+        "start": 1.36,
+        "end": 1.56
+      },
+      {
+        "w": "ಇದೆ",
+        "start": 1.6,
+        "end": 1.92
+      }
+    ],
+    "file_en": "/clips/c09.en.mp3",
+    "distractor_line_en": "There is a market in the village tomorrow",
+    "distractor_words_en": [
+      "market",
+      "tomorrow"
+    ],
+    "words_en": [
+      {
+        "w": "There",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "is",
+        "start": 0.213,
+        "end": 0.32
+      },
+      {
+        "w": "a",
+        "start": 0.36,
+        "end": 0.4
+      },
+      {
+        "w": "festival",
+        "start": 0.462,
+        "end": 0.96
+      },
+      {
+        "w": "in",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "w": "the",
+        "start": 1.22,
+        "end": 1.28
+      },
+      {
+        "w": "village",
+        "start": 1.34,
+        "end": 1.76
+      },
+      {
+        "w": "today",
+        "start": 1.84,
+        "end": 2.4
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ಇವತ್ತು ಊರಿನಲ್ಲಿ ಹಬ್ಬ ಇದೆ",
+    "_generated_text_en": "There is a festival in the village today"
+  },
+  {
+    "id": "c10",
+    "file": "/clips/c10.wav",
+    "text_kn": "ದಯವಿಟ್ಟು ಬಾಗಿಲು ಮುಚ್ಚಿ",
+    "gloss_en": "Please close the door",
+    "purpose": "real",
+    "difficulty": "easy",
+    "distractor_line_kn": "ದಯವಿಟ್ಟು ಕಿಟಕಿ ತೆರೆಯಿರಿ",
+    "distractor_words_kn": [
+      "ಕಿಟಕಿ",
+      "ತೆರೆಯಿರಿ"
+    ],
+    "words": [
+      {
+        "w": "ದಯವಿಟ್ಟು",
+        "start": 0,
+        "end": 0.44
+      },
+      {
+        "w": "ಬಾಗಿಲು",
+        "start": 0.48,
+        "end": 0.76
+      },
+      {
+        "w": "ಮುಚ್ಚಿ",
+        "start": 0.8,
+        "end": 1.2
+      }
+    ],
+    "file_en": "/clips/c10.en.mp3",
+    "distractor_line_en": "Please open the window",
+    "distractor_words_en": [
+      "open",
+      "window"
+    ],
+    "words_en": [
+      {
+        "w": "Please",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "w": "close",
+        "start": 0.387,
+        "end": 0.72
+      },
+      {
+        "w": "the",
+        "start": 0.74,
+        "end": 0.8
+      },
+      {
+        "w": "door",
+        "start": 0.88,
+        "end": 1.36
+      }
+    ],
+    "placeholder": true,
+    "_generated_text_kn": "ದಯವಿಟ್ಟು ಬಾಗಿಲು ಮುಚ್ಚಿ",
+    "_generated_text_en": "Please close the door"
+  },
+  {
+    "id": "c11",
+    "purpose": "real",
+    "difficulty": "medium",
+    "text_kn": "ಮಕ್ಕಳು ಶಾಲೆಗೆ ಹೋಗುತ್ತಿದ್ದಾರೆ",
+    "gloss_en": "The children are going to school",
+    "distractor_line_kn": "ಮಕ್ಕಳು ಮನೆಗೆ ಬರುತ್ತಿದ್ದಾರೆ",
+    "distractor_words_kn": [
+      "ಮನೆಗೆ",
+      "ಬರುತ್ತಿದ್ದಾರೆ"
+    ],
+    "distractor_line_en": "The children are coming home",
+    "distractor_words_en": [
+      "home",
+      "coming"
+    ],
+    "file": "/clips/c11.wav",
+    "file_en": "/clips/c11.en.mp3",
+    "placeholder": true,
+    "words": [
+      {
+        "w": "ಮಕ್ಕಳು",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "w": "ಶಾಲೆಗೆ",
+        "start": 0.48,
+        "end": 0.78
+      },
+      {
+        "w": "ಹೋಗುತ್ತಿದ್ದಾರೆ",
+        "start": 0.8,
+        "end": 1.68
+      }
+    ],
+    "words_en": [
+      {
+        "w": "The",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "w": "children",
+        "start": 0.142,
+        "end": 0.64
+      },
+      {
+        "w": "are",
+        "start": 0.7,
+        "end": 0.88
+      },
+      {
+        "w": "going",
+        "start": 0.933,
+        "end": 1.2
+      },
+      {
+        "w": "to",
+        "start": 1.253,
+        "end": 1.36
+      },
+      {
+        "w": "school",
+        "start": 1.451,
+        "end": 2.16
+      }
+    ],
+    "_generated_text_kn": "ಮಕ್ಕಳು ಶಾಲೆಗೆ ಹೋಗುತ್ತಿದ್ದಾರೆ",
+    "_generated_text_en": "The children are going to school"
+  },
+  {
+    "id": "c12",
+    "purpose": "real",
+    "difficulty": "medium",
+    "text_kn": "ಅಂಗಡಿ ಸಂಜೆ ಆರು ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ",
+    "gloss_en": "The shop closes at six in the evening",
+    "distractor_line_kn": "ಅಂಗಡಿ ಬೆಳಿಗ್ಗೆ ಆರು ಗಂಟೆಗೆ ತೆರೆಯುತ್ತದೆ",
+    "distractor_words_kn": [
+      "ಬೆಳಿಗ್ಗೆ",
+      "ತೆರೆಯುತ್ತದೆ"
+    ],
+    "distractor_line_en": "The shop opens at six in the morning",
+    "distractor_words_en": [
+      "opens",
+      "morning"
+    ],
+    "file": "/clips/c12.wav",
+    "file_en": "/clips/c12.en.mp3",
+    "placeholder": true,
+    "words": [
+      {
+        "w": "ಅಂಗಡಿ",
+        "start": 0,
+        "end": 0.52
+      },
+      {
+        "w": "ಸಂಜೆ",
+        "start": 0.64,
+        "end": 1
+      },
+      {
+        "w": "ಆರು",
+        "start": 1.12,
+        "end": 1.24
+      },
+      {
+        "w": "ಗಂಟೆಗೆ",
+        "start": 1.28,
+        "end": 1.62
+      },
+      {
+        "w": "ಮುಚ್ಚುತ್ತದೆ",
+        "start": 1.64,
+        "end": 2.16
+      }
+    ],
+    "words_en": [
+      {
+        "w": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "shop",
+        "start": 0.224,
+        "end": 0.48
+      },
+      {
+        "w": "closes",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "w": "at",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "w": "six",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "w": "in",
+        "start": 1.653,
+        "end": 1.76
+      },
+      {
+        "w": "the",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "w": "evening",
+        "start": 1.98,
+        "end": 2.56
+      }
+    ],
+    "_generated_text_kn": "ಅಂಗಡಿ ಸಂಜೆ ಆರು ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ",
+    "_generated_text_en": "The shop closes at six in the evening"
+  },
+  {
+    "id": "c13",
+    "purpose": "refresher",
+    "difficulty": "easy",
+    "text_kn": "ಹುಡುಗಿ ಹಾಡು ಹಾಡುತ್ತಾಳೆ",
+    "gloss_en": "The girl is singing a song",
+    "distractor_line_kn": "ಹುಡುಗ ಆಟ ಆಡುತ್ತಾನೆ",
+    "distractor_words_kn": [
+      "ಹುಡುಗ",
+      "ಆಟ"
+    ],
+    "distractor_line_en": "The boy is playing a game",
+    "distractor_words_en": [
+      "boy",
+      "game"
+    ],
+    "file": "/clips/c13.wav",
+    "file_en": "/clips/c13.en.mp3",
+    "placeholder": true,
+    "words": [
+      {
+        "w": "ಹುಡುಗಿ",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "w": "ಹಾಡು",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "w": "ಹಾಡುತ್ತಾಳೆ",
+        "start": 1.04,
+        "end": 1.68
+      }
+    ],
+    "words_en": [
+      {
+        "w": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "w": "girl",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "w": "is",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "singing",
+        "start": 0.76,
+        "end": 1.04
+      },
+      {
+        "w": "a",
+        "start": 1.08,
+        "end": 1.12
+      },
+      {
+        "w": "song",
+        "start": 1.216,
+        "end": 1.76
+      }
+    ],
+    "_generated_text_kn": "ಹುಡುಗಿ ಹಾಡು ಹಾಡುತ್ತಾಳೆ",
+    "_generated_text_en": "The girl is singing a song"
+  },
+  {
+    "id": "c14",
+    "purpose": "refresher",
+    "difficulty": "easy",
+    "text_kn": "ಅಜ್ಜಿ ಕಥೆ ಹೇಳುತ್ತಾರೆ",
+    "gloss_en": "Grandmother is telling a story to us",
+    "distractor_line_kn": "ಅಜ್ಜ ಹಾಡು ಹೇಳುತ್ತಾರೆ",
+    "distractor_words_kn": [
+      "ಅಜ್ಜ",
+      "ಹಾಡು"
+    ],
+    "distractor_line_en": "Grandfather is singing a song to us",
+    "distractor_words_en": [
+      "Grandfather",
+      "song"
+    ],
+    "file": "/clips/c14.wav",
+    "file_en": "/clips/c14.en.mp3",
+    "placeholder": true,
+    "words": [
+      {
+        "w": "ಅಜ್ಜಿ",
+        "start": 0,
+        "end": 0.36
+      },
+      {
+        "w": "ಕಥೆ",
+        "start": 0.4,
+        "end": 0.6
+      },
+      {
+        "w": "ಹೇಳುತ್ತಾರೆ",
+        "start": 0.64,
+        "end": 1.12
+      }
+    ],
+    "words_en": [
+      {
+        "w": "Grandmother",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "w": "is",
+        "start": 0.613,
+        "end": 0.72
+      },
+      {
+        "w": "telling",
+        "start": 0.75,
+        "end": 0.96
+      },
+      {
+        "w": "a",
+        "start": 1,
+        "end": 1.04
+      },
+      {
+        "w": "story",
+        "start": 1.107,
+        "end": 1.44
+      },
+      {
+        "w": "to",
+        "start": 1.493,
+        "end": 1.6
+      },
+      {
+        "w": "us",
+        "start": 1.707,
+        "end": 2
+      }
+    ],
+    "_generated_text_kn": "ಅಜ್ಜಿ ಕಥೆ ಹೇಳುತ್ತಾರೆ",
+    "_generated_text_en": "Grandmother is telling a story to us"
+  }
+]

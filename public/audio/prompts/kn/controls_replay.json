@@ -1,0 +1,35 @@
+{
+ "key": "controls_replay",
+ "lang": "kn",
+ "text": "ಮತ್ತೆ ಕೇಳಲು, \"ಮತ್ತೆ ಕೇಳಿ\" ಒತ್ತಿ.",
+ "duration": 2.32,
+ "words": [
+  {
+   "w": "ಮತ್ತೆ",
+   "start": 0,
+   "end": 0.42
+  },
+  {
+   "w": "ಕೇಳಲು,",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "w": "\"ಮತ್ತೆ",
+   "start": 0.84,
+   "end": 1.3
+  },
+  {
+   "w": "ಕೇಳಿ\"",
+   "start": 1.36,
+   "end": 1.813
+  },
+  {
+   "w": "ಒತ್ತಿ.",
+   "start": 1.92,
+   "end": 2.32
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

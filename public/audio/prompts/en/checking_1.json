@@ -1,0 +1,80 @@
+{
+ "key": "checking_1",
+ "lang": "en",
+ "text": "Well done! Your work is being checked. You will get the results by tomorrow.",
+ "duration": 4.96,
+ "words": [
+  {
+   "w": "Well",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "done!",
+   "start": 0.224,
+   "end": 0.56
+  },
+  {
+   "w": "Your",
+   "start": 0.688,
+   "end": 1.2
+  },
+  {
+   "w": "work",
+   "start": 1.264,
+   "end": 1.52
+  },
+  {
+   "w": "is",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "w": "being",
+   "start": 1.653,
+   "end": 1.92
+  },
+  {
+   "w": "checked.",
+   "start": 1.98,
+   "end": 2.88
+  },
+  {
+   "w": "You",
+   "start": 2.92,
+   "end": 3.04
+  },
+  {
+   "w": "will",
+   "start": 3.072,
+   "end": 3.2
+  },
+  {
+   "w": "get",
+   "start": 3.26,
+   "end": 3.44
+  },
+  {
+   "w": "the",
+   "start": 3.46,
+   "end": 3.52
+  },
+  {
+   "w": "results",
+   "start": 3.58,
+   "end": 4
+  },
+  {
+   "w": "by",
+   "start": 4.08,
+   "end": 4.24
+  },
+  {
+   "w": "tomorrow.",
+   "start": 4.311,
+   "end": 4.96
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

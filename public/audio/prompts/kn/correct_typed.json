@@ -1,0 +1,25 @@
+{
+ "key": "correct_typed",
+ "lang": "kn",
+ "text": "ಸರಿಯಾಗಿದೆ! ಚೆನ್ನಾಗಿ ಬರೆದಿದ್ದೀರಿ.",
+ "duration": 1.76,
+ "words": [
+  {
+   "w": "ಸರಿಯಾಗಿದೆ!",
+   "start": 0,
+   "end": 0.64
+  },
+  {
+   "w": "ಚೆನ್ನಾಗಿ",
+   "start": 0.72,
+   "end": 1.1
+  },
+  {
+   "w": "ಬರೆದಿದ್ದೀರಿ.",
+   "start": 1.12,
+   "end": 1.76
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

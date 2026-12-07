@@ -1,0 +1,55 @@
+{
+ "key": "tiles_1",
+ "lang": "en",
+ "text": "Tap the words in the order you heard them.",
+ "duration": 2.8,
+ "words": [
+  {
+   "w": "Tap",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "w": "the",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "w": "words",
+   "start": 0.547,
+   "end": 0.88
+  },
+  {
+   "w": "in",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "w": "the",
+   "start": 1.14,
+   "end": 1.2
+  },
+  {
+   "w": "order",
+   "start": 1.28,
+   "end": 1.68
+  },
+  {
+   "w": "you",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "w": "heard",
+   "start": 1.987,
+   "end": 2.32
+  },
+  {
+   "w": "them.",
+   "start": 2.368,
+   "end": 2.8
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

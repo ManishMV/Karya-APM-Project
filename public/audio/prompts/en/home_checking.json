@@ -1,0 +1,70 @@
+{
+ "key": "home_checking",
+ "lang": "en",
+ "text": "Your work is being checked. You will get the results by tomorrow.",
+ "duration": 4.64,
+ "words": [
+  {
+   "w": "Your",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "work",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "w": "is",
+   "start": 0.72,
+   "end": 0.88
+  },
+  {
+   "w": "being",
+   "start": 0.933,
+   "end": 1.2
+  },
+  {
+   "w": "checked.",
+   "start": 1.26,
+   "end": 1.76
+  },
+  {
+   "w": "You",
+   "start": 1.94,
+   "end": 2.48
+  },
+  {
+   "w": "will",
+   "start": 2.512,
+   "end": 2.64
+  },
+  {
+   "w": "get",
+   "start": 2.72,
+   "end": 2.96
+  },
+  {
+   "w": "the",
+   "start": 2.98,
+   "end": 3.04
+  },
+  {
+   "w": "results",
+   "start": 3.12,
+   "end": 3.68
+  },
+  {
+   "w": "by",
+   "start": 3.76,
+   "end": 3.92
+  },
+  {
+   "w": "tomorrow.",
+   "start": 3.982,
+   "end": 4.64
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

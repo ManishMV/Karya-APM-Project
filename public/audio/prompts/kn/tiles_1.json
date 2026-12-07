@@ -1,0 +1,30 @@
+{
+ "key": "tiles_1",
+ "lang": "kn",
+ "text": "ಕೇಳಿದ ಕ್ರಮದಲ್ಲಿ ಪದಗಳನ್ನು ಒತ್ತಿ.",
+ "duration": 2.4,
+ "words": [
+  {
+   "w": "ಕೇಳಿದ",
+   "start": 0,
+   "end": 0.52
+  },
+  {
+   "w": "ಕ್ರಮದಲ್ಲಿ",
+   "start": 0.56,
+   "end": 1.28
+  },
+  {
+   "w": "ಪದಗಳನ್ನು",
+   "start": 1.44,
+   "end": 2
+  },
+  {
+   "w": "ಒತ್ತಿ.",
+   "start": 2.08,
+   "end": 2.4
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

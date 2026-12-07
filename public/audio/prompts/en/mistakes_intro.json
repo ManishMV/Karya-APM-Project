@@ -1,0 +1,65 @@
+{
+ "key": "mistakes_intro",
+ "lang": "en",
+ "text": "Now let's look at some common mistakes. Don't write like this.",
+ "duration": 4,
+ "words": [
+  {
+   "w": "Now",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "let's",
+   "start": 0.3,
+   "end": 0.56
+  },
+  {
+   "w": "look",
+   "start": 0.592,
+   "end": 0.72
+  },
+  {
+   "w": "at",
+   "start": 0.773,
+   "end": 0.88
+  },
+  {
+   "w": "some",
+   "start": 0.912,
+   "end": 1.04
+  },
+  {
+   "w": "common",
+   "start": 1.097,
+   "end": 1.44
+  },
+  {
+   "w": "mistakes.",
+   "start": 1.502,
+   "end": 2.08
+  },
+  {
+   "w": "Don't",
+   "start": 2.28,
+   "end": 3.04
+  },
+  {
+   "w": "write",
+   "start": 3.08,
+   "end": 3.28
+  },
+  {
+   "w": "like",
+   "start": 3.312,
+   "end": 3.44
+  },
+  {
+   "w": "this.",
+   "start": 3.52,
+   "end": 4
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

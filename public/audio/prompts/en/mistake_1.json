@@ -1,0 +1,65 @@
+{
+ "key": "mistake_1",
+ "lang": "en",
+ "text": "Don't use short forms like t-m-r-w. Write every word in full.",
+ "duration": 6,
+ "words": [
+  {
+   "w": "Don't",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "use",
+   "start": 0.32,
+   "end": 0.56
+  },
+  {
+   "w": "short",
+   "start": 0.627,
+   "end": 0.96
+  },
+  {
+   "w": "forms",
+   "start": 1.04,
+   "end": 1.44
+  },
+  {
+   "w": "like",
+   "start": 1.52,
+   "end": 1.84
+  },
+  {
+   "w": "t-m-r-w.",
+   "start": 2,
+   "end": 4.16
+  },
+  {
+   "w": "Write",
+   "start": 4.213,
+   "end": 4.48
+  },
+  {
+   "w": "every",
+   "start": 4.533,
+   "end": 4.8
+  },
+  {
+   "w": "word",
+   "start": 4.88,
+   "end": 5.2
+  },
+  {
+   "w": "in",
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "full.",
+   "start": 5.536,
+   "end": 6
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

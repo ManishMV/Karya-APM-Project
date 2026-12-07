@@ -1,0 +1,85 @@
+{
+ "key": "review_almost",
+ "lang": "en",
+ "text": "You are close! Some of your clips need a small fix. Let me show you.",
+ "duration": 4.8,
+ "words": [
+  {
+   "w": "You",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "are",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "w": "close!",
+   "start": 0.4,
+   "end": 0.88
+  },
+  {
+   "w": "Some",
+   "start": 0.992,
+   "end": 1.44
+  },
+  {
+   "w": "of",
+   "start": 1.493,
+   "end": 1.6
+  },
+  {
+   "w": "your",
+   "start": 1.632,
+   "end": 1.76
+  },
+  {
+   "w": "clips",
+   "start": 1.827,
+   "end": 2.16
+  },
+  {
+   "w": "need",
+   "start": 2.208,
+   "end": 2.4
+  },
+  {
+   "w": "a",
+   "start": 2.44,
+   "end": 2.48
+  },
+  {
+   "w": "small",
+   "start": 2.547,
+   "end": 2.88
+  },
+  {
+   "w": "fix.",
+   "start": 3,
+   "end": 3.76
+  },
+  {
+   "w": "Let",
+   "start": 3.8,
+   "end": 3.92
+  },
+  {
+   "w": "me",
+   "start": 3.973,
+   "end": 4.08
+  },
+  {
+   "w": "show",
+   "start": 4.144,
+   "end": 4.4
+  },
+  {
+   "w": "you.",
+   "start": 4.46,
+   "end": 4.8
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

@@ -1,0 +1,65 @@
+{
+ "key": "controls_slow",
+ "lang": "en",
+ "text": "If it's too fast, tap Slow. It plays at half speed.",
+ "duration": 4.16,
+ "words": [
+  {
+   "w": "If",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "it's",
+   "start": 0.213,
+   "end": 0.4
+  },
+  {
+   "w": "too",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "w": "fast,",
+   "start": 0.688,
+   "end": 1.44
+  },
+  {
+   "w": "tap",
+   "start": 1.5,
+   "end": 1.68
+  },
+  {
+   "w": "Slow.",
+   "start": 1.776,
+   "end": 2.36
+  },
+  {
+   "w": "It",
+   "start": 2.427,
+   "end": 2.56
+  },
+  {
+   "w": "plays",
+   "start": 2.613,
+   "end": 2.88
+  },
+  {
+   "w": "at",
+   "start": 2.96,
+   "end": 3.12
+  },
+  {
+   "w": "half",
+   "start": 3.168,
+   "end": 3.36
+  },
+  {
+   "w": "speed.",
+   "start": 3.44,
+   "end": 4.16
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+scripts/auditions
+
+# Screenshots of the real app: they show a real name, phone number and worker ID
+reference/
+# Build cache
+*.tsbuildinfo

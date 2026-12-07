@@ -1,0 +1,100 @@
+{
+ "key": "tip_wrong_script",
+ "lang": "en",
+ "text": "A small tip: write in the same letters as the clip. Change your keyboard if you need to.",
+ "duration": 5.44,
+ "words": [
+  {
+   "w": "A",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "w": "small",
+   "start": 0.133,
+   "end": 0.4
+  },
+  {
+   "w": "tip:",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "w": "write",
+   "start": 0.92,
+   "end": 1.52
+  },
+  {
+   "w": "in",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "w": "the",
+   "start": 1.62,
+   "end": 1.68
+  },
+  {
+   "w": "same",
+   "start": 1.728,
+   "end": 1.92
+  },
+  {
+   "w": "letters",
+   "start": 1.98,
+   "end": 2.4
+  },
+  {
+   "w": "as",
+   "start": 2.453,
+   "end": 2.56
+  },
+  {
+   "w": "the",
+   "start": 2.58,
+   "end": 2.64
+  },
+  {
+   "w": "clip.",
+   "start": 2.72,
+   "end": 3.48
+  },
+  {
+   "w": "Change",
+   "start": 3.543,
+   "end": 3.92
+  },
+  {
+   "w": "your",
+   "start": 3.952,
+   "end": 4.08
+  },
+  {
+   "w": "keyboard",
+   "start": 4.133,
+   "end": 4.56
+  },
+  {
+   "w": "if",
+   "start": 4.613,
+   "end": 4.72
+  },
+  {
+   "w": "you",
+   "start": 4.76,
+   "end": 4.88
+  },
+  {
+   "w": "need",
+   "start": 4.928,
+   "end": 5.12
+  },
+  {
+   "w": "to.",
+   "start": 5.2,
+   "end": 5.44
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

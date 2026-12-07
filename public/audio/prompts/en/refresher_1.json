@@ -1,0 +1,45 @@
+{
+ "key": "refresher_1",
+ "lang": "en",
+ "text": "Let's practise this with two short clips.",
+ "duration": 2.56,
+ "words": [
+  {
+   "w": "Let's",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "w": "practise",
+   "start": 0.427,
+   "end": 0.64
+  },
+  {
+   "w": "this",
+   "start": 0.704,
+   "end": 0.96
+  },
+  {
+   "w": "with",
+   "start": 1.008,
+   "end": 1.2
+  },
+  {
+   "w": "two",
+   "start": 1.28,
+   "end": 1.52
+  },
+  {
+   "w": "short",
+   "start": 1.587,
+   "end": 1.92
+  },
+  {
+   "w": "clips.",
+   "start": 2.013,
+   "end": 2.56
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

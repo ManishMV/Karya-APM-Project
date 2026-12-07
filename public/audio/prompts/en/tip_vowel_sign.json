@@ -1,0 +1,105 @@
+{
+ "key": "tip_vowel_sign",
+ "lang": "en",
+ "text": "A small tip: look at the sign at the end of each word. One missing sign changes the word.",
+ "duration": 7.12,
+ "words": [
+  {
+   "w": "A",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "w": "small",
+   "start": 0.133,
+   "end": 0.4
+  },
+  {
+   "w": "tip:",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "w": "look",
+   "start": 0.976,
+   "end": 1.68
+  },
+  {
+   "w": "at",
+   "start": 1.733,
+   "end": 1.84
+  },
+  {
+   "w": "the",
+   "start": 1.86,
+   "end": 1.92
+  },
+  {
+   "w": "sign",
+   "start": 1.984,
+   "end": 2.24
+  },
+  {
+   "w": "at",
+   "start": 2.293,
+   "end": 2.4
+  },
+  {
+   "w": "the",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "w": "end",
+   "start": 2.56,
+   "end": 2.8
+  },
+  {
+   "w": "of",
+   "start": 2.827,
+   "end": 2.88
+  },
+  {
+   "w": "each",
+   "start": 2.944,
+   "end": 3.2
+  },
+  {
+   "w": "word.",
+   "start": 3.28,
+   "end": 3.68
+  },
+  {
+   "w": "One",
+   "start": 3.98,
+   "end": 4.88
+  },
+  {
+   "w": "missing",
+   "start": 4.93,
+   "end": 5.28
+  },
+  {
+   "w": "sign",
+   "start": 5.376,
+   "end": 5.76
+  },
+  {
+   "w": "changes",
+   "start": 5.85,
+   "end": 6.48
+  },
+  {
+   "w": "the",
+   "start": 6.5,
+   "end": 6.56
+  },
+  {
+   "w": "word.",
+   "start": 6.656,
+   "end": 7.12
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

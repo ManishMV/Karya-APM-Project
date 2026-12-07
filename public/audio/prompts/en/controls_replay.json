@@ -1,0 +1,40 @@
+{
+ "key": "controls_replay",
+ "lang": "en",
+ "text": "To hear it again, tap Replay.",
+ "duration": 2.08,
+ "words": [
+  {
+   "w": "To",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "w": "hear",
+   "start": 0.128,
+   "end": 0.32
+  },
+  {
+   "w": "it",
+   "start": 0.347,
+   "end": 0.4
+  },
+  {
+   "w": "again,",
+   "start": 0.453,
+   "end": 0.8
+  },
+  {
+   "w": "tap",
+   "start": 0.92,
+   "end": 1.28
+  },
+  {
+   "w": "Replay.",
+   "start": 1.383,
+   "end": 2.08
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

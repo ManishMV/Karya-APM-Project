@@ -1,0 +1,60 @@
+{
+ "key": "cant_hear_2",
+ "lang": "en",
+ "text": "Okay, we've skipped this one. Let's go to the next.",
+ "duration": 2.96,
+ "words": [
+  {
+   "w": "Okay,",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "w": "we've",
+   "start": 0.453,
+   "end": 0.72
+  },
+  {
+   "w": "skipped",
+   "start": 0.77,
+   "end": 1.12
+  },
+  {
+   "w": "this",
+   "start": 1.168,
+   "end": 1.36
+  },
+  {
+   "w": "one.",
+   "start": 1.42,
+   "end": 1.84
+  },
+  {
+   "w": "Let's",
+   "start": 1.86,
+   "end": 2
+  },
+  {
+   "w": "go",
+   "start": 2.053,
+   "end": 2.16
+  },
+  {
+   "w": "to",
+   "start": 2.213,
+   "end": 2.32
+  },
+  {
+   "w": "the",
+   "start": 2.34,
+   "end": 2.4
+  },
+  {
+   "w": "next.",
+   "start": 2.496,
+   "end": 2.96
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

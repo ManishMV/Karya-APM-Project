@@ -1,0 +1,60 @@
+{
+ "key": "mistake_3",
+ "lang": "en",
+ "text": "Check every letter. One wrong letter makes a different word.",
+ "duration": 4,
+ "words": [
+  {
+   "w": "Check",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "every",
+   "start": 0.307,
+   "end": 0.64
+  },
+  {
+   "w": "letter.",
+   "start": 0.697,
+   "end": 1.12
+  },
+  {
+   "w": "One",
+   "start": 1.34,
+   "end": 2
+  },
+  {
+   "w": "wrong",
+   "start": 2.04,
+   "end": 2.24
+  },
+  {
+   "w": "letter",
+   "start": 2.297,
+   "end": 2.64
+  },
+  {
+   "w": "makes",
+   "start": 2.693,
+   "end": 2.96
+  },
+  {
+   "w": "a",
+   "start": 3,
+   "end": 3.04
+  },
+  {
+   "w": "different",
+   "start": 3.08,
+   "end": 3.44
+  },
+  {
+   "w": "word.",
+   "start": 3.52,
+   "end": 4
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

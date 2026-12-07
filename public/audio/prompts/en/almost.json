@@ -1,0 +1,50 @@
+{
+ "key": "almost",
+ "lang": "en",
+ "text": "Almost! Listen to the marked word once more.",
+ "duration": 3.68,
+ "words": [
+  {
+   "w": "Almost!",
+   "start": 0,
+   "end": 0.8
+  },
+  {
+   "w": "Listen",
+   "start": 0.891,
+   "end": 1.44
+  },
+  {
+   "w": "to",
+   "start": 1.493,
+   "end": 1.6
+  },
+  {
+   "w": "the",
+   "start": 1.62,
+   "end": 1.68
+  },
+  {
+   "w": "marked",
+   "start": 1.749,
+   "end": 2.16
+  },
+  {
+   "w": "word",
+   "start": 2.224,
+   "end": 2.48
+  },
+  {
+   "w": "once",
+   "start": 2.576,
+   "end": 2.96
+  },
+  {
+   "w": "more.",
+   "start": 3.04,
+   "end": 3.68
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

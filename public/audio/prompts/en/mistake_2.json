@@ -1,0 +1,75 @@
+{
+ "key": "mistake_2",
+ "lang": "en",
+ "text": "Don't leave out any word. Write every word you hear, even small ones.",
+ "duration": 5.6,
+ "words": [
+  {
+   "w": "Don't",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "leave",
+   "start": 0.28,
+   "end": 0.48
+  },
+  {
+   "w": "out",
+   "start": 0.56,
+   "end": 0.8
+  },
+  {
+   "w": "any",
+   "start": 0.88,
+   "end": 1.12
+  },
+  {
+   "w": "word.",
+   "start": 1.216,
+   "end": 1.68
+  },
+  {
+   "w": "Write",
+   "start": 1.84,
+   "end": 2.64
+  },
+  {
+   "w": "every",
+   "start": 2.72,
+   "end": 3.12
+  },
+  {
+   "w": "word",
+   "start": 3.168,
+   "end": 3.36
+  },
+  {
+   "w": "you",
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "w": "hear,",
+   "start": 3.584,
+   "end": 4.16
+  },
+  {
+   "w": "even",
+   "start": 4.224,
+   "end": 4.48
+  },
+  {
+   "w": "small",
+   "start": 4.56,
+   "end": 4.96
+  },
+  {
+   "w": "ones.",
+   "start": 5.056,
+   "end": 5.6
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

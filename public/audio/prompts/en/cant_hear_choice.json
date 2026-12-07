@@ -1,0 +1,90 @@
+{
+ "key": "cant_hear_choice",
+ "lang": "en",
+ "text": "Still hard to hear? You can listen once more, or skip this one. Skipping is okay.",
+ "duration": 6.24,
+ "words": [
+  {
+   "w": "Still",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "hard",
+   "start": 0.288,
+   "end": 0.48
+  },
+  {
+   "w": "to",
+   "start": 0.507,
+   "end": 0.56
+  },
+  {
+   "w": "hear?",
+   "start": 0.64,
+   "end": 1.04
+  },
+  {
+   "w": "You",
+   "start": 1.22,
+   "end": 1.76
+  },
+  {
+   "w": "can",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "w": "listen",
+   "start": 1.966,
+   "end": 2.24
+  },
+  {
+   "w": "once",
+   "start": 2.288,
+   "end": 2.48
+  },
+  {
+   "w": "more,",
+   "start": 2.56,
+   "end": 3.44
+  },
+  {
+   "w": "or",
+   "start": 3.493,
+   "end": 3.6
+  },
+  {
+   "w": "skip",
+   "start": 3.664,
+   "end": 3.92
+  },
+  {
+   "w": "this",
+   "start": 3.952,
+   "end": 4.08
+  },
+  {
+   "w": "one.",
+   "start": 4.16,
+   "end": 5.04
+  },
+  {
+   "w": "Skipping",
+   "start": 5.084,
+   "end": 5.44
+  },
+  {
+   "w": "is",
+   "start": 5.493,
+   "end": 5.6
+  },
+  {
+   "w": "okay.",
+   "start": 5.696,
+   "end": 6.24
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

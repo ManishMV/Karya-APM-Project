@@ -1,0 +1,45 @@
+{
+ "key": "match_1",
+ "lang": "en",
+ "text": "Listen, then tap the line that matches.",
+ "duration": 2.48,
+ "words": [
+  {
+   "w": "Listen,",
+   "start": 0,
+   "end": 0.8
+  },
+  {
+   "w": "then",
+   "start": 0.848,
+   "end": 1.04
+  },
+  {
+   "w": "tap",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "w": "the",
+   "start": 1.3,
+   "end": 1.36
+  },
+  {
+   "w": "line",
+   "start": 1.424,
+   "end": 1.68
+  },
+  {
+   "w": "that",
+   "start": 1.712,
+   "end": 1.84
+  },
+  {
+   "w": "matches.",
+   "start": 1.91,
+   "end": 2.48
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

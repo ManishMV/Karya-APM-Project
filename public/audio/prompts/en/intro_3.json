@@ -1,0 +1,35 @@
+{
+ "key": "intro_3",
+ "lang": "en",
+ "text": "Every task you finish counts.",
+ "duration": 2.24,
+ "words": [
+  {
+   "w": "Every",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "task",
+   "start": 0.336,
+   "end": 0.72
+  },
+  {
+   "w": "you",
+   "start": 0.74,
+   "end": 0.8
+  },
+  {
+   "w": "finish",
+   "start": 0.88,
+   "end": 1.36
+  },
+  {
+   "w": "counts.",
+   "start": 1.463,
+   "end": 2.24
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

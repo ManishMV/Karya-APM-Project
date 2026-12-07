@@ -1,0 +1,55 @@
+{
+ "key": "home_2",
+ "lang": "en",
+ "text": "Your work was checked. Tap to see your results.",
+ "duration": 3.04,
+ "words": [
+  {
+   "w": "Your",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "work",
+   "start": 0.224,
+   "end": 0.48
+  },
+  {
+   "w": "was",
+   "start": 0.52,
+   "end": 0.64
+  },
+  {
+   "w": "checked.",
+   "start": 0.7,
+   "end": 1.2
+  },
+  {
+   "w": "Tap",
+   "start": 1.36,
+   "end": 1.84
+  },
+  {
+   "w": "to",
+   "start": 1.893,
+   "end": 2
+  },
+  {
+   "w": "see",
+   "start": 2.04,
+   "end": 2.16
+  },
+  {
+   "w": "your",
+   "start": 2.192,
+   "end": 2.32
+  },
+  {
+   "w": "results.",
+   "start": 2.4,
+   "end": 3.04
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

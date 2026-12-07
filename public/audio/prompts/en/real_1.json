@@ -1,0 +1,90 @@
+{
+ "key": "real_1",
+ "lang": "en",
+ "text": "Training done! Now the real work. No hints from here, and your clips will be checked.",
+ "duration": 6.56,
+ "words": [
+  {
+   "w": "Training",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "w": "done!",
+   "start": 0.464,
+   "end": 0.8
+  },
+  {
+   "w": "Now",
+   "start": 0.96,
+   "end": 1.44
+  },
+  {
+   "w": "the",
+   "start": 1.48,
+   "end": 1.6
+  },
+  {
+   "w": "real",
+   "start": 1.664,
+   "end": 1.92
+  },
+  {
+   "w": "work.",
+   "start": 2.016,
+   "end": 2.56
+  },
+  {
+   "w": "No",
+   "start": 2.827,
+   "end": 3.36
+  },
+  {
+   "w": "hints",
+   "start": 3.427,
+   "end": 3.76
+  },
+  {
+   "w": "from",
+   "start": 3.792,
+   "end": 3.92
+  },
+  {
+   "w": "here,",
+   "start": 3.984,
+   "end": 4.56
+  },
+  {
+   "w": "and",
+   "start": 4.6,
+   "end": 4.72
+  },
+  {
+   "w": "your",
+   "start": 4.752,
+   "end": 4.88
+  },
+  {
+   "w": "clips",
+   "start": 4.947,
+   "end": 5.28
+  },
+  {
+   "w": "will",
+   "start": 5.312,
+   "end": 5.44
+  },
+  {
+   "w": "be",
+   "start": 5.493,
+   "end": 5.6
+  },
+  {
+   "w": "checked.",
+   "start": 5.65,
+   "end": 6.56
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

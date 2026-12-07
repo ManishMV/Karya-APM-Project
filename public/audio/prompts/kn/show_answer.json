@@ -1,0 +1,30 @@
+{
+ "key": "show_answer",
+ "lang": "kn",
+ "text": "ಪರವಾಗಿಲ್ಲ. ಸರಿಯಾದ ಉತ್ತರ ಇಲ್ಲಿದೆ.",
+ "duration": 1.92,
+ "words": [
+  {
+   "w": "ಪರವಾಗಿಲ್ಲ.",
+   "start": 0,
+   "end": 0.64
+  },
+  {
+   "w": "ಸರಿಯಾದ",
+   "start": 0.8,
+   "end": 1.16
+  },
+  {
+   "w": "ಉತ್ತರ",
+   "start": 1.2,
+   "end": 1.48
+  },
+  {
+   "w": "ಇಲ್ಲಿದೆ.",
+   "start": 1.52,
+   "end": 1.92
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}

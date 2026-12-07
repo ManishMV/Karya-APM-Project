@@ -1,0 +1,40 @@
+{
+ "key": "correct_typed",
+ "lang": "en",
+ "text": "That's right! You wrote it well.",
+ "duration": 2,
+ "words": [
+  {
+   "w": "That's",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "right!",
+   "start": 0.307,
+   "end": 0.88
+  },
+  {
+   "w": "You",
+   "start": 0.94,
+   "end": 1.12
+  },
+  {
+   "w": "wrote",
+   "start": 1.16,
+   "end": 1.36
+  },
+  {
+   "w": "it",
+   "start": 1.387,
+   "end": 1.44
+  },
+  {
+   "w": "well.",
+   "start": 1.52,
+   "end": 2
+  }
+ ],
+ "provider": "elevenlabs",
+ "placeholder": true
+}
