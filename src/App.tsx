@@ -238,7 +238,6 @@ export default function App() {
     <div className="grid h-full place-items-center bg-mint-bg text-ink-soft">{entries ? 'Could not load clips.' : '…'}</div>
   );
 
-  const placeholder = !!clips?.all.some((c) => c.placeholder);
   const openIntro = () => {
     audio.stop();
     history.pushState({ fromWalkthrough: true }, '', '/');
@@ -250,7 +249,6 @@ export default function App() {
     step,
     goTo,
     actions,
-    placeholder,
     missingAudio,
     outcome: outcomeOverride,
     setOutcome,

@@ -162,7 +162,6 @@ export interface PanelProps {
   step: number;
   goTo: (s: number) => void;
   actions: ReviewerAction[];
-  placeholder: boolean;
   missingAudio: number;
   /** null = her own answers decide. */
   outcome: Outcome | null;
@@ -262,7 +261,7 @@ function TypingGap({ bare = false }: { bare?: boolean }) {
 }
 
 export function ReviewerPanel(props: PanelProps) {
-  const { step, goTo, actions, placeholder, missingAudio } = props;
+  const { step, goTo, actions, missingAudio } = props;
   // Step 6 in a native language: the typing-gap note replaces the usual notes. In English it sits below them, folded.
   const gapFirst = step === 6 && props.lang !== 'en';
   const n = REVIEWER_NOTES[step];
@@ -272,7 +271,6 @@ export function ReviewerPanel(props: PanelProps) {
         <div className="flex items-center justify-between">
           <Label>{stepLabel(step)}</Label>
           <div className="flex gap-1.5">
-            {placeholder && <span className="border border-[#E8C98A] bg-[#FFF7E6] px-1.5 py-px font-mono text-[10px] uppercase tracking-wider text-[#8A5A12]">placeholder audio</span>}
             {missingAudio > 0 && <span className="border border-[#F0B4AD] bg-[#FDEDEB] px-1.5 py-px font-mono text-[10px] uppercase tracking-wider text-[#A3271C]">{missingAudio} file(s) missing</span>}
           </div>
         </div>
