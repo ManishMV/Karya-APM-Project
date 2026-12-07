@@ -79,7 +79,7 @@ export function Intro({ onStart }: { onStart: () => void }) {
   return (
     <div className="min-h-[100dvh] bg-rv-bg font-ui text-rv-ink" style={grid}>
       <header className="sticky top-0 z-20 h-[60px] border-b border-rv-line bg-white/85 backdrop-blur">
-        <div className="mx-auto flex h-full max-w-[1200px] items-center gap-3 px-4 sm:px-6">
+        <div className="mx-auto flex h-full max-w-[1440px] items-center gap-3 px-4 sm:px-6">
           <span
             className="grid h-7 w-7 shrink-0 place-items-center bg-rv-ink text-white"
             aria-hidden
@@ -110,7 +110,7 @@ export function Intro({ onStart }: { onStart: () => void }) {
       </header>
 
       <main className="px-0 py-0 sm:px-6 sm:py-14">
-        <article className="mx-auto w-full max-w-[1200px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-16 lg:py-14 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
+        <article className="mx-auto w-full max-w-[1440px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-16 lg:py-14 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
           <h1 className="max-w-[860px] font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px] lg:text-[48px]">
             Helping a new worker get through transcription training
           </h1>
