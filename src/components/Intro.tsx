@@ -1,11 +1,11 @@
-import { useState } from 'react';
+import { useState } from "react";
 
-const SEEN_KEY = 'learnhub.introSeen.v1';
+const SEEN_KEY = "learnhub.introSeen.v1";
 
 /** True until the intro has been closed once on this browser. */
 export function introPending(): boolean {
   try {
-    return localStorage.getItem(SEEN_KEY) !== '1';
+    return localStorage.getItem(SEEN_KEY) !== "1";
   } catch {
     return true;
   }
@@ -13,7 +13,7 @@ export function introPending(): boolean {
 
 export function markIntroSeen() {
   try {
-    localStorage.setItem(SEEN_KEY, '1');
+    localStorage.setItem(SEEN_KEY, "1");
   } catch {
     /* private mode: it simply shows again next time */
   }
@@ -21,12 +21,12 @@ export function markIntroSeen() {
 
 const SECTIONS = [
   {
-    heading: 'Problem statement',
+    heading: "Problem statement",
     body: "Before a new worker can do real transcription on Karya, she has to finish a training task. I wanted that training to be easy to get through, even for someone who's new to smartphones.",
   },
   {
-    heading: 'Solution',
-    body: 'So I built it around voice. She listens, practises on a few clips and gets instant feedback, then does 5 real clips that get checked within a day.',
+    heading: "Solution",
+    body: "So I built it around voice. She listens, practises on a few clips and gets instant feedback, then does 5 real clips that get checked within a day.",
   },
   {
     heading: "How I'd measure it",
@@ -34,13 +34,17 @@ const SECTIONS = [
   },
 ];
 
-const PILLS = ['Practice · steps 1–6', 'Real clips · step 7', 'Results next day · steps 8–9'];
+const PILLS = [
+  "Practice · steps 1–6",
+  "Real clips · step 7",
+  "Results next day · steps 8–9",
+];
 
 const TOOLS = [
-  { name: 'Claude Code', logo: '/logos/claude-code.svg' },
-  { name: 'ElevenLabs', logo: '/logos/elevenlabs.svg' },
-  { name: 'Sarvam', logo: '/logos/sarvam.svg' },
-  { name: 'Vercel', logo: '/logos/vercel.svg' },
+  { name: "Claude Code", logo: "/logos/claude-code.svg" },
+  { name: "ElevenLabs", logo: "/logos/elevenlabs.svg" },
+  { name: "Sarvam", logo: "/logos/sarvam.svg" },
+  { name: "Vercel", logo: "/logos/vercel.svg" },
 ];
 
 /** Logo + name. If the logo file is missing, only the name shows. */
@@ -62,8 +66,9 @@ function Tool({ name, logo }: { name: string; logo: string }) {
 }
 
 const grid = {
-  backgroundImage: 'linear-gradient(#ECEDF0 1px, transparent 1px), linear-gradient(90deg, #ECEDF0 1px, transparent 1px)',
-  backgroundSize: '48px 48px',
+  backgroundImage:
+    "linear-gradient(#ECEDF0 1px, transparent 1px), linear-gradient(90deg, #ECEDF0 1px, transparent 1px)",
+  backgroundSize: "48px 48px",
 };
 
 export function Intro({ onStart }: { onStart: () => void }) {
@@ -71,76 +76,123 @@ export function Intro({ onStart }: { onStart: () => void }) {
     <div className="min-h-[100dvh] bg-rv-bg font-ui text-rv-ink" style={grid}>
       <header className="sticky top-0 z-20 h-[60px] border-b border-rv-line bg-white/85 backdrop-blur">
         <div className="mx-auto flex h-full max-w-[1200px] items-center gap-3 px-4 sm:px-6">
-          <span className="grid h-7 w-7 shrink-0 place-items-center bg-rv-ink text-white" aria-hidden>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
+          <span
+            className="grid h-7 w-7 shrink-0 place-items-center bg-rv-ink text-white"
+            aria-hidden
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+            >
               <path d="M4 15v-3a8 8 0 0 1 16 0v3" />
               <path d="M4 14h3v6H4zM17 14h3v6h-3z" fill="currentColor" />
             </svg>
           </span>
           <span className="text-[15px] text-rv-ink sm:text-[16px]">
-            <span className="font-serif text-[19px] tracking-[-0.02em] sm:text-[21px]">Learn Hub</span>
+            <span className="font-serif text-[19px] tracking-[-0.02em] sm:text-[21px]">
+              Learn Hub
+            </span>
             <span className="text-rv-mute"> · a concept for Karya</span>
           </span>
-          <span className="ml-auto hidden text-[13px] text-rv-mute sm:inline">Not affiliated with Karya</span>
+          <span className="ml-auto hidden text-[13px] text-rv-mute sm:inline">
+            Not affiliated with Karya
+          </span>
         </div>
       </header>
 
       <main className="px-0 py-0 sm:px-6 sm:py-14">
-        <article className="mx-auto w-full max-w-[640px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
-          <h1 className="font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px]">
+        <article className="mx-auto w-full max-w-[1040px] border-rv-line bg-white px-5 py-8 sm:rounded-2xl sm:border sm:px-12 sm:py-12 lg:px-16 lg:py-14 sm:shadow-[0_1px_2px_rgba(9,17,32,.04),0_12px_32px_rgba(9,17,32,.06)]">
+          <h1 className="max-w-[760px] font-serif text-[32px] leading-[1.12] tracking-[-0.02em] sm:text-[40px] lg:text-[48px]">
             Helping a new worker get through transcription training
           </h1>
 
-          {SECTIONS.map((s) => (
-            <section key={s.heading} className="mt-8">
-              <h2 className="text-[17px] font-semibold sm:text-[18px]">{s.heading}</h2>
-              <p className="mt-2 text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px]">{s.body}</p>
-            </section>
-          ))}
-
-          <section className="mt-8">
-            <h2 className="text-[17px] font-semibold sm:text-[18px]">What&apos;s inside</h2>
-            <ul className="mt-3 flex flex-wrap gap-2">
-              {PILLS.map((p) => (
-                <li key={p} className="rounded-full bg-brand-light px-3.5 py-1.5 text-[14px] font-medium text-teal">
-                  {p}
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          <div className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5">
-            <button
-              type="button"
-              onClick={onStart}
-              className="inline-flex min-h-[56px] items-center rounded-[10px] bg-brand px-7 text-[17px] font-semibold text-white transition-[transform,background] hover:bg-brand-dark active:scale-[.99] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-teal"
-            >
-              Start the walkthrough →
-            </button>
-            <span className="text-[13.5px] text-rv-mute">About 3 min · sound on</span>
+          {/* Side by side on wide screens, so lines stay a comfortable length */}
+          <div className="lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-12">
+            {SECTIONS.map((s) => (
+              <section key={s.heading} className="mt-8 lg:mt-0">
+                <h2 className="text-[17px] font-semibold sm:text-[18px]">
+                  {s.heading}
+                </h2>
+                <p className="mt-2 text-[15.5px] leading-[1.65] text-rv-ink/80 sm:text-[16px]">
+                  {s.body}
+                </p>
+              </section>
+            ))}
           </div>
 
-          <section className="mt-10 border-t border-rv-line pt-6">
-            <h2 className="font-mono text-[11px] uppercase tracking-[0.08em] text-rv-mute">Built with</h2>
-            <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
-              {TOOLS.map((t) => (
-                <Tool key={t.name} {...t} />
-              ))}
+          <div className="lg:mt-12 lg:border-t lg:border-rv-line lg:pt-10">
+            <section className="mt-8 lg:mt-0">
+              <h2 className="text-[17px] font-semibold sm:text-[18px]">
+                What&apos;s inside
+              </h2>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {PILLS.map((p) => (
+                  <li
+                    key={p}
+                    className="rounded-full bg-brand-light px-3.5 py-1.5 text-[14px] font-medium text-teal"
+                  >
+                    {p}
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            <div className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:mt-8">
+              <button
+                type="button"
+                onClick={onStart}
+                className="inline-flex min-h-[56px] items-center rounded-[10px] bg-brand px-7 text-[17px] font-semibold text-white transition-[transform,background] hover:bg-brand-dark active:scale-[.99] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-teal"
+              >
+                Start the walkthrough →
+              </button>
+              <span className="text-[13.5px] text-rv-mute">
+                About 3 min · sound on
+              </span>
             </div>
-          </section>
+          </div>
 
-          <footer className="mt-8 text-[13px] text-rv-mute">
-            Manish M V ·{' '}
-            <a href="https://manishmv-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" className="underline decoration-rv-line underline-offset-4 hover:text-rv-ink">
-              Portfolio
-            </a>{' '}
-            ·{' '}
-            <a href="https://www.linkedin.com/in/manishmv" target="_blank" rel="noopener noreferrer" className="underline decoration-rv-line underline-offset-4 hover:text-rv-ink">
-              LinkedIn
-            </a>
-          </footer>
+          <div className="mt-10 border-t border-rv-line pt-6 lg:flex lg:items-end lg:justify-between lg:gap-10">
+            <section>
+              <h2 className="font-mono text-[11px] uppercase tracking-[0.08em] text-rv-mute">
+                Built with
+              </h2>
+              <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+                {TOOLS.map((t) => (
+                  <Tool key={t.name} {...t} />
+                ))}
+              </div>
+            </section>
 
-          <p className="mt-6 text-[13px] text-rv-mute sm:hidden">Not affiliated with Karya</p>
+            <footer className="mt-8 text-[13px] text-rv-mute lg:mt-0">
+              Manish M V ·{" "}
+              <a
+                href="https://manishmv-portfolio.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-rv-line underline-offset-4 hover:text-rv-ink"
+              >
+                Portfolio
+              </a>{" "}
+              ·{" "}
+              <a
+                href="https://www.linkedin.com/in/manishmv"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-rv-line underline-offset-4 hover:text-rv-ink"
+              >
+                LinkedIn
+              </a>
+            </footer>
+          </div>
+
+          <p className="mt-6 text-[13px] text-rv-mute sm:hidden">
+            Not affiliated with Karya
+          </p>
         </article>
       </main>
     </div>
@@ -148,7 +200,13 @@ export function Intro({ onStart }: { onStart: () => void }) {
 }
 
 /** "About this project" link for the top bar and the mobile notes sheet. */
-export function AboutLink({ onClick, className = '' }: { onClick: () => void; className?: string }) {
+export function AboutLink({
+  onClick,
+  className = "",
+}: {
+  onClick: () => void;
+  className?: string;
+}) {
   return (
     <button
       type="button"
