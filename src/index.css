@@ -19,6 +19,15 @@ button {
   touch-action: manipulation;
 }
 
+/*
+ * Noto Sans Kannada keeps a deep descent for below-base marks, so a line of text sits
+ * about 0.16em above the middle of its box. Shift it down to look centred in pills and cards.
+ */
+.optical-center {
+  position: relative;
+  top: 0.16em;
+}
+
 /* Faint line-icon wallpaper (original drawing): headphones, mic, page, rupee, tick, pencil */
 .bg-pattern {
   background-color: #f3fdfb;
