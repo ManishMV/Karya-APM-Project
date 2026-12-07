@@ -51,21 +51,32 @@ const TOOLS = [
   { name: "Vercel", logo: "/logos/vercel.svg" },
 ];
 
-/** Logo + name. If the logo file is missing, only the name shows. */
+/**
+ * One overlapping logo circle. On hover or keyboard focus it lifts forward and shows its name.
+ * If the logo file is missing, the circle shows the name's first letter instead.
+ */
 function Tool({ name, logo }: { name: string; logo: string }) {
   const [ok, setOk] = useState(true);
   return (
-    <span className="group flex items-center gap-2 text-[13px] text-rv-mute">
-      {ok && (
-        <img
-          src={logo}
-          alt=""
-          className="h-5 w-auto opacity-55 grayscale transition duration-200 group-hover:opacity-100 group-hover:grayscale-0"
-          onError={() => setOk(false)}
-        />
-      )}
-      {name}
-    </span>
+    <li
+      tabIndex={0}
+      aria-label={name}
+      className="group relative -ml-3 outline-none first:ml-0 hover:z-10 focus-visible:z-10"
+    >
+      <span className="grid h-12 w-12 place-items-center rounded-full bg-white shadow-[0_2px_6px_rgba(9,17,32,.08),0_0_0_1px_rgba(9,17,32,.05)] transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(.34,1.56,.64,1)] group-hover:-translate-y-1.5 group-hover:scale-[1.18] group-hover:shadow-[0_14px_24px_-6px_rgba(9,17,32,.28),0_0_0_1px_rgba(9,17,32,.06)] group-focus-visible:-translate-y-1.5 group-focus-visible:scale-[1.18] group-focus-visible:shadow-[0_0_0_3px_#175CD4]">
+        {ok ? (
+          <img src={logo} alt="" className="h-6 w-6" onError={() => setOk(false)} />
+        ) : (
+          <span className="text-[15px] font-semibold text-rv-ink">{name[0]}</span>
+        )}
+      </span>
+      <span
+        role="tooltip"
+        className="pointer-events-none absolute left-1/2 top-full mt-3 -translate-x-1/2 -translate-y-1 whitespace-nowrap rounded-md bg-rv-ink px-2 py-1 text-[12px] font-medium text-white opacity-0 transition duration-150 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100"
+      >
+        {name}
+      </span>
+    </li>
   );
 }
 
@@ -176,11 +187,11 @@ export function Intro({ onStart }: { onStart: () => void }) {
               <h2 className="font-mono text-[11px] uppercase tracking-[0.08em] text-rv-mute">
                 Built with
               </h2>
-              <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <ul className="mt-4 flex items-center pl-1">
                 {TOOLS.map((t) => (
                   <Tool key={t.name} {...t} />
                 ))}
-              </div>
+              </ul>
             </section>
 
             <footer className="mt-8 text-[13px] text-rv-mute lg:mt-0">
