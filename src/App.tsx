@@ -12,6 +12,7 @@ import { buildReview } from './lib/review';
 import { RecapBar } from './components/RecapBar';
 import { PhoneFrame, usePhoneScale } from './components/PhoneFrame';
 import { MobileReviewer, ReviewerPanel, TopBar } from './components/ReviewerPanel';
+import { Intro, introPending, markIntroSeen } from './components/Intro';
 import Step0Home from './steps/Step0Home';
 import Step1Intro from './steps/Step1Intro';
 import Step2Watch from './steps/Step2Watch';
@@ -89,6 +90,7 @@ export default function App() {
   // Step she resumed into from the home card, for the one-line "welcome back" recap.
   const [recap, setRecap] = useState<number | null>(null);
   const isDesktop = useIsDesktop();
+  const [intro, setIntro] = useState(introPending);
   const scale = usePhoneScale(TOP_BAR + PAD_Y);
 
   useEffect(() => {
@@ -222,7 +224,12 @@ export default function App() {
   );
 
   const placeholder = !!clips?.all.some((c) => c.placeholder);
-  const controls = { lang, setLang: switchLang, subtitles, setSubtitles, restart };
+  const openIntro = () => {
+    audio.stop();
+    setIntro(true);
+    window.scrollTo(0, 0);
+  };
+  const controls = { lang, setLang: switchLang, subtitles, setSubtitles, restart, onAbout: openIntro };
   const panel = {
     step,
     goTo,
@@ -234,6 +241,18 @@ export default function App() {
     herAnswers: clips ? buildReview(progress.answers, clips.realBatch, lang, null) : null,
     card: homeCard(progress),
   };
+
+  if (intro) {
+    return (
+      <Intro
+        onStart={() => {
+          markIntroSeen();
+          setIntro(false);
+          goTo(0);
+        }}
+      />
+    );
+  }
 
   if (!isDesktop) {
     return (

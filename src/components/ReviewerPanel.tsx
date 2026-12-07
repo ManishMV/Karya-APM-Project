@@ -6,6 +6,7 @@ import { downloadSession, subscribe, type LogEvent } from '../lib/events';
 import { OUTCOMES, type Outcome } from '../content/reviewSample';
 import type { HomeCard } from '../lib/progress';
 import type { Review } from '../lib/review';
+import { AboutLink } from './Intro';
 
 const CARD_LABEL: Record<HomeCard, string> = {
   fresh: 'Not started',
@@ -28,6 +29,8 @@ export interface ReviewerControls {
   subtitles: boolean;
   setSubtitles: (on: boolean) => void;
   restart: () => void;
+  /** Reopens the intro screen. */
+  onAbout: () => void;
 }
 
 function LangSwitch({ lang, setLang }: Pick<ReviewerControls, 'lang' | 'setLang'>) {
@@ -96,6 +99,7 @@ export function TopBar(c: ReviewerControls) {
           {c.lang === 'kn' && <Toggle on={c.subtitles} onChange={c.setSubtitles} label="English subtitles" />}
           <span className="h-5 w-px bg-rv-line" aria-hidden />
           <RestartButton restart={c.restart} />
+          <AboutLink onClick={c.onAbout} />
         </div>
       </div>
     </header>
@@ -381,6 +385,12 @@ export function MobileReviewer(props: PanelProps & ReviewerControls) {
                 restart={() => {
                   setOpen(false);
                   props.restart();
+                }}
+              />
+              <AboutLink
+                onClick={() => {
+                  setOpen(false);
+                  props.onAbout();
                 }}
               />
             </div>
