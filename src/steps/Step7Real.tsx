@@ -39,7 +39,7 @@ function BeingChecked() {
           {Array.from({ length: 8 }, (_, i) => (
             <span
               key={i}
-              className={`absolute left-1/2 top-1/2 h-3 w-3 rounded-full motion-safe:animate-ping ${i % 2 ? 'bg-brand-soft' : 'bg-mint-banner'}`}
+              className={`absolute left-1/2 top-1/2 -ml-1.5 -mt-1.5 h-3 w-3 rounded-full motion-safe:animate-ping ${i % 2 ? 'bg-brand-soft' : 'bg-mint-banner'}`}
               style={{ transform: `rotate(${i * 45}deg) translateY(-78px)`, animationDelay: `${i * 60}ms`, animationIterationCount: 2 }}
               aria-hidden
             />
