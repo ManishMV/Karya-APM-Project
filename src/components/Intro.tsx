@@ -52,7 +52,7 @@ function Tool({ name, logo }: { name: string; logo: string }) {
         <img
           src={logo}
           alt=""
-          className="h-5 w-auto grayscale transition duration-200 group-hover:grayscale-0"
+          className="h-5 w-auto opacity-55 grayscale transition duration-200 group-hover:opacity-100 group-hover:grayscale-0"
           onError={() => setOk(false)}
         />
       )}
