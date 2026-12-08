@@ -21,6 +21,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, unlinkSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { writeAudioVersions } from './audio-versions.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const args = Object.fromEntries(
@@ -395,10 +396,12 @@ else {
   if (!args.only || args.only === 'prompts') {
     console.log('\nPrompts');
     await generatePrompts(langs);
+    writeAudioVersions();
   }
   if (!args.only || args.only === 'clips') {
     console.log('\nClips');
     await generateClips(langs);
+    writeAudioVersions();
   }
   console.log('\nDone. Check Kannada lines by ear before shipping.');
 }

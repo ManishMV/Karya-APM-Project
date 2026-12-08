@@ -5,7 +5,8 @@
  * If a file is missing (voice not generated yet) playback is simulated on a timer
  * so the flow, and word highlighting, still work.
  */
-import { PROMPTS, type Lang, type PromptKey } from '../content/prompts';
+import type { Lang, PromptKey } from '../content/prompts';
+import VERSIONS from '../content/promptVersions.json';
 
 export interface WordTiming {
   w: string;
@@ -232,16 +233,20 @@ export const audio = new AudioEngine();
 
 // ---------- prompts ----------
 
-/** Short hash of a line's text. Audio is cached for a year, so the URL must change whenever the line changes. */
-function textVersion(s: string) {
-  let h = 5381;
-  for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
-  return h.toString(36);
-}
+/**
+ * URL of a voice line's audio (mp3) or word timings (json). Voice lines are cached forever, so the URL carries
+ * a hash of the mp3 (scripts/audio-versions.mjs, run on every build): any new or re-recorded file gets a new URL.
+ */
+export const promptUrl = (lang: Lang, key: PromptKey, ext: 'mp3' | 'json' = 'mp3') => {
+  const v = (VERSIONS as Record<string, string>)[`${lang}/${key}`];
+  return `/audio/prompts/${lang}/${key}.${ext}${v ? `?v=${v}` : ''}`;
+};
 
-/** URL of a voice line's audio (mp3) or word timings (json), versioned by its text. */
-export const promptUrl = (lang: Lang, key: PromptKey, ext: 'mp3' | 'json' = 'mp3') =>
-  `/audio/prompts/${lang}/${key}.${ext}?v=${textVersion(PROMPTS[key][lang])}`;
+/** A clip's URL with its file hash, for the same reason (clips are cached forever too). */
+export const clipUrl = (path: string) => {
+  const v = (VERSIONS as Record<string, string>)[path];
+  return v ? `${path}?v=${v}` : path;
+};
 
 export const promptSrc = (lang: Lang, key: PromptKey) => promptUrl(lang, key, 'mp3');
 

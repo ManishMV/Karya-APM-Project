@@ -1,5 +1,5 @@
 import type { Lang } from '../content/prompts';
-import { spreadEvenly, type WordTiming } from './audio';
+import { clipUrl, spreadEvenly, type WordTiming } from './audio';
 
 export type Purpose = 'demo' | 'match' | 'tiles' | 'typing' | 'real' | 'refresher';
 export type Difficulty = 'easy' | 'medium' | 'unclear';
@@ -45,7 +45,7 @@ export function resolveClip(c: ClipEntry, lang: Lang): Clip {
   const words = (kn ? c.words : c.words_en) ?? [];
   return {
     id: c.id,
-    src: kn ? c.file : c.file_en ?? c.file,
+    src: clipUrl(kn ? c.file : c.file_en ?? c.file),
     text,
     gloss: c.gloss_en,
     distractorLine: (kn ? c.distractor_line_kn : c.distractor_line_en) ?? '',
