@@ -11,7 +11,7 @@ import type { StringKey } from './strings';
 
 export interface MistakeExample {
   /** Classifier kind this card teaches (for logging and the reviewer). */
-  kind: 'wrong_script' | 'short_form' | 'missing_word' | 'spelling';
+  kind: 'wrong_script' | 'extra_word' | 'short_form' | 'missing_word' | 'spelling';
   /** Short name shown on the card. */
   label: StringKey;
   /** The line written the wrong way. */
@@ -29,9 +29,11 @@ export const MISTAKE_GOLD: Record<Lang, string> = {
 
 export const MISTAKES: Record<Lang, MistakeExample[]> = {
   kn: [
-    { kind: 'wrong_script', label: 'mistakeScript', wrong: 'naale beligge male barabahudu', say: 'mistake_1', wholeLine: true },
     { kind: 'missing_word', label: 'mistakeMissing', wrong: 'ನಾಳೆ ಮಳೆ ಬರಬಹುದು', say: 'mistake_2' },
     { kind: 'spelling', label: 'mistakeLetter', wrong: 'ನಾಳೆ ಬೆಳಿಗೆ ಮಳೆ ಬರಬಹುದು', say: 'mistake_3' },
+    // Typing in English letters is allowed now (it turns into Kannada), so instead of "Kanglish" the last card
+    // teaches adding a word she didn't hear. It reuses the mistake_1 voice key, which English mode uses for short forms.
+    { kind: 'extra_word', label: 'mistakeExtra', wrong: 'ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಜೋರಾಗಿ ಮಳೆ ಬರಬಹುದು', say: 'mistake_1' },
   ],
   en: [
     // English has no "wrong script" problem; the closest common habit is texting short forms.

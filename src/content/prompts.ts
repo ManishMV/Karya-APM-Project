@@ -30,7 +30,7 @@ export const PROMPTS = {
   },
   mistake_1: {
     en: 'Don\'t use short forms like t-m-r-w. Write every word in full.',
-    kn: 'ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆಯಬೇಡಿ. ಕನ್ನಡ ಅಕ್ಷರಗಳಲ್ಲೇ ಬರೆಯಿರಿ.',
+    kn: 'ಕೇಳಿದ್ದನ್ನು ಮಾತ್ರ ಬರೆಯಿರಿ. ಕೇಳದ ಪದವನ್ನು ಸೇರಿಸಬೇಡಿ.',
   },
   mistake_2: {
     en: "Don't leave out any word. Write every word you hear.",
@@ -131,7 +131,7 @@ export const PROMPTS = {
   },
   tip_wrong_script: {
     en: 'A small tip: write in the same letters as the clip. Change your keyboard if you need to.',
-    kn: 'ಒಂದು ಸಣ್ಣ ಸಲಹೆ: ಕನ್ನಡ ಅಕ್ಷರಗಳಲ್ಲೇ ಬರೆಯಿರಿ. ಬೇಕಾದರೆ ಕೀಬೋರ್ಡ್ ಅನ್ನು ಕನ್ನಡಕ್ಕೆ ಬದಲಿಸಿ.',
+    kn: "ಒಂದು ಸಣ್ಣ ಸಲಹೆ: ಉತ್ತರ ಕನ್ನಡ ಅಕ್ಷರಗಳಲ್ಲೇ ಇರಬೇಕು. ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬರೆಯುವುದಾದರೆ, 'abc → ಕನ್ನಡ' ಆಯ್ಕೆ ಮಾಡಿ.",
   },
   tip_vowel_sign: {
     en: 'A small tip: look at the sign at the end of each word. One missing sign changes the word.',
@@ -158,8 +158,8 @@ export type PromptKey = keyof typeof PROMPTS;
  * (the English lesson is about English mistakes). Everywhere else the subtitle is the English line itself.
  */
 const KN_SUBTITLES: Partial<Record<PromptKey, string>> = {
-  mistake_1: "Don't write in English letters. Write in Kannada letters.",
-  tip_wrong_script: 'A small tip: write in Kannada letters. Switch your keyboard to Kannada if you need to.',
+  mistake_1: "Write only what you hear. Don't add a word you didn't hear.",
+  tip_wrong_script: "A small tip: your answer must be in Kannada letters. If you type in English letters, choose 'abc → Kannada'.",
 };
 
 /** The English subtitle shown under a prompt in Kannada mode. */

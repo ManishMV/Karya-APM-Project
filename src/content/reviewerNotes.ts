@@ -32,7 +32,7 @@ export const REVIEWER_NOTES: ReviewerNote[] = [
   },
   {
     title: 'Watch out for these',
-    sees: `The sentence from Step 2 again, written correctly in a green card at the top. Below it, three common mistakes, one at a time, in a dashed red card marked "Not like this": Kannada typed in English letters ("Kanglish"), a missing word, and one wrong letter (ಬೆಳಿಗೆ instead of ಬೆಳಿಗ್ಗೆ). In English: texting short forms, a missing word and a spelling mistake.`,
+    sees: `The sentence from Step 2 again, written correctly in a green card at the top. Below it, three common mistakes, one at a time, in a dashed red card marked "Not like this": a missing word, one wrong letter (ಬೆಳಿಗೆ instead of ಬೆಳಿಗ್ಗೆ), and an extra word she didn't hear (ಜೋರಾಗಿ, "heavily"). In English: texting short forms, a missing word and a spelling mistake.`,
     hears: `"Now let's look at some common mistakes. Don't write like this." Then one short rule per card, for example "Don't leave out any word. Write every word you hear."`,
     why: `If I showed only one mistake, she might think it's the only one to avoid, so I show the three most common ones. The correct line stays at the top and is the biggest thing on screen, so that's the version she remembers. The app looks for these same mistakes when she practises typing and when it picks her review tip, so she sees each one three times. Next only works once she has heard each rule, and Continue unlocks after all three.`,
     logs: ['mistake_card_seen (card, kind)', 'audio_played'],
