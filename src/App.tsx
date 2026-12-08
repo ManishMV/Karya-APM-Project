@@ -3,7 +3,7 @@ import { Ctx, resetClipPlays, type AppCtx, type ReviewerAction } from './AppCont
 import { INTRO_KEYS, type Lang, type PromptKey } from './content/prompts';
 import { STRINGS } from './content/strings';
 import { REVIEWER_NOTES } from './content/reviewerNotes';
-import { audio, preload, promptSrc } from './lib/audio';
+import { audio, preload, promptUrl } from './lib/audio';
 import { buildClipSet, loadManifest, type ClipEntry, type ClipSet } from './lib/clips';
 import { log, setStep as setLogStep, startSession } from './lib/events';
 import { homeCard, loadProgress, progressForStep, resetProgress, resumeStep, saveProgress, type Progress } from './lib/progress';
@@ -34,7 +34,7 @@ const LAST = STEPS.length - 1;
 /** Audio each step needs, so the step before can warm the cache. */
 const FEEDBACK: PromptKey[] = ['correct', 'almost', 'retry'];
 function assetsFor(step: number, lang: Lang, c: ClipSet): string[] {
-  const p = (keys: PromptKey[]) => keys.flatMap((k) => [promptSrc(lang, k), promptSrc(lang, k).replace(/\.mp3$/, '.json')]);
+  const p = (keys: PromptKey[]) => keys.flatMap((k) => [promptUrl(lang, k, 'mp3'), promptUrl(lang, k, 'json')]);
   switch (step) {
     case 1: return p(INTRO_KEYS);
     case 2: return [...p(['learn_1', 'controls_replay', 'controls_slow', 'controls_canthear', 'cant_hear_1']), c.demo.src];

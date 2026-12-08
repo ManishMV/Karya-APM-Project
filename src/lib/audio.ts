@@ -5,7 +5,7 @@
  * If a file is missing (voice not generated yet) playback is simulated on a timer
  * so the flow, and word highlighting, still work.
  */
-import type { Lang, PromptKey } from '../content/prompts';
+import { PROMPTS, type Lang, type PromptKey } from '../content/prompts';
 
 export interface WordTiming {
   w: string;
@@ -232,7 +232,18 @@ export const audio = new AudioEngine();
 
 // ---------- prompts ----------
 
-export const promptSrc = (lang: Lang, key: PromptKey) => `/audio/prompts/${lang}/${key}.mp3`;
+/** Short hash of a line's text. Audio is cached for a year, so the URL must change whenever the line changes. */
+function textVersion(s: string) {
+  let h = 5381;
+  for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+  return h.toString(36);
+}
+
+/** URL of a voice line's audio (mp3) or word timings (json), versioned by its text. */
+export const promptUrl = (lang: Lang, key: PromptKey, ext: 'mp3' | 'json' = 'mp3') =>
+  `/audio/prompts/${lang}/${key}.${ext}?v=${textVersion(PROMPTS[key][lang])}`;
+
+export const promptSrc = (lang: Lang, key: PromptKey) => promptUrl(lang, key, 'mp3');
 
 interface PromptMeta {
   text: string;
@@ -242,7 +253,7 @@ interface PromptMeta {
 const metaCache = new Map<string, Promise<PromptMeta | null>>();
 
 export function loadPromptMeta(lang: Lang, key: PromptKey): Promise<PromptMeta | null> {
-  const url = `/audio/prompts/${lang}/${key}.json`;
+  const url = promptUrl(lang, key, 'json');
   if (!metaCache.has(url)) {
     metaCache.set(
       url,
